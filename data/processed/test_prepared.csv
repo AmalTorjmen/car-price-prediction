@@ -1,0 +1,932 @@
+﻿source,vehicle_condition,price,brand,model,year,mileage_km,fuel_type,transmission,fiscal_power,engine_capacity,body_type,location,is_diesel,age,km_par_an,is_populaire,brand_model
+Baniola.tn,Occasion,74000.0,DFSK,Glory 580,2022.0,85000.0,Thermique,Automatique,8.0,1500.0,SUV,Tunis,0.0,4.0,21250.0,0,DFSK Glory 580
+Automobile.tn,Neuf,90950.0,Hyundai,Bayon,2026.0,0.0,Thermique,Automatique,5.0,998.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Hyundai Bayon
+Automobile.tn,Occasion,85000.0,Mercedes-Benz,Classe S,2008.0,149000.0,Thermique,Automatique,15.0,3498.0,Berline,Tunis,1.0,18.0,8277.777777777777,0,Mercedes-Benz Classe S
+Baniola.tn,Occasion,25000.0,Peugeot,207,2011.0,182000.0,Thermique,Manuelle,6.0,1300.0,,Ariana,0.0,15.0,12133.333333333334,0,Peugeot 207
+Baniola.tn,Occasion,49000.0,Volkswagen,Passat,2016.0,225000.0,Thermique,Manuelle,7.0,1400.0,Berline,Sousse,0.0,10.0,22500.0,0,Volkswagen Passat
+Baniola.tn,Occasion,39000.0,Hyundai,Grand i10,2022.0,155000.0,Thermique,Manuelle,5.0,1200.0,Berline,Tunis,0.0,4.0,38750.0,0,Hyundai Grand i10
+Automobile.tn,Occasion,160000.0,Jetour,L7,2025.0,15900.0,Hybride rechargeable,Automatique,8.0,,SUV,Ben Arous,0.0,1.0,15900.0,0,Jetour L7
+Baniola.tn,Occasion,45000.0,Citroen,Berlingo,2026.0,150000.0,Thermique,Manuelle,5.0,1500.0,Utilitaire,Sousse,1.0,0.0,150000.0,0,Citroen Berlingo
+Baniola.tn,Occasion,30000.0,BMW,X3,2007.0,320000.0,Thermique,Manuelle,,,,Ariana,1.0,19.0,16842.105263157893,0,BMW X3
+Automobile.tn,Occasion,65000.0,Geely,Emgrand,2025.0,10000.0,Thermique,Automatique,6.0,1499.0,Berline,Ariana,0.0,1.0,10000.0,0,Geely Emgrand
+Baniola.tn,Occasion,5000.0,Opel,Kadett,1998.0,,Thermique,Manuelle,,,,Ariana,1.0,28.0,,0,Opel Kadett
+Automobile.tn,Occasion,105000.0,Audi,A3 Sportback,2025.0,34000.0,Thermique,Automatique,8.0,1395.0,Compacte,Tunis,0.0,1.0,34000.0,0,Audi A3 Sportback
+Automobile.tn,Occasion,123000.0,Kia,Sportage,2024.0,130000.0,Thermique,Automatique,7.0,,SUV,Tunis,1.0,2.0,65000.0,0,Kia Sportage
+Baniola.tn,Occasion,16500.0,Volkswagen,Polo,2005.0,300000.0,Thermique,,,1200.0,,Tunis,0.0,21.0,14285.714285714286,0,Volkswagen Polo
+Automobile.tn,Occasion,79000.0,Kia,Sportage,2019.0,112000.0,Thermique,Automatique,8.0,1591.0,SUV,Ben Arous,0.0,,,0,Kia Sportage
+Automobile.tn,Occasion,52000.0,Mercedes-Benz,Classe A,2013.0,170000.0,Thermique,Automatique,6.0,1595.0,Compacte,Ben Arous,0.0,13.0,13076.923076923076,0,Mercedes-Benz Classe A
+Automobile.tn,Neuf,187900.0,BMW,Série 1,2026.0,0.0,Thermique,Automatique,8.0,1499.0,Compacte,Concessionnaire,0.0,0.0,0.0,0,BMW Série 1
+Automobile.tn,Occasion,115000.0,Volvo,S60,2024.0,84000.0,Hybride rechargeable,Automatique,11.0,1969.0,Berline,Tunis,0.0,2.0,42000.0,0,Volvo S60
+Automobile.tn,Neuf,239900.0,BMW,i4,2026.0,0.0,Electrique,Automatique,7.0,0.0,Berline,Concessionnaire,0.0,0.0,0.0,0,BMW i4
+Baniola.tn,Occasion,64000.0,Volkswagen,Gol,2020.0,200000.0,Thermique,Automatique,,,,Zaghouan,0.0,6.0,33333.333333333336,0,Volkswagen Gol
+Baniola.tn,Occasion,25500.0,Renault,Symbol,2010.0,295000.0,Thermique,Manuelle,5.0,1200.0,Berline,Ariana,0.0,16.0,18437.5,0,Renault Symbol
+Automobile.tn,Occasion,46000.0,Kia,Rio 5p,2023.0,130000.0,Thermique,Manuelle,5.0,1197.0,Citadine,Tunis,0.0,3.0,43333.333333333336,0,Kia Rio 5p
+Baniola.tn,Occasion,31000.0,Renault,Kwid,2022.0,33000.0,Thermique,Manuelle,4.0,1000.0,Citadine,Tunis,0.0,4.0,8250.0,0,Renault Kwid
+Baniola.tn,Occasion,45000.0,Peugeot,208,2023.0,45000.0,Thermique,Manuelle,,,,Ben Arous,0.0,3.0,15000.0,0,Peugeot 208
+Automobile.tn,Occasion,71000.0,Volkswagen,Caddy Combi,2025.0,40000.0,Thermique,Manuelle,7.0,,Utilitaire,Médenine,1.0,1.0,40000.0,0,Volkswagen Caddy Combi
+Automobile.tn,Occasion,42000.0,BMW,Série 5,2006.0,270000.0,Thermique,Automatique,10.0,2000.0,Berline,Mahdia,1.0,20.0,13500.0,0,BMW Série 5
+Automobile.tn,Occasion,85000.0,Volkswagen,Taigo,2023.0,110000.0,Thermique,Automatique,6.0,1000.0,SUV,Nabeul,0.0,3.0,36666.666666666664,0,Volkswagen Taigo
+Automobile.tn,Occasion,198000.0,Land Rover,Range Rover Sport,2021.0,50000.0,Hybride rechargeable,Automatique,19.0,3000.0,SUV,Ariana,0.0,5.0,10000.0,0,Land Rover Range Rover Sport
+Baniola.tn,Occasion,57000.0,Kia,RIO,2023.0,88000.0,Thermique,Automatique,6.0,1400.0,Berline,Gafsa,0.0,3.0,29333.333333333332,0,Kia RIO
+Baniola.tn,Occasion,25000.0,Fiat,Doblo,2019.0,385000.0,Thermique,Manuelle,,,Utilitaire,Ben Arous,1.0,7.0,55000.0,0,Fiat Doblo
+Automobile.tn,Occasion,43500.0,Chery,Tiggo 1X populaire,2024.0,55000.0,Thermique,Manuelle,4.0,998.0,SUV,Ariana,0.0,2.0,27500.0,1,Chery Tiggo 1X populaire
+Automobile.tn,Neuf,41900.0,Tata,Super Ace Simple Cabine,2026.0,0.0,Thermique,Manuelle,5.0,1396.0,Pick up,Concessionnaire,1.0,0.0,0.0,0,Tata Super Ace Simple Cabine
+Automobile.tn,Occasion,29200.0,Suzuki,Celerio,2019.0,94000.0,Thermique,Manuelle,4.0,998.0,Citadine,Tunis,0.0,7.0,13428.57142857143,0,Suzuki Celerio
+Baniola.tn,Occasion,25000.0,Ford,Fiesta,2009.0,200000.0,Thermique,Manuelle,,,,Monastir,0.0,17.0,11764.70588235294,0,Ford Fiesta
+Automobile.tn,Occasion,63000.0,Mercedes-Benz,Classe E,2013.0,288000.0,Thermique,Automatique,8.0,2200.0,Berline,Ben Arous,1.0,13.0,22153.846153846152,0,Mercedes-Benz Classe E
+Automobile.tn,Neuf,99980.0,Skoda,Kushaq,2026.0,0.0,Thermique,Automatique,7.0,999.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Skoda Kushaq
+Automobile.tn,Occasion,49000.0,MG,MG5,2022.0,115000.0,Thermique,Manuelle,6.0,1498.0,Berline,Ariana,0.0,4.0,28750.0,0,MG MG5
+Automobile.tn,Occasion,90000.0,Isuzu,D-Max Double Cabine,2021.0,275000.0,Thermique,Manuelle,8.0,899.0,Pick up,Ben Arous,1.0,5.0,55000.0,0,Isuzu D-Max Double Cabine
+Automobile.tn,Occasion,230000.0,Mercedes-Benz,EQS Berline,2023.0,5000.0,Electrique,Automatique,8.0,0.0,Berline,Ben Arous,0.0,3.0,1666.6666666666667,0,Mercedes-Benz EQS Berline
+Baniola.tn,Occasion,22000.0,Renault,Megane,2007.0,300000.0,Thermique,Manuelle,,,Compacte,Ariana,1.0,19.0,15789.473684210527,0,Renault Megane
+Automobile.tn,Occasion,150000.0,BMW,i4,2022.0,69000.0,Electrique,Automatique,7.0,0.0,Berline,Tunis,0.0,4.0,17250.0,0,BMW i4
+Automobile.tn,Occasion,50000.0,Ssangyong,Tivoli,2022.0,118000.0,Thermique,Manuelle,6.0,1500.0,SUV,Ben Arous,0.0,4.0,29500.0,0,Ssangyong Tivoli
+Automobile.tn,Occasion,131000.0,Audi,Q5,2021.0,120000.0,Hybride rechargeable,Automatique,16.0,,SUV,Nabeul,0.0,5.0,24000.0,0,Audi Q5
+Baniola.tn,Occasion,55000.0,Ssangyong,Tivoli,2015.0,225000.0,Thermique,Automatique,,,SUV,Tunis,0.0,11.0,20454.545454545456,0,Ssangyong Tivoli
+Baniola.tn,Occasion,50000.0,Hyundai,I10 SOCIETE,2024.0,40000.0,Thermique,Manuelle,,,Utilitaire,Médenine,0.0,2.0,20000.0,0,Hyundai I10 SOCIETE
+Automobile.tn,Occasion,57000.0,Ssangyong,Tivoli,2022.0,75500.0,Thermique,Manuelle,6.0,1197.0,SUV,Sousse,0.0,4.0,18875.0,0,Ssangyong Tivoli
+Baniola.tn,Occasion,14500.0,Renault,Clio,2003.0,200000.0,Thermique,Manuelle,,,,Bizerte,0.0,23.0,8695.652173913044,0,Renault Clio
+Baniola.tn,Occasion,20000.0,Ford,Fiesta,2007.0,270000.0,Thermique,Manuelle,,,Compacte,Tunis,0.0,19.0,14210.526315789473,0,Ford Fiesta
+Baniola.tn,Occasion,25000.0,Kia,RIO,2010.0,,Thermique,Manuelle,,,Berline,Tunis,0.0,16.0,,0,Kia RIO
+Baniola.tn,Occasion,60000.0,Peugeot,Boxer,2020.0,116369.0,Thermique,Manuelle,7.0,,,Médenine,0.0,6.0,19394.833333333332,0,Peugeot Boxer
+Automobile.tn,Occasion,39500.0,Hyundai,Grand i10,2022.0,68000.0,Thermique,Manuelle,4.0,998.0,Citadine,Ben Arous,0.0,4.0,17000.0,0,Hyundai Grand i10
+Baniola.tn,Occasion,19000.0,Fiat,PUNTO,2011.0,165000.0,Thermique,Manuelle,5.0,,,Tunis,0.0,15.0,11000.0,0,Fiat PUNTO
+Baniola.tn,Occasion,28000.0,Citroen,C-Elysée,2019.0,140000.0,Thermique,Manuelle,,,Berline,Tunis,0.0,7.0,20000.0,0,Citroen C-Elysée
+Automobile.tn,Neuf,86400.0,Fiat,Scudo Fourgon,2026.0,0.0,Thermique,Manuelle,8.0,1997.0,Utilitaire,Concessionnaire,1.0,0.0,0.0,0,Fiat Scudo Fourgon
+Automobile.tn,Neuf,149900.0,BMW,Série 2 Gran Coupé,2026.0,0.0,Thermique,Automatique,8.0,1499.0,Berline,Concessionnaire,0.0,0.0,0.0,0,BMW Série 2 Gran Coupé
+Baniola.tn,Occasion,40000.0,Mazda,MAZDA2,2017.0,90000.0,Thermique,,6.0,1500.0,Berline,Sfax,0.0,9.0,10000.0,0,Mazda MAZDA2
+Automobile.tn,Occasion,70000.0,Peugeot,Boxer,2021.0,133000.0,Thermique,Manuelle,7.0,2179.0,Utilitaire,Ben Arous,1.0,5.0,26600.0,0,Peugeot Boxer
+Baniola.tn,Occasion,20000.0,Renault,Megane,2007.0,300000.0,Thermique,Manuelle,,,,Béja,0.0,19.0,15789.473684210527,0,Renault Megane
+Automobile.tn,Neuf,131990.0,Chery,Tiggo 9 PHEV,2026.0,0.0,Hybride rechargeable,Automatique,7.0,1499.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Chery Tiggo 9 PHEV
+Automobile.tn,Neuf,66490.0,Citroen,Berlingo Van,2026.0,0.0,Thermique,Manuelle,5.0,1560.0,Utilitaire,Concessionnaire,1.0,0.0,0.0,0,Citroen Berlingo Van
+Baniola.tn,Occasion,57000.0,Seat,Arona,2022.0,140000.0,Thermique,Automatique,,,SUV,Bizerte,0.0,4.0,35000.0,0,Seat Arona
+Baniola.tn,Occasion,20000.0,Peugeot,Partner,2014.0,385000.0,Thermique,Manuelle,,,,Monastir,1.0,12.0,32083.333333333332,0,Peugeot Partner
+Automobile.tn,Occasion,165000.0,Mercedes-Benz,CLA,2024.0,26000.0,Thermique,Automatique,9.0,1332.0,Berline,Tunis,0.0,2.0,13000.0,0,Mercedes-Benz CLA
+Baniola.tn,Occasion,20000.0,Mitsubishi,Mirage,2022.0,90000.0,Thermique,Manuelle,,,Compacte,Ben Arous,0.0,4.0,22500.0,0,Mitsubishi Mirage
+Automobile.tn,Occasion,120000.0,Land Rover,Range Rover Sport,2014.0,120000.0,Thermique,Automatique,24.0,2995.0,SUV,Nabeul,0.0,12.0,10000.0,0,Land Rover Range Rover Sport
+Baniola.tn,Occasion,42000.0,Renault,Clio,2019.0,240000.0,Thermique,Manuelle,4.0,1200.0,Citadine,Béja,0.0,7.0,34285.71428571428,0,Renault Clio
+Automobile.tn,Occasion,45500.0,Hyundai,i20,2022.0,175000.0,Thermique,Manuelle,5.0,1197.0,Citadine,Ben Arous,0.0,4.0,43750.0,0,Hyundai i20
+Automobile.tn,Neuf,56990.0,Dongfeng,Box,2026.0,0.0,Electrique,Automatique,3.0,0.0,Compacte,Concessionnaire,0.0,0.0,0.0,0,Dongfeng Box
+Automobile.tn,Occasion,46000.0,Suzuki,Vitara,2019.0,250000.0,Thermique,Automatique,6.0,,SUV,Ben Arous,0.0,7.0,35714.28571428572,0,Suzuki Vitara
+Automobile.tn,Occasion,85000.0,Jeep,Compass,2023.0,12000.0,Hybride rechargeable,Automatique,10.0,1400.0,SUV,Monastir,0.0,3.0,4000.0,0,Jeep Compass
+Automobile.tn,Neuf,147950.0,Xpeng,G6,2026.0,0.0,Electrique,Automatique,12.0,0.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Xpeng G6
+Automobile.tn,Neuf,90980.0,Skoda,Scala,2026.0,0.0,Thermique,Automatique,6.0,999.0,Compacte,Concessionnaire,0.0,0.0,0.0,0,Skoda Scala
+Baniola.tn,Occasion,20500.0,Ford,Fusion,2010.0,225000.0,Thermique,Manuelle,,,Berline,Ben Arous,0.0,16.0,14062.5,0,Ford Fusion
+Baniola.tn,Occasion,39000.0,Peugeot,2008,2017.0,80000.0,Thermique,Manuelle,,1200.0,SUV,Tunis,0.0,9.0,8888.888888888889,0,Peugeot 2008
+Automobile.tn,Occasion,320000.0,Mercedes-Benz,GLC,2026.0,9000.0,Electrique,Automatique,6.0,0.0,SUV,Ariana,0.0,0.0,9000.0,0,Mercedes-Benz GLC
+Baniola.tn,Occasion,16000.0,Citroen,Berlingo,2003.0,200000.0,Thermique,Manuelle,,,Utilitaire,Bizerte,1.0,23.0,8695.652173913044,0,Citroen Berlingo
+Baniola.tn,Occasion,39500.0,Hyundai,Grand i10,2022.0,67500.0,Thermique,Manuelle,4.0,1000.0,Citadine,Tunis,0.0,4.0,16875.0,0,Hyundai Grand i10
+Baniola.tn,Occasion,43500.0,BMW,316,2011.0,200000.0,Thermique,Manuelle,,,,Ariana,0.0,15.0,13333.333333333334,0,BMW 316
+Automobile.tn,Occasion,48000.0,Kia,Rio 5p,2023.0,92000.0,Thermique,Manuelle,5.0,1197.0,Citadine,Ben Arous,0.0,3.0,30666.666666666668,0,Kia Rio 5p
+Automobile.tn,Occasion,90000.0,Peugeot,2008,2025.0,20000.0,Thermique,Automatique,7.0,1199.0,SUV,Ariana,0.0,1.0,20000.0,0,Peugeot 2008
+Baniola.tn,Occasion,57000.0,Seat,Ibiza FR,2023.0,190000.0,Thermique,Automatique,,,,Ariana,0.0,3.0,63333.333333333336,0,Seat Ibiza FR
+Baniola.tn,Occasion,44500.0,Peugeot,208,2023.0,15000.0,Thermique,Manuelle,,,,Ben Arous,0.0,3.0,5000.0,0,Peugeot 208
+Automobile.tn,Occasion,49500.0,Hyundai,Accent,2022.0,162000.0,Thermique,Automatique,6.0,1396.0,Berline,Tunis,0.0,4.0,40500.0,0,Hyundai Accent
+Baniola.tn,Occasion,29000.0,Citroen,DS3,2013.0,170000.0,Thermique,Manuelle,,,Compacte,Bizerte,0.0,13.0,13076.923076923076,0,Citroen DS3
+Baniola.tn,Occasion,106000.0,BMW,X1,2023.0,139000.0,Thermique,Automatique,9.0,1900.0,SUV,Monastir,0.0,3.0,46333.333333333336,0,BMW X1
+Baniola.tn,Occasion,18000.0,Peugeot,206,2004.0,330000.0,Thermique,Manuelle,,,,Ben Arous,0.0,22.0,15000.0,0,Peugeot 206
+Baniola.tn,Occasion,19000.0,Fiat,BRAVO II,2009.0,325000.0,Thermique,Manuelle,5.0,1600.0,Citadine,La Manouba,1.0,17.0,19117.647058823528,0,Fiat BRAVO II
+Automobile.tn,Occasion,140000.0,Audi,E-tron,2019.0,55000.0,Electrique,Automatique,12.0,0.0,SUV,Ben Arous,0.0,7.0,7857.142857142857,0,Audi E-tron
+Automobile.tn,Occasion,16500.0,Seat,Cordoba,2004.0,300000.0,Thermique,Manuelle,6.0,,Berline,Sfax,1.0,22.0,13636.363636363636,0,Seat Cordoba
+Automobile.tn,Occasion,129000.0,Toyota,Land Cruiser,2007.0,216544.0,Thermique,Automatique,17.0,4200.0,SUV,Ariana,1.0,19.0,11397.052631578947,0,Toyota Land Cruiser
+Baniola.tn,Occasion,35000.0,Ford,Fiesta,2019.0,240000.0,Thermique,Manuelle,4.0,1100.0,Coupé,Sousse,0.0,7.0,34285.71428571428,0,Ford Fiesta
+Automobile.tn,Occasion,95000.0,BMW,Série 2 Gran Coupé,2021.0,111000.0,Thermique,Automatique,8.0,1499.0,Berline,Sousse,0.0,5.0,22200.0,0,BMW Série 2 Gran Coupé
+Automobile.tn,Occasion,238000.0,Toyota,Land Cruiser,2011.0,175000.0,Thermique,Automatique,22.0,5700.0,SUV,Tunis,0.0,15.0,11666.666666666666,0,Toyota Land Cruiser
+Baniola.tn,Occasion,70000.0,Kia,Sportage,2018.0,225000.0,Thermique,Automatique,7.0,,SUV,Kairouan,1.0,8.0,28125.0,0,Kia Sportage
+Automobile.tn,Neuf,66400.0,Suzuki,Dzire,2026.0,0.0,Thermique,Automatique,4.0,1197.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Suzuki Dzire
+Baniola.tn,Occasion,21000.0,Citroen,C3,2006.0,218000.0,Thermique,Manuelle,5.0,1400.0,Utilitaire,Tunis,0.0,20.0,10900.0,0,Citroen C3
+Automobile.tn,Occasion,225000.0,Toyota,RAV 4,2026.0,0.0,Hybride,Automatique,11.0,2487.0,SUV,Ariana,0.0,0.0,0.0,0,Toyota RAV 4
+Baniola.tn,Occasion,50000.0,MG,MG5,2024.0,62000.0,Thermique,Automatique,,,Berline,Médenine,0.0,2.0,31000.0,0,MG MG5
+Baniola.tn,Occasion,25000.0,Volkswagen,Jetta,2008.0,200000.0,Thermique,Automatique,,,Berline,Béja,0.0,18.0,11111.111111111111,0,Volkswagen Jetta
+Baniola.tn,Occasion,38000.0,Kia,RIO,2021.0,310000.0,Thermique,Manuelle,,,Berline,Gafsa,0.0,5.0,62000.0,0,Kia RIO
+Automobile.tn,Occasion,67000.0,Volkswagen,Golf 7,2019.0,132000.0,Thermique,Automatique,6.0,1197.0,Compacte,Tunis,0.0,,,0,Volkswagen Golf 7
+Baniola.tn,Occasion,233000.0,Mercedes-Benz,Classe C,2024.0,40000.0,Thermique,Automatique,9.0,1500.0,Berline,Tunis,0.0,2.0,20000.0,0,Mercedes-Benz Classe C
+Automobile.tn,Neuf,367000.0,Land Rover,Range Rover Evoque,2026.0,0.0,Thermique,Automatique,8.0,1999.0,SUV,Concessionnaire,1.0,0.0,0.0,0,Land Rover Range Rover Evoque
+Baniola.tn,Occasion,27500.0,Ford,Fiesta,2012.0,211000.0,Thermique,Manuelle,5.0,1200.0,Citadine,Ariana,0.0,14.0,15071.42857142857,0,Ford Fiesta
+Automobile.tn,Occasion,36000.0,Suzuki,Dzire,2019.0,100000.0,Thermique,Manuelle,5.0,1197.0,Berline,Ariana,0.0,7.0,14285.714285714286,0,Suzuki Dzire
+Automobile.tn,Occasion,57500.0,Mercedes-Benz,Classe E,2019.0,268000.0,Thermique,Automatique,14.0,3500.0,Berline,Tunis,1.0,,,0,Mercedes-Benz Classe E
+Automobile.tn,Occasion,135000.0,Porsche,Cayenne,2014.0,270000.0,Thermique,Automatique,21.0,3600.0,SUV,Ben Arous,0.0,12.0,22500.0,0,Porsche Cayenne
+Automobile.tn,Occasion,105000.0,Kia,Sportage,2022.0,65000.0,Thermique,Automatique,10.0,1598.0,SUV,Ariana,0.0,4.0,16250.0,0,Kia Sportage
+Baniola.tn,Occasion,64500.0,Kia,RIO,2021.0,50000.0,Thermique,Manuelle,5.0,,,Bizerte,0.0,5.0,10000.0,0,Kia RIO
+Baniola.tn,Occasion,110000.0,BYD,Tang,2026.0,5700.0,Hybride,Automatique,5.0,1500.0,Citadine,Gafsa,0.0,0.0,5700.0,0,BYD Tang
+Baniola.tn,Occasion,117200.0,Toyota,Hilux Double Cabine,2026.0,,Thermique,Manuelle,,2800.0,Pick up,Tunis,1.0,0.0,,0,Toyota Hilux Double Cabine
+Baniola.tn,Occasion,32000.0,Seat,Ibiza FR,2017.0,120000.0,Thermique,Manuelle,,,,Kairouan,0.0,9.0,13333.333333333334,0,Seat Ibiza FR
+Automobile.tn,Occasion,43800.0,Kia,Picanto,2024.0,102000.0,Thermique,Automatique,4.0,1197.0,Citadine,Tunis,0.0,2.0,51000.0,0,Kia Picanto
+Automobile.tn,Occasion,95000.0,BMW,Série 4 Gran Coupé,2019.0,111000.0,Thermique,Automatique,7.0,1499.0,Berline,Ariana,0.0,7.0,15857.142857142857,0,BMW Série 4 Gran Coupé
+Baniola.tn,Occasion,27000.0,Peugeot,508,2012.0,455000.0,Thermique,Automatique,7.0,1600.0,Berline,Ariana,0.0,14.0,32500.0,0,Peugeot 508
+Baniola.tn,Occasion,30000.0,Volkswagen,Crafter,2013.0,,Thermique,Manuelle,,,,Sfax,1.0,13.0,,0,Volkswagen Crafter
+Baniola.tn,Occasion,44500.0,Citroen,Berlingo,2012.0,303000.0,Thermique,Automatique,,1600.0,Utilitaire,Monastir,1.0,14.0,21642.85714285714,0,Citroen Berlingo
+Baniola.tn,Neuf,76900.0,Mahindra,Pick-up DC,2026.0,0.0,Thermique,Manuelle,7.0,2179.0,Pick up,Concessionnaire,1.0,0.0,0.0,0,Mahindra Pick-up DC
+Automobile.tn,Occasion,65000.0,GWM,Haval H6,2019.0,135000.0,Thermique,Automatique,9.0,1499.0,SUV,Sousse,0.0,,,0,GWM Haval H6
+Baniola.tn,Occasion,35000.0,Peugeot,Partner,2013.0,160000.0,Thermique,Manuelle,,,,Gabès,0.0,13.0,12307.692307692309,0,Peugeot Partner
+Baniola.tn,Occasion,35000.0,BMW,318,2008.0,330000.0,Thermique,Manuelle,7.0,,Berline,Zaghouan,1.0,18.0,18333.333333333332,0,BMW 318
+Baniola.tn,Occasion,40000.0,Volkswagen,Golf,2012.0,380000.0,Thermique,Manuelle,,,Compacte,Tunis,1.0,14.0,27142.85714285714,0,Volkswagen Golf
+Baniola.tn,Occasion,18000.0,Peugeot,206,2002.0,252000.0,Thermique,Manuelle,4.0,,Citadine,Sousse,0.0,24.0,10500.0,0,Peugeot 206
+Baniola.tn,Occasion,23000.0,Peugeot,107,2011.0,200000.0,Thermique,Manuelle,,,,La Manouba,0.0,15.0,13333.333333333334,0,Peugeot 107
+Automobile.tn,Occasion,69000.0,GWM,Haval H6,2023.0,142500.0,Thermique,Automatique,8.0,1499.0,SUV,Tunis,0.0,3.0,47500.0,0,GWM Haval H6
+Automobile.tn,Occasion,65000.0,BMW,Série 4 Gran Coupé,2016.0,172000.0,Thermique,Automatique,7.0,,Berline,Tunis,0.0,10.0,17200.0,0,BMW Série 4 Gran Coupé
+Automobile.tn,Occasion,139000.0,Mercedes-Benz,GLC Coupé,2017.0,161000.0,Thermique,Automatique,11.0,2143.0,SUV,Sfax,1.0,9.0,17888.88888888889,0,Mercedes-Benz GLC Coupé
+Baniola.tn,Occasion,46000.0,Dongfeng,SX5,2022.0,170000.0,Thermique,Manuelle,,,,Nabeul,0.0,4.0,42500.0,0,Dongfeng SX5
+Automobile.tn,Occasion,40000.0,Audi,A3 Berline,2014.0,280000.0,Thermique,Manuelle,5.0,1197.0,Berline,Jendouba,0.0,12.0,23333.333333333332,0,Audi A3 Berline
+Automobile.tn,Occasion,50000.0,Peugeot,208,2025.0,30000.0,Thermique,Manuelle,4.0,1199.0,Citadine,Ben Arous,0.0,1.0,30000.0,0,Peugeot 208
+Automobile.tn,Occasion,42500.0,Citroen,C3,2024.0,25000.0,Thermique,Manuelle,4.0,,SUV,La Manouba,0.0,2.0,12500.0,0,Citroen C3
+Baniola.tn,Occasion,70000.0,Mercedes-Benz,Classe C,2014.0,250000.0,Thermique,Automatique,8.0,1800.0,Berline,Ariana,0.0,12.0,20833.333333333332,0,Mercedes-Benz Classe C
+Automobile.tn,Neuf,159000.0,Nissan,Navara,2026.0,0.0,Thermique,Automatique,10.0,2488.0,Pick up,Concessionnaire,1.0,0.0,0.0,0,Nissan Navara
+Baniola.tn,Occasion,30000.0,Nissan,Micra,2020.0,140000.0,Thermique,Manuelle,5.0,1200.0,,Ariana,0.0,6.0,23333.333333333332,0,Nissan Micra
+Baniola.tn,Occasion,47000.0,Citroen,C4 CACTUS,2019.0,96000.0,Thermique,Manuelle,5.0,1300.0,Compacte,Tunis,0.0,7.0,13714.285714285714,0,Citroen C4 CACTUS
+Baniola.tn,Occasion,31000.0,Volkswagen,Polo,2016.0,295000.0,Thermique,Manuelle,,,Compacte,Sidi Bouzid,0.0,10.0,29500.0,0,Volkswagen Polo
+Automobile.tn,Occasion,48000.0,Hyundai,Grand i10,2022.0,65000.0,Thermique,Automatique,5.0,1197.0,Citadine,Tunis,0.0,4.0,16250.0,0,Hyundai Grand i10
+Automobile.tn,Occasion,128000.0,BMW,X6,2016.0,233000.0,Thermique,Automatique,16.0,2993.0,SUV,Tunis,1.0,10.0,23300.0,0,BMW X6
+Baniola.tn,Occasion,25000.0,Seat,Ibiza,2015.0,210000.0,Thermique,Manuelle,,,Compacte,Ariana,0.0,11.0,19090.909090909092,0,Seat Ibiza
+Automobile.tn,Occasion,93000.0,Audi,A3 Berline,2023.0,99650.0,Thermique,Automatique,8.0,1395.0,Berline,Ariana,0.0,3.0,33216.666666666664,0,Audi A3 Berline
+Baniola.tn,Occasion,36000.0,Fiat,Doblo,2025.0,10000.0,Thermique,Automatique,,,,La Manouba,1.0,1.0,10000.0,0,Fiat Doblo
+Baniola.tn,Occasion,30000.0,Peugeot,3008,2012.0,170000.0,Thermique,Manuelle,9.0,1600.0,SUV,Kasserine,0.0,14.0,12142.857142857143,0,Peugeot 3008
+Baniola.tn,Occasion,100000.0,Jaguar,F-Pace,2017.0,144000.0,Thermique,Manuelle,10.0,2000.0,SUV,Sousse,1.0,9.0,16000.0,0,Jaguar F-Pace
+Baniola.tn,Occasion,69900.0,Volkswagen,Caddy,2024.0,63387.0,Thermique,Manuelle,7.0,2000.0,Utilitaire,Nabeul,1.0,2.0,31693.5,0,Volkswagen Caddy
+Automobile.tn,Neuf,123046.0,Changan,Hunter,2026.0,0.0,Thermique,Manuelle,6.0,1910.0,Pick up,Concessionnaire,1.0,0.0,0.0,0,Changan Hunter
+Automobile.tn,Occasion,53500.0,Geely,GX3 Pro,2025.0,32000.0,Thermique,Automatique,6.0,1498.0,SUV,Tunis,0.0,1.0,32000.0,0,Geely GX3 Pro
+Automobile.tn,Occasion,63000.0,Peugeot,3008,2019.0,75000.0,Thermique,Automatique,7.0,1199.0,SUV,Tunis,0.0,7.0,10714.285714285714,0,Peugeot 3008
+Baniola.tn,Occasion,32000.0,Citroen,Berlingo,2012.0,300000.0,Thermique,Manuelle,6.0,1600.0,,Béja,1.0,14.0,21428.571428571428,0,Citroen Berlingo
+Baniola.tn,Occasion,35500.0,BMW,318,2007.0,220000.0,Thermique,Manuelle,7.0,,Berline,Ariana,0.0,19.0,11578.947368421053,0,BMW 318
+Baniola.tn,Occasion,51000.0,Ssangyong,Tivoli,2021.0,94000.0,Thermique,Manuelle,,,,Sousse,0.0,5.0,18800.0,0,Ssangyong Tivoli
+Baniola.tn,Occasion,80000.0,Mercedes-Benz,Sprinter,2022.0,110000.0,Thermique,Manuelle,,,,Tataouine,1.0,4.0,27500.0,0,Mercedes-Benz Sprinter
+Baniola.tn,Occasion,29000.0,Geely,GK-GS,2021.0,175000.0,Thermique,Manuelle,6.0,1500.0,Berline,Ariana,0.0,5.0,35000.0,0,Geely GK-GS
+Automobile.tn,Occasion,142000.0,Audi,Q3 Sportback,2022.0,21800.0,Thermique,Automatique,11.0,1984.0,SUV,Bizerte,0.0,4.0,5450.0,0,Audi Q3 Sportback
+Automobile.tn,Occasion,64000.0,Kia,Sportage,2015.0,168000.0,Thermique,Automatique,10.0,2000.0,SUV,Ariana,0.0,11.0,15272.727272727272,0,Kia Sportage
+Automobile.tn,Occasion,44000.0,Volkswagen,Golf 7,2013.0,253000.0,Thermique,Automatique,5.0,,Citadine,Ariana,0.0,13.0,19461.53846153846,0,Volkswagen Golf 7
+Baniola.tn,Occasion,43000.0,Hyundai,i20,2020.0,145000.0,Thermique,Manuelle,,,Compacte,Ariana,0.0,6.0,24166.666666666668,0,Hyundai i20
+Baniola.tn,Occasion,137000.0,Mercedes-Benz,Classe C,2022.0,120000.0,Thermique,Automatique,9.0,1500.0,Berline,Sidi Bouzid,0.0,4.0,30000.0,0,Mercedes-Benz Classe C
+Baniola.tn,Occasion,18500.0,Peugeot,206,2007.0,280000.0,Thermique,Manuelle,,,Berline,Sousse,0.0,19.0,14736.842105263158,0,Peugeot 206
+Baniola.tn,Occasion,32000.0,Suzuki,S-Presso,2021.0,60000.0,Thermique,Manuelle,,,Compacte,Tunis,0.0,5.0,12000.0,0,Suzuki S-Presso
+Automobile.tn,Occasion,150000.0,Land Rover,Range Rover Sport,2015.0,196000.0,Thermique,Automatique,43.0,5000.0,SUV,Ben Arous,0.0,11.0,17818.18181818182,0,Land Rover Range Rover Sport
+Automobile.tn,Neuf,80900.0,Opel,Crossland,2026.0,0.0,Thermique,Automatique,6.0,1199.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Opel Crossland
+Baniola.tn,Occasion,19900.0,Fiat,Grande Punto,2010.0,300000.0,Thermique,Manuelle,5.0,,Citadine,Ben Arous,0.0,16.0,18750.0,0,Fiat Grande Punto
+Baniola.tn,Occasion,76000.0,Kia,Sportage,2020.0,190000.0,Thermique,Automatique,7.0,,SUV,Nabeul,0.0,6.0,31666.666666666668,0,Kia Sportage
+Baniola.tn,Occasion,60000.0,Kia,SORENTO,2015.0,215000.0,Thermique,Automatique,,,SUV,Tunis,1.0,11.0,19545.454545454544,0,Kia SORENTO
+Baniola.tn,Occasion,73000.0,Nissan,Juke,2022.0,90000.0,Thermique,Automatique,,,SUV,Ariana,0.0,4.0,22500.0,0,Nissan Juke
+Automobile.tn,Occasion,69000.0,Mercedes-Benz,Classe C,2014.0,260000.0,Thermique,Automatique,8.0,1599.0,Berline,Tunis,0.0,12.0,21666.666666666668,0,Mercedes-Benz Classe C
+Baniola.tn,Occasion,32000.0,Peugeot,2008,2014.0,155000.0,Thermique,Manuelle,5.0,1200.0,,Bizerte,0.0,12.0,12916.666666666666,0,Peugeot 2008
+Automobile.tn,Occasion,75000.0,Volkswagen,T-Cross,2023.0,88000.0,Thermique,Manuelle,5.0,1000.0,SUV,Tunis,0.0,3.0,29333.333333333332,0,Volkswagen T-Cross
+Baniola.tn,Occasion,152000.0,Mercedes-Benz,Classe Cla,2025.0,21000.0,Hybride,Automatique,9.0,1300.0,Berline,Tunis,0.0,1.0,21000.0,0,Mercedes-Benz Classe Cla
+Baniola.tn,Occasion,13000.0,Ford,Transit,2001.0,,Thermique,Manuelle,,,,Kairouan,1.0,25.0,,0,Ford Transit
+Automobile.tn,Occasion,105000.0,MG,MG HS Hybrid+,2026.0,13000.0,Hybride,Automatique,7.0,1496.0,SUV,Sousse,0.0,0.0,13000.0,0,MG MG HS Hybrid+
+Baniola.tn,Occasion,25500.0,Ford,Fiesta,2010.0,267000.0,Thermique,Manuelle,5.0,1200.0,Compacte,Tunis,0.0,16.0,16687.5,0,Ford Fiesta
+Baniola.tn,Occasion,85000.0,Mercedes-Benz,Classe A,2020.0,45800.0,Thermique,Automatique,,,Compacte,Tunis,0.0,6.0,7633.333333333333,0,Mercedes-Benz Classe A
+Baniola.tn,Occasion,31000.0,Volkswagen,Amarok,2016.0,200000.0,Thermique,Manuelle,,,Pick up,Tunis,0.0,10.0,20000.0,0,Volkswagen Amarok
+Automobile.tn,Neuf,94500.0,Renault,Master,2026.0,0.0,Thermique,Manuelle,7.0,1997.0,Utilitaire,Concessionnaire,1.0,0.0,0.0,0,Renault Master
+Baniola.tn,Occasion,11000.0,Opel,Corsa,2011.0,,Thermique,Manuelle,,,,Kairouan,0.0,15.0,,0,Opel Corsa
+Baniola.tn,Occasion,32000.0,Citroen,DS3,2015.0,170000.0,Thermique,Automatique,,1600.0,Compacte,Tunis,0.0,11.0,15454.545454545454,0,Citroen DS3
+Baniola.tn,Occasion,54000.0,Peugeot,2008,2021.0,64000.0,Thermique,Manuelle,5.0,1200.0,Berline,Médenine,0.0,5.0,12800.0,0,Peugeot 2008
+Automobile.tn,Occasion,160000.0,Volkswagen,Tiguan,2024.0,70000.0,Thermique,Automatique,8.0,1395.0,SUV,Sousse,0.0,2.0,35000.0,0,Volkswagen Tiguan
+Baniola.tn,Occasion,35000.0,Mini,,2012.0,155000.0,Thermique,Manuelle,,,,Sfax,0.0,14.0,11071.42857142857,0,Mini Inconnu
+Baniola.tn,Occasion,32000.0,Mahindra,KUV 100,2023.0,25000.0,Thermique,Manuelle,,,SUV,Gafsa,0.0,3.0,8333.333333333334,0,Mahindra KUV 100
+Baniola.tn,Occasion,13000.0,Citroen,Berlingo,2012.0,380000.0,Thermique,Manuelle,,,,Tunis,1.0,14.0,27142.85714285714,0,Citroen Berlingo
+Automobile.tn,Occasion,41000.0,Hyundai,i20,2021.0,136000.0,Thermique,Manuelle,5.0,1197.0,Citadine,Ben Arous,0.0,5.0,27200.0,0,Hyundai i20
+Automobile.tn,Neuf,89980.0,Seat,Arona,2026.0,0.0,Thermique,Automatique,6.0,999.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Seat Arona
+Baniola.tn,Occasion,31000.0,Mercedes-Benz,Classe E,2002.0,310000.0,Thermique,Automatique,,,,Ariana,1.0,24.0,12916.666666666666,0,Mercedes-Benz Classe E
+Baniola.tn,Occasion,40000.0,Volkswagen,Tiguan,2011.0,260000.0,Thermique,Manuelle,,,SUV,Sidi Bouzid,0.0,15.0,17333.333333333332,0,Volkswagen Tiguan
+Automobile.tn,Occasion,149000.0,BMW,X3,2022.0,76000.0,Hybride rechargeable,Automatique,10.0,1998.0,SUV,Tunis,0.0,4.0,19000.0,0,BMW X3
+Baniola.tn,Occasion,22000.0,Fiat,Grande Punto,2009.0,220000.0,Thermique,Manuelle,,,,Kasserine,0.0,17.0,12941.176470588236,0,Fiat Grande Punto
+Automobile.tn,Occasion,140000.0,Audi,Q5 Sportback,2022.0,88000.0,Hybride rechargeable,Automatique,16.0,1980.0,SUV,Monastir,0.0,4.0,22000.0,0,Audi Q5 Sportback
+Baniola.tn,Occasion,25000.0,Peugeot,207,2011.0,200000.0,Thermique,Manuelle,5.0,1100.0,Berline,Tunis,0.0,15.0,13333.333333333334,0,Peugeot 207
+Automobile.tn,Occasion,57000.0,GWM,Haval H6,2018.0,150000.0,Thermique,Automatique,9.0,1497.0,SUV,Ariana,0.0,8.0,18750.0,0,GWM Haval H6
+Automobile.tn,Occasion,65000.0,MG,MG HS,2019.0,29000.0,Thermique,Automatique,10.0,1490.0,SUV,Sousse,0.0,,,0,MG MG HS
+Automobile.tn,Neuf,267770.0,Mitsubishi,Pajero Sport,2026.0,0.0,Thermique,Automatique,11.0,2442.0,SUV,Concessionnaire,1.0,0.0,0.0,0,Mitsubishi Pajero Sport
+Baniola.tn,Occasion,33000.0,Volkswagen,New Beetle,2012.0,340000.0,Thermique,Manuelle,6.0,1200.0,Coupé,Bizerte,0.0,14.0,24285.714285714286,0,Volkswagen New Beetle
+Automobile.tn,Neuf,92400.0,Citroen,C4 X,2026.0,0.0,Thermique,Automatique,7.0,1199.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Citroen C4 X
+Baniola.tn,Occasion,22000.0,Renault,Clio,2006.0,442000.0,Thermique,Manuelle,4.0,1200.0,Citadine,Sousse,0.0,20.0,22100.0,0,Renault Clio
+Baniola.tn,Occasion,35000.0,Kia,Picanto,2020.0,80000.0,Thermique,Manuelle,4.0,1000.0,Citadine,Médenine,0.0,6.0,13333.333333333334,0,Kia Picanto
+Automobile.tn,Occasion,209000.0,Jeep,Wrangler Unlimited,2024.0,9000.0,Hybride rechargeable,Automatique,17.0,2000.0,SUV,Tunis,0.0,2.0,4500.0,0,Jeep Wrangler Unlimited
+Automobile.tn,Occasion,26000.0,Fiat,500,2011.0,193000.0,Thermique,Manuelle,4.0,2000.0,Citadine,Sousse,0.0,15.0,12866.666666666666,0,Fiat 500
+Automobile.tn,Neuf,86980.0,Skoda,Slavia,2026.0,0.0,Thermique,Automatique,6.0,999.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Skoda Slavia
+Automobile.tn,Occasion,45000.0,Mazda,CX-5,2014.0,300000.0,Thermique,Automatique,9.0,1997.0,SUV,Ben Arous,0.0,12.0,25000.0,0,Mazda CX-5
+Baniola.tn,Occasion,49500.0,Peugeot,Partner,2022.0,80000.0,Thermique,Manuelle,5.0,1500.0,Utilitaire,Nabeul,1.0,4.0,20000.0,0,Peugeot Partner
+Automobile.tn,Occasion,33000.0,Audi,A3,2019.0,301000.0,Thermique,Manuelle,5.0,1600.0,Coupé,Ariana,1.0,,,0,Audi A3
+Automobile.tn,Neuf,209900.0,Mercedes-Benz,GLA,2026.0,0.0,Thermique,Automatique,9.0,1332.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Mercedes-Benz GLA
+Automobile.tn,Neuf,54000.0,Geely,EX2,2026.0,0.0,Electrique,Automatique,3.0,0.0,Compacte,Concessionnaire,0.0,0.0,0.0,0,Geely EX2
+Automobile.tn,Occasion,160000.0,Renault,Rafale,2026.0,0.0,Hybride,Automatique,8.0,,SUV,Ariana,0.0,0.0,0.0,0,Renault Rafale
+Baniola.tn,Occasion,36000.0,Nissan,Qashqai,2010.0,430000.0,Thermique,Manuelle,6.0,1500.0,SUV,Sousse,1.0,16.0,26875.0,0,Nissan Qashqai
+Baniola.tn,Occasion,85000.0,Mercedes-Benz,Classe C,2015.0,184000.0,Thermique,Automatique,,2000.0,Citadine,Tunis,0.0,11.0,16727.272727272728,0,Mercedes-Benz Classe C
+Automobile.tn,Occasion,64000.0,Toyota,C-HR,2019.0,118000.0,Thermique,Automatique,6.0,1197.0,SUV,Jendouba,0.0,,,0,Toyota C-HR
+Baniola.tn,Occasion,21500.0,Opel,Astra,2001.0,195000.0,Thermique,Manuelle,5.0,1200.0,,Gafsa,0.0,25.0,7800.0,0,Opel Astra
+Baniola.tn,Occasion,54000.0,Seat,Leon,2018.0,220000.0,Thermique,Manuelle,,,Compacte,Sfax,0.0,8.0,27500.0,0,Seat Leon
+Baniola.tn,Occasion,44000.0,Volkswagen,Caddy,2020.0,230000.0,Thermique,Manuelle,5.0,1600.0,,Tunis,1.0,6.0,38333.333333333336,0,Volkswagen Caddy
+Automobile.tn,Neuf,196980.0,Volkswagen,Tiguan,2026.0,0.0,Thermique,Automatique,8.0,1395.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Volkswagen Tiguan
+Automobile.tn,Neuf,134900.0,Lynk & Co,08,2026.0,0.0,Hybride rechargeable,Automatique,7.0,1499.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Lynk & Co 08
+Baniola.tn,Occasion,39000.0,Kia,Picanto,2021.0,85000.0,Thermique,Automatique,,,Compacte,Nabeul,0.0,5.0,17000.0,0,Kia Picanto
+Baniola.tn,Occasion,67000.0,Peugeot,3008,2020.0,128000.0,Thermique,Automatique,7.0,,SUV,Ariana,0.0,6.0,21333.333333333332,0,Peugeot 3008
+Automobile.tn,Occasion,79000.0,Land Rover,Range Rover Evoque,2014.0,120000.0,Thermique,Automatique,9.0,2179.0,SUV,Tunis,1.0,12.0,10000.0,0,Land Rover Range Rover Evoque
+Baniola.tn,Occasion,12500.0,Citroen,SAXO,2002.0,550000.0,Thermique,Manuelle,,,Compacte,La Manouba,0.0,24.0,22916.666666666668,0,Citroen SAXO
+Automobile.tn,Occasion,83000.0,Volkswagen,Tiguan,2022.0,153000.0,Hybride rechargeable,Automatique,8.0,,SUV,Sousse,0.0,4.0,38250.0,0,Volkswagen Tiguan
+Baniola.tn,Occasion,30000.0,Mercedes-Benz,Classe M,2002.0,200000.0,Thermique,Manuelle,5.0,,Pick up,Sfax,1.0,24.0,8333.333333333334,0,Mercedes-Benz Classe M
+Automobile.tn,Neuf,219900.0,IM Motors,IM7,2026.0,0.0,Electrique,Automatique,20.0,0.0,SUV,Concessionnaire,0.0,0.0,0.0,0,IM Motors IM7
+Automobile.tn,Occasion,85000.0,Skoda,Octavia,2023.0,77500.0,Thermique,Automatique,8.0,1395.0,Berline,Tunis,0.0,3.0,25833.333333333332,0,Skoda Octavia
+Automobile.tn,Neuf,66980.0,Seat,Ibiza,2026.0,0.0,Thermique,Manuelle,4.0,999.0,Citadine,Concessionnaire,0.0,0.0,0.0,0,Seat Ibiza
+Baniola.tn,Occasion,31000.0,Volkswagen,Golf 6,2010.0,330000.0,Thermique,Manuelle,,,,Ariana,1.0,16.0,20625.0,0,Volkswagen Golf 6
+Baniola.tn,Occasion,40000.0,Mazda,MAZDA3,2017.0,280000.0,Thermique,Manuelle,,,,Sousse,0.0,9.0,31111.11111111111,0,Mazda MAZDA3
+Baniola.tn,Occasion,75000.0,Volkswagen,T-Cross,2024.0,25000.0,Thermique,Manuelle,,,SUV,Ariana,0.0,2.0,12500.0,0,Volkswagen T-Cross
+Baniola.tn,Occasion,33000.0,Volkswagen,Jetta,2010.0,300000.0,Thermique,Manuelle,7.0,1600.0,Berline,Gabès,0.0,16.0,18750.0,0,Volkswagen Jetta
+Baniola.tn,Occasion,38000.0,Mitsubishi,Attrage,2017.0,140000.0,Thermique,Automatique,,,,Sfax,0.0,9.0,15555.555555555555,0,Mitsubishi Attrage
+Baniola.tn,Occasion,67000.0,Skoda,Kamiq,2021.0,120000.0,Thermique,Automatique,,,SUV,Ariana,0.0,5.0,24000.0,0,Skoda Kamiq
+Baniola.tn,Occasion,21000.0,Citroen,C3,2006.0,208000.0,Thermique,Manuelle,,,Compacte,Sfax,0.0,20.0,10400.0,0,Citroen C3
+Baniola.tn,Occasion,32000.0,Geely,GK-GS,2020.0,116000.0,Thermique,Manuelle,6.0,1500.0,Berline,Sousse,0.0,6.0,19333.333333333332,0,Geely GK-GS
+Automobile.tn,Occasion,28500.0,Seat,Ibiza,2012.0,190000.0,Thermique,Manuelle,5.0,999.0,Citadine,Gabès,0.0,14.0,13571.42857142857,0,Seat Ibiza
+Automobile.tn,Occasion,68000.0,Land Rover,Range Rover Evoque,2014.0,153000.0,Thermique,Automatique,9.0,2179.0,SUV,Tunis,1.0,12.0,12750.0,0,Land Rover Range Rover Evoque
+Baniola.tn,Occasion,115000.0,Honda,HR-V,2024.0,18000.0,Thermique,Automatique,7.0,,,Sousse,0.0,2.0,9000.0,0,Honda HR-V
+Automobile.tn,Occasion,74000.0,Peugeot,3008,2021.0,128000.0,Thermique,Automatique,9.0,1598.0,SUV,Ariana,0.0,5.0,25600.0,0,Peugeot 3008
+Baniola.tn,Occasion,69000.0,BMW,X3,2015.0,165000.0,Thermique,Automatique,,,SUV,Ariana,0.0,11.0,15000.0,0,BMW X3
+Automobile.tn,Neuf,37900.0,DFSK,K01H,2026.0,0.0,Thermique,Manuelle,6.0,1050.0,Pick up,Concessionnaire,0.0,0.0,0.0,0,DFSK K01H
+Baniola.tn,Occasion,35000.0,Kia,RIO,2016.0,215000.0,Thermique,Manuelle,5.0,,Berline,Monastir,0.0,10.0,21500.0,0,Kia RIO
+Automobile.tn,Occasion,50000.0,Hyundai,ix35,2012.0,240000.0,Thermique,Manuelle,7.0,1700.0,SUV,Tunis,1.0,14.0,17142.85714285714,0,Hyundai ix35
+Automobile.tn,Occasion,67000.0,Audi,A6,2013.0,140000.0,Thermique,Automatique,10.0,2000.0,Berline,Sousse,0.0,13.0,10769.23076923077,0,Audi A6
+Automobile.tn,Occasion,99000.0,Cupra,Leon,2023.0,73000.0,Thermique,Automatique,8.0,1395.0,Compacte,Tunis,0.0,3.0,24333.333333333332,0,Cupra Leon
+Automobile.tn,Neuf,149980.0,Kia,Sportage PHEV,2026.0,0.0,Hybride rechargeable,Automatique,10.0,1598.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Kia Sportage PHEV
+Baniola.tn,Occasion,200000.0,Jeep,Wrangler,2024.0,60000.0,Hybride,Automatique,,2000.0,SUV,Médenine,0.0,2.0,30000.0,0,Jeep Wrangler
+Baniola.tn,Occasion,44000.0,Volkswagen,Golf 7,2015.0,240000.0,Thermique,Automatique,,,,Sousse,0.0,11.0,21818.18181818182,0,Volkswagen Golf 7
+Automobile.tn,Neuf,366900.0,BMW,Série 4 Coupé,2026.0,0.0,Thermique,Automatique,10.0,1998.0,Coupé,Concessionnaire,0.0,0.0,0.0,0,BMW Série 4 Coupé
+Baniola.tn,Neuf,87900.0,Peugeot,2008,2026.0,0.0,Thermique,Automatique,7.0,1199.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Peugeot 2008
+Baniola.tn,Occasion,90000.0,Honda,CR-V,2023.0,140000.0,Hybride,Automatique,,,,Monastir,0.0,3.0,46666.666666666664,0,Honda CR-V
+Automobile.tn,Neuf,560000.0,Toyota,Land Cruiser 300,2026.0,0.0,Thermique,Automatique,21.0,3346.0,SUV,Concessionnaire,1.0,0.0,0.0,0,Toyota Land Cruiser 300
+Automobile.tn,Occasion,130000.0,Volkswagen,T-roc,2023.0,80000.0,Thermique,Automatique,8.0,1500.0,SUV,Ben Arous,0.0,3.0,26666.666666666668,0,Volkswagen T-roc
+Baniola.tn,Occasion,86000.0,Mercedes-Benz,200,2016.0,166000.0,Thermique,Automatique,7.0,1600.0,Berline,Tunis,1.0,10.0,16600.0,0,Mercedes-Benz 200
+Baniola.tn,Occasion,71000.0,Audi,Q3,2018.0,61.0,Thermique,Automatique,6.0,1000.0,,Tunis,0.0,8.0,7.625,0,Audi Q3
+Baniola.tn,Occasion,36000.0,Suzuki,Celerio,2023.0,45000.0,Thermique,Manuelle,4.0,1200.0,Citadine,Ben Arous,0.0,3.0,15000.0,0,Suzuki Celerio
+Baniola.tn,Occasion,17500.0,Renault,Clio,2001.0,285000.0,Thermique,Manuelle,4.0,1200.0,Compacte,Nabeul,0.0,25.0,11400.0,0,Renault Clio
+Baniola.tn,Neuf,69900.0,Opel,Corsa,2026.0,0.0,Thermique,Manuelle,5.0,1199.0,Citadine,Concessionnaire,0.0,0.0,0.0,0,Opel Corsa
+Baniola.tn,Occasion,26000.0,Citroen,C5,2012.0,220000.0,Thermique,Automatique,,,Berline,Tunis,0.0,14.0,15714.285714285714,0,Citroen C5
+Baniola.tn,Occasion,39000.0,Fiat,Fiorino,2022.0,48500.0,Thermique,Manuelle,,,,La Manouba,1.0,4.0,12125.0,0,Fiat Fiorino
+Automobile.tn,Occasion,28500.0,Peugeot,208,2015.0,146000.0,Thermique,Manuelle,5.0,1199.0,Citadine,Tunis,0.0,11.0,13272.727272727272,0,Peugeot 208
+Baniola.tn,Occasion,13000.0,Opel,Corsa,2002.0,300000.0,Thermique,Manuelle,4.0,1000.0,Compacte,Monastir,0.0,24.0,12500.0,0,Opel Corsa
+Baniola.tn,Occasion,33000.0,Peugeot,508,2016.0,214000.0,Thermique,Automatique,9.0,1600.0,Berline,Tunis,0.0,10.0,21400.0,0,Peugeot 508
+Baniola.tn,Occasion,39000.0,Volkswagen,Passat,2011.0,125000.0,Thermique,Automatique,9.0,1800.0,,Tunis,0.0,15.0,8333.333333333334,0,Volkswagen Passat
+Baniola.tn,Occasion,60000.0,Citroen,Berlingo,2021.0,180000.0,Thermique,Automatique,,,,Sfax,1.0,5.0,36000.0,0,Citroen Berlingo
+Automobile.tn,Neuf,99950.0,MG,MG S6,2026.0,0.0,Electrique,Automatique,5.0,0.0,SUV,Concessionnaire,0.0,0.0,0.0,0,MG MG S6
+Baniola.tn,Occasion,22500.0,Citroen,C-Elysée,2015.0,200000.0,Thermique,Manuelle,,,Berline,Tunis,0.0,11.0,18181.81818181818,0,Citroen C-Elysée
+Baniola.tn,Occasion,22000.0,Opel,Astra,2007.0,380000.0,Thermique,Manuelle,,,Compacte,Gabès,0.0,19.0,20000.0,0,Opel Astra
+Automobile.tn,Occasion,275000.0,Mercedes-Benz,GLC Coupé,2026.0,8245.0,Hybride rechargeable,Automatique,11.0,2000.0,Coupé,Ariana,0.0,0.0,8245.0,0,Mercedes-Benz GLC Coupé
+Baniola.tn,Occasion,49000.0,Honda,,2022.0,70000.0,Thermique,Automatique,6.0,1500.0,Berline,Sfax,0.0,4.0,17500.0,0,Honda Inconnu
+Automobile.tn,Occasion,41000.0,Seat,Leon SC,2018.0,271000.0,Thermique,Manuelle,6.0,1197.0,Compacte,Ben Arous,0.0,8.0,33875.0,0,Seat Leon SC
+Automobile.tn,Occasion,50000.0,Audi,Q5,2019.0,211000.0,Thermique,Automatique,13.0,2000.0,SUV,Sfax,0.0,,,0,Audi Q5
+Automobile.tn,Neuf,104900.0,Fiat,Doblo Combi,2026.0,0.0,Thermique,Manuelle,5.0,1560.0,Monospace,Concessionnaire,1.0,0.0,0.0,0,Fiat Doblo Combi
+Automobile.tn,Occasion,23300.0,Mercedes-Benz,Classe B,2006.0,280000.0,Thermique,Automatique,6.0,1500.0,Monospace,Sousse,0.0,20.0,14000.0,0,Mercedes-Benz Classe B
+Baniola.tn,Neuf,28457.0,Suzuki,Celerio Populaire,2026.0,0.0,Thermique,Manuelle,4.0,998.0,Citadine,Concessionnaire,0.0,0.0,0.0,1,Suzuki Celerio Populaire
+Automobile.tn,Occasion,44000.0,Hyundai,Grand i10,2024.0,46000.0,Thermique,Manuelle,4.0,998.0,Citadine,Tunis,0.0,2.0,23000.0,0,Hyundai Grand i10
+Automobile.tn,Occasion,31500.0,Mahindra,KUV 100,2023.0,71000.0,Thermique,Manuelle,5.0,1198.0,SUV,Sfax,0.0,3.0,23666.666666666668,0,Mahindra KUV 100
+Automobile.tn,Occasion,33000.0,Volkswagen,Jetta,2012.0,440000.0,Thermique,Automatique,5.0,1599.0,Berline,Ben Arous,1.0,14.0,31428.571428571428,0,Volkswagen Jetta
+Baniola.tn,Occasion,20000.0,Citroen,C4,2007.0,390000.0,Thermique,Manuelle,,,,Ben Arous,0.0,19.0,20526.315789473683,0,Citroen C4
+Baniola.tn,Occasion,75000.0,Seat,Arona FR,2021.0,127000.0,Thermique,Automatique,6.0,1600.0,SUV,Ariana,0.0,5.0,25400.0,0,Seat Arona FR
+Automobile.tn,Occasion,39000.0,Mazda,2 Sedan,2017.0,90000.0,Thermique,Manuelle,6.0,1498.0,Berline,Ariana,0.0,9.0,10000.0,0,Mazda 2 Sedan
+Baniola.tn,Occasion,22000.0,Chevrolet,Aveo,2011.0,240000.0,Thermique,Manuelle,5.0,1600.0,Compacte,Ben Arous,0.0,15.0,16000.0,0,Chevrolet Aveo
+Baniola.tn,Occasion,85000.0,MG,MG RX5,2025.0,15000.0,Thermique,Automatique,10.0,1500.0,SUV,Ariana,0.0,1.0,15000.0,0,MG MG RX5
+Automobile.tn,Occasion,95000.0,Volkswagen,Golf 8,2023.0,74000.0,Thermique,Automatique,8.0,1395.0,Compacte,Tunis,0.0,3.0,24666.666666666668,0,Volkswagen Golf 8
+Automobile.tn,Neuf,189900.0,BYD,Tang EV,2026.0,0.0,Electrique,Automatique,9.0,0.0,SUV,Concessionnaire,0.0,0.0,0.0,0,BYD Tang EV
+Automobile.tn,Occasion,55000.0,BMW,Série 1,2016.0,160000.0,Thermique,Automatique,7.0,1499.0,Compacte,Sousse,0.0,10.0,16000.0,0,BMW Série 1
+Automobile.tn,Occasion,17900.0,Opel,Astra,2003.0,310000.0,Thermique,Manuelle,5.0,1700.0,Compacte,Ben Arous,1.0,23.0,13478.260869565218,0,Opel Astra
+Baniola.tn,Occasion,28000.0,Peugeot,208,2019.0,85000.0,Thermique,Manuelle,,,Compacte,Nabeul,0.0,7.0,12142.857142857143,0,Peugeot 208
+Baniola.tn,Occasion,26500.0,Renault,Master,2011.0,188000.0,Thermique,Manuelle,,,Utilitaire,Nabeul,1.0,15.0,12533.333333333334,0,Renault Master
+Baniola.tn,Occasion,41000.0,Renault,Clio,2020.0,78000.0,Thermique,Manuelle,4.0,3000.0,Compacte,Tunis,0.0,6.0,13000.0,0,Renault Clio
+Automobile.tn,Occasion,90000.0,Honda,CR-V,2023.0,130.0,Hybride,Automatique,7.0,2000.0,SUV,Monastir,0.0,3.0,43.333333333333336,0,Honda CR-V
+Baniola.tn,Occasion,24000.0,Citroen,C-Elysée,2017.0,290000.0,Thermique,Manuelle,,,Berline,Jendouba,0.0,9.0,32222.222222222223,0,Citroen C-Elysée
+Baniola.tn,Occasion,49000.0,Audi,Q7,2007.0,361000.0,Thermique,Automatique,,3000.0,SUV,Tunis,1.0,19.0,19000.0,0,Audi Q7
+Baniola.tn,Occasion,34000.0,Renault,Clio,2017.0,180000.0,Thermique,Manuelle,,,Compacte,Tunis,0.0,9.0,20000.0,0,Renault Clio
+Baniola.tn,Occasion,9500.0,Ford,Fiesta,1998.0,145000.0,Thermique,Manuelle,5.0,1600.0,Compacte,Sfax,0.0,28.0,5178.571428571428,0,Ford Fiesta
+Baniola.tn,Occasion,110000.0,Volkswagen,Amarok,2018.0,300000.0,Thermique,Automatique,,,Pick up,Ben Arous,1.0,8.0,37500.0,0,Volkswagen Amarok
+Automobile.tn,Neuf,184900.0,BMW,Série 2 Gran Coupé,2026.0,0.0,Thermique,Automatique,8.0,1499.0,Berline,Concessionnaire,0.0,0.0,0.0,0,BMW Série 2 Gran Coupé
+Automobile.tn,Occasion,79000.0,Hyundai,i30 Fastback,2023.0,23000.0,Thermique,Automatique,7.0,998.0,Berline,Ben Arous,0.0,3.0,7666.666666666667,0,Hyundai i30 Fastback
+Baniola.tn,Occasion,52000.0,MG,MG5,2023.0,47000.0,Thermique,Manuelle,6.0,1500.0,Berline,La Manouba,0.0,3.0,15666.666666666666,0,MG MG5
+Baniola.tn,Occasion,13500.0,Peugeot,106,1998.0,290000.0,Thermique,Manuelle,,,Compacte,Tunis,0.0,28.0,10357.142857142857,0,Peugeot 106
+Automobile.tn,Neuf,171500.0,Ford,Ranger,2026.0,0.0,Thermique,Automatique,9.0,1996.0,Pick up,Concessionnaire,1.0,0.0,0.0,0,Ford Ranger
+Baniola.tn,Occasion,70000.0,Hyundai,Creta,2015.0,200000.0,Thermique,Automatique,7.0,1700.0,SUV,Tunis,0.0,11.0,18181.81818181818,0,Hyundai Creta
+Baniola.tn,Occasion,22700.0,Peugeot,307,2007.0,300000.0,Thermique,Manuelle,6.0,,,Ariana,0.0,19.0,15789.473684210527,0,Peugeot 307
+Automobile.tn,Occasion,76000.0,Opel,Mokka,2022.0,40000.0,Thermique,Manuelle,6.0,1200.0,SUV,Ben Arous,0.0,4.0,10000.0,0,Opel Mokka
+Baniola.tn,Occasion,35000.0,Citroen,C4 II,2012.0,300000.0,Thermique,Manuelle,5.0,1600.0,Berline,La Manouba,1.0,14.0,21428.571428571428,0,Citroen C4 II
+Automobile.tn,Occasion,39500.0,Suzuki,Ciaz,2021.0,130000.0,Thermique,Automatique,6.0,1462.0,Berline,Ariana,0.0,5.0,26000.0,0,Suzuki Ciaz
+Baniola.tn,Occasion,29000.0,Citroen,C5,2010.0,220000.0,Thermique,Manuelle,,,,Zaghouan,1.0,16.0,13750.0,0,Citroen C5
+Baniola.tn,Occasion,43000.0,Porsche,911,2006.0,200000.0,Thermique,Automatique,,,,Ben Arous,0.0,20.0,10000.0,0,Porsche 911
+Automobile.tn,Occasion,85000.0,Kia,Sportage,2021.0,147000.0,Thermique,Automatique,7.0,1400.0,SUV,Kairouan,1.0,5.0,29400.0,0,Kia Sportage
+Automobile.tn,Occasion,84000.0,Toyota,Land Cruiser,1998.0,510000.0,Thermique,Automatique,17.0,,SUV,Tunis,1.0,28.0,18214.285714285714,0,Toyota Land Cruiser
+Baniola.tn,Occasion,85000.0,Volkswagen,Golf 7,2021.0,63000.0,Hybride,Automatique,,,Compacte,Tunis,0.0,5.0,12600.0,0,Volkswagen Golf 7
+Baniola.tn,Occasion,42000.0,Renault,Megane,2018.0,185000.0,Thermique,,,,,Tunis,0.0,8.0,23125.0,0,Renault Megane
+Automobile.tn,Neuf,74900.0,Tata,Xenon X2 Double Cabine 4x2,2026.0,0.0,Thermique,Manuelle,7.0,2179.0,Pick up,Concessionnaire,1.0,0.0,0.0,0,Tata Xenon X2 Double Cabine 4x2
+Automobile.tn,Occasion,78000.0,Skoda,Karoq,2021.0,114000.0,Thermique,Automatique,8.0,1395.0,SUV,Nabeul,0.0,5.0,22800.0,0,Skoda Karoq
+Automobile.tn,Neuf,129800.0,Toyota,bZ4X,2026.0,0.0,Electrique,Automatique,5.0,0.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Toyota bZ4X
+Baniola.tn,Occasion,48000.0,Mercedes-Benz,Classe A,2016.0,200000.0,Thermique,Manuelle,6.0,1600.0,Compacte,Ben Arous,0.0,10.0,20000.0,0,Mercedes-Benz Classe A
+Baniola.tn,Occasion,47000.0,Kia,RIO,2020.0,140000.0,Thermique,Manuelle,,,,Tunis,0.0,6.0,23333.333333333332,0,Kia RIO
+Baniola.tn,Occasion,40000.0,MG,MG ZS,2023.0,135000.0,Thermique,Automatique,,,,Ben Arous,0.0,3.0,45000.0,0,MG MG ZS
+Baniola.tn,Occasion,35200.0,Seat,Leon,2014.0,225000.0,Thermique,Automatique,6.0,1200.0,Compacte,Tunis,0.0,12.0,18750.0,0,Seat Leon
+Automobile.tn,Occasion,28000.0,Mazda,2 Sedan,2016.0,240000.0,Thermique,Manuelle,6.0,1498.0,Berline,Sousse,0.0,10.0,24000.0,0,Mazda 2 Sedan
+Baniola.tn,Occasion,46500.0,Kia,RIO,2022.0,125000.0,Thermique,Manuelle,,,Berline,Tunis,0.0,4.0,31250.0,0,Kia RIO
+Automobile.tn,Neuf,159980.0,Kia,Sportage PHEV,2026.0,0.0,Hybride rechargeable,Automatique,10.0,1598.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Kia Sportage PHEV
+Baniola.tn,Occasion,48000.0,Volkswagen,Polo,2019.0,110000.0,Thermique,Manuelle,5.0,1400.0,Berline,Ariana,0.0,7.0,15714.285714285714,0,Volkswagen Polo
+Baniola.tn,Occasion,85000.0,Kia,CEED,2022.0,118000.0,Hybride,Automatique,5.0,1600.0,Compacte,Ben Arous,0.0,4.0,29500.0,0,Kia CEED
+Baniola.tn,Occasion,23000.0,Opel,Astra,2009.0,300000.0,Thermique,Manuelle,5.0,1300.0,,Kairouan,1.0,17.0,17647.058823529413,0,Opel Astra
+Automobile.tn,Occasion,81000.0,GWM,Haval H6,2022.0,77000.0,Thermique,Automatique,8.0,1499.0,SUV,Sousse,0.0,4.0,19250.0,0,GWM Haval H6
+Baniola.tn,Occasion,61000.0,Peugeot,3008,2018.0,190000.0,Thermique,Manuelle,6.0,1600.0,,Bizerte,1.0,8.0,23750.0,0,Peugeot 3008
+Baniola.tn,Occasion,37500.0,Volkswagen,Golf 7,2013.0,220000.0,Thermique,Manuelle,5.0,1200.0,Citadine,Ben Arous,0.0,13.0,16923.076923076922,0,Volkswagen Golf 7
+Automobile.tn,Occasion,142000.0,BMW,Série 3,2024.0,33600.0,Hybride rechargeable,Automatique,9.0,2000.0,Berline,Ariana,0.0,2.0,16800.0,0,BMW Série 3
+Baniola.tn,Occasion,25000.0,Mazda,MAZDA2,2016.0,290000.0,Thermique,Manuelle,6.0,1500.0,,Bizerte,0.0,10.0,29000.0,0,Mazda MAZDA2
+Baniola.tn,Occasion,25000.0,Renault,Symbol,2011.0,320000.0,Thermique,Manuelle,,,,Tozeur,0.0,15.0,21333.333333333332,0,Renault Symbol
+Automobile.tn,Neuf,137980.0,Seat,Ateca,2026.0,0.0,Thermique,Automatique,8.0,1395.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Seat Ateca
+Automobile.tn,Occasion,49000.0,Geely,GX3 Pro,2024.0,63000.0,Thermique,Automatique,5.0,1498.0,SUV,Tunis,0.0,2.0,31500.0,0,Geely GX3 Pro
+Automobile.tn,Occasion,29000.0,Lada,Niva,2019.0,90200.0,Thermique,Manuelle,7.0,1700.0,SUV,Tunis,0.0,,,0,Lada Niva
+Automobile.tn,Occasion,135000.0,Mercedes-Benz,GLC,2021.0,76500.0,Hybride rechargeable,Automatique,12.0,2000.0,SUV,Ariana,0.0,5.0,15300.0,0,Mercedes-Benz GLC
+Automobile.tn,Occasion,24500.0,Hyundai,i20,2012.0,202000.0,Thermique,Manuelle,4.0,1248.0,Citadine,Monastir,0.0,14.0,14428.57142857143,0,Hyundai i20
+Automobile.tn,Occasion,26500.0,Citroen,C4,2016.0,201500.0,Thermique,Manuelle,6.0,1199.0,Compacte,Tunis,0.0,10.0,20150.0,0,Citroen C4
+Baniola.tn,Occasion,62500.0,Volkswagen,Amarok,2016.0,292000.0,Thermique,Manuelle,7.0,2000.0,Pick up,Bizerte,1.0,10.0,29200.0,0,Volkswagen Amarok
+Baniola.tn,Occasion,45000.0,Kia,Sportage,2013.0,380000.0,Thermique,Manuelle,7.0,,SUV,Ariana,1.0,13.0,29230.76923076923,0,Kia Sportage
+Automobile.tn,Occasion,37900.0,Volkswagen,Passat CC,2012.0,301000.0,Thermique,Manuelle,8.0,1995.0,Berline,Ariana,1.0,14.0,21500.0,0,Volkswagen Passat CC
+Automobile.tn,Occasion,42000.0,Ssangyong,Tivoli,2018.0,175000.0,Thermique,Automatique,8.0,1597.0,SUV,Sousse,0.0,8.0,21875.0,0,Ssangyong Tivoli
+Baniola.tn,Occasion,28000.0,Jeep,Grand Cherokee,2000.0,200000.0,Thermique,Automatique,11.0,3100.0,SUV,Ariana,1.0,26.0,7692.307692307692,0,Jeep Grand Cherokee
+Automobile.tn,Occasion,44000.0,Ssangyong,Tivoli,2021.0,220000.0,Thermique,Manuelle,6.0,1197.0,SUV,Sousse,0.0,5.0,44000.0,0,Ssangyong Tivoli
+Baniola.tn,Occasion,15000.0,Peugeot,206,2004.0,405000.0,Thermique,Manuelle,4.0,1200.0,,Sfax,0.0,22.0,18409.090909090908,0,Peugeot 206
+Automobile.tn,Occasion,43000.0,Mercedes-Benz,Classe C,2008.0,452000.0,Thermique,Automatique,10.0,2200.0,Berline,Ben Arous,1.0,18.0,25111.11111111111,0,Mercedes-Benz Classe C
+Automobile.tn,Neuf,79980.0,Honda,Jazz,2026.0,0.0,Hybride,Automatique,5.0,1498.0,Citadine,Concessionnaire,0.0,0.0,0.0,0,Honda Jazz
+Baniola.tn,Occasion,35000.0,Volkswagen,Passat,2008.0,248000.0,Thermique,Manuelle,8.0,,Berline,Ariana,1.0,18.0,13777.777777777777,0,Volkswagen Passat
+Automobile.tn,Occasion,70000.0,BMW,Série 5,2013.0,97213.0,Thermique,Automatique,10.0,1997.0,Berline,Ariana,0.0,13.0,7477.923076923077,0,BMW Série 5
+Baniola.tn,Occasion,57000.0,Nissan,Qashqai,2020.0,150000.0,Thermique,Automatique,6.0,,SUV,Tunis,0.0,6.0,25000.0,0,Nissan Qashqai
+Baniola.tn,Occasion,62000.0,Peugeot,2008,2022.0,80000.0,Thermique,Manuelle,5.0,3000.0,SUV,Gabès,0.0,4.0,20000.0,0,Peugeot 2008
+Automobile.tn,Neuf,114950.0,Hyundai,Creta,2026.0,0.0,Thermique,Automatique,6.0,1491.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Hyundai Creta
+Automobile.tn,Occasion,42000.0,Peugeot,2008,2018.0,151000.0,Thermique,Manuelle,5.0,1199.0,SUV,Tunis,0.0,8.0,18875.0,0,Peugeot 2008
+Automobile.tn,Neuf,57900.0,Suzuki,Dzire,2026.0,0.0,Thermique,Manuelle,4.0,1197.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Suzuki Dzire
+Baniola.tn,Occasion,87000.0,Haval,H6,2022.0,100000.0,Thermique,Automatique,6.0,1500.0,SUV,Tunis,0.0,4.0,25000.0,0,Haval H6
+Automobile.tn,Occasion,62000.0,Kia,Rio 5p,2022.0,16000.0,Thermique,Manuelle,5.0,1197.0,Citadine,Tunis,0.0,4.0,4000.0,0,Kia Rio 5p
+Baniola.tn,Occasion,21000.0,Citroen,C3 II,2011.0,200000.0,Thermique,Manuelle,,,Compacte,Gabès,0.0,15.0,13333.333333333334,0,Citroen C3 II
+Baniola.tn,Occasion,39000.0,Chery,Tiggo 2,2019.0,109000.0,Thermique,Manuelle,,,SUV,Sfax,0.0,7.0,15571.42857142857,0,Chery Tiggo 2
+Baniola.tn,Occasion,28000.0,Citroen,Berlingo,2012.0,320000.0,Thermique,Manuelle,6.0,1600.0,Utilitaire,Monastir,1.0,14.0,22857.14285714286,0,Citroen Berlingo
+Baniola.tn,Occasion,47000.0,Citroen,JUMPY,2019.0,175000.0,Thermique,Manuelle,5.0,1500.0,Utilitaire,Sfax,1.0,7.0,25000.0,0,Citroen JUMPY
+Automobile.tn,Occasion,295000.0,Land Rover,Defender 110,2019.0,97000.0,Thermique,Automatique,12.0,1998.0,SUV,Ben Arous,1.0,,,0,Land Rover Defender 110
+Baniola.tn,Occasion,34000.0,Nissan,X-trail,2008.0,215000.0,Thermique,Manuelle,,,SUV,Tunis,1.0,18.0,11944.444444444445,0,Nissan X-trail
+Automobile.tn,Occasion,75000.0,Toyota,RAV 4,2015.0,220000.0,Thermique,Automatique,8.0,2500.0,SUV,Sfax,1.0,11.0,20000.0,0,Toyota RAV 4
+Baniola.tn,Occasion,35000.0,Peugeot,Boxer,2017.0,140000.0,Thermique,Manuelle,7.0,2200.0,Utilitaire,Sousse,1.0,9.0,15555.555555555555,0,Peugeot Boxer
+Baniola.tn,Occasion,14800.0,Fiat,PALIO WEEKEND,2004.0,300000.0,Thermique,Manuelle,5.0,1200.0,,Sfax,0.0,22.0,13636.363636363636,0,Fiat PALIO WEEKEND
+Automobile.tn,Neuf,89980.0,Kia,Stonic,2026.0,0.0,Thermique,Automatique,5.0,998.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Kia Stonic
+Baniola.tn,Occasion,48000.0,Mercedes-Benz,Classe A,2013.0,280000.0,Thermique,Manuelle,5.0,1600.0,Compacte,Nabeul,1.0,13.0,21538.46153846154,0,Mercedes-Benz Classe A
+Baniola.tn,Occasion,35000.0,Suzuki,Celerio,2023.0,60000.0,Thermique,Manuelle,,,Compacte,La Manouba,0.0,3.0,20000.0,0,Suzuki Celerio
+Baniola.tn,Occasion,41000.0,Seat,Leon,2016.0,175000.0,Thermique,Manuelle,6.0,1200.0,Compacte,Tunis,0.0,10.0,17500.0,0,Seat Leon
+Baniola.tn,Occasion,52000.0,MG,MG5,2021.0,120000.0,Thermique,Manuelle,,,Berline,Tunis,0.0,5.0,24000.0,0,MG MG5
+Baniola.tn,Occasion,53000.0,Jeep,Renegade,2017.0,180000.0,Thermique,,,,,Ariana,0.0,9.0,20000.0,0,Jeep Renegade
+Automobile.tn,Neuf,162900.0,IM Motors,IM5,2026.0,0.0,Electrique,Automatique,12.0,0.0,Berline,Concessionnaire,0.0,0.0,0.0,0,IM Motors IM5
+Baniola.tn,Occasion,39000.0,Ford,Fiesta,2017.0,119000.0,Thermique,Manuelle,5.0,1000.0,Citadine,Sfax,0.0,9.0,13222.222222222223,0,Ford Fiesta
+Automobile.tn,Neuf,86980.0,Seat,Ibiza,2026.0,0.0,Thermique,Automatique,6.0,999.0,Citadine,Concessionnaire,0.0,0.0,0.0,0,Seat Ibiza
+Automobile.tn,Occasion,64000.0,Mercedes-Benz,CLA,2013.0,171000.0,Thermique,Automatique,8.0,,Berline,Tunis,0.0,13.0,13153.846153846154,0,Mercedes-Benz CLA
+Baniola.tn,Occasion,29000.0,Hyundai,Grand i10,2014.0,90000.0,Thermique,Manuelle,,,,Ariana,0.0,12.0,7500.0,0,Hyundai Grand i10
+Automobile.tn,Occasion,45000.0,Kia,Rio 5p,2023.0,142000.0,Thermique,Manuelle,5.0,1197.0,Citadine,Mahdia,0.0,3.0,47333.333333333336,0,Kia Rio 5p
+Baniola.tn,Occasion,38000.0,Seat,Ibiza,2019.0,190000.0,Thermique,Manuelle,,,Compacte,Ariana,0.0,7.0,27142.85714285714,0,Seat Ibiza
+Baniola.tn,Occasion,35000.0,Volkswagen,Golf,1991.0,355000.0,Thermique,Manuelle,5.0,1600.0,,La Manouba,1.0,35.0,10142.857142857143,0,Volkswagen Golf
+Automobile.tn,Neuf,109800.0,Foday,F22 D,2026.0,0.0,Thermique,Manuelle,6.0,1855.0,Pick up,Concessionnaire,1.0,0.0,0.0,0,Foday F22 D
+Automobile.tn,Occasion,69000.0,Kia,Sportage,2019.0,238000.0,Thermique,Automatique,7.0,,SUV,Nabeul,1.0,7.0,34000.0,0,Kia Sportage
+Baniola.tn,Occasion,24000.0,Mahindra,KUV 100,2018.0,220000.0,Thermique,Manuelle,5.0,,SUV,Sousse,0.0,8.0,27500.0,0,Mahindra KUV 100
+Baniola.tn,Occasion,12000.0,Fiat,,2004.0,400000.0,Thermique,Manuelle,5.0,1600.0,,Ariana,0.0,22.0,18181.81818181818,0,Fiat Inconnu
+Automobile.tn,Occasion,32000.0,Alfa Romeo,Giulietta,2011.0,233000.0,Thermique,Manuelle,5.0,1600.0,Compacte,Ben Arous,1.0,15.0,15533.333333333334,0,Alfa Romeo Giulietta
+Baniola.tn,Occasion,57000.0,Hyundai,Creta,2019.0,195000.0,Thermique,Manuelle,7.0,1600.0,SUV,Ariana,0.0,7.0,27857.14285714286,0,Hyundai Creta
+Automobile.tn,Occasion,68000.0,Kia,Sportage,2018.0,149000.0,Thermique,Automatique,8.0,1591.0,SUV,Tunis,0.0,8.0,18625.0,0,Kia Sportage
+Baniola.tn,Occasion,13700.0,Volkswagen,Polo,2001.0,230000.0,Thermique,Manuelle,5.0,1000.0,,Tunis,0.0,25.0,9200.0,0,Volkswagen Polo
+Automobile.tn,Occasion,145000.0,Land Rover,Range Rover Sport,2015.0,130000.0,Thermique,Automatique,19.0,2993.0,SUV,Tunis,1.0,11.0,11818.181818181818,0,Land Rover Range Rover Sport
+Baniola.tn,Occasion,43000.0,Mazda,MAZDA6,2017.0,260000.0,Thermique,Manuelle,8.0,2000.0,Berline,Tataouine,0.0,9.0,28888.88888888889,0,Mazda MAZDA6
+Baniola.tn,Occasion,88000.0,Isuzu,D MAX,2014.0,220000.0,Thermique,Manuelle,,,Pick up,Mahdia,1.0,12.0,18333.333333333332,0,Isuzu D MAX
+Baniola.tn,Occasion,18000.0,DFSK,Dfsk k01h,2020.0,90000.0,Thermique,Manuelle,,,,Gabès,0.0,6.0,15000.0,0,DFSK Dfsk k01h
+Baniola.tn,Occasion,67000.0,Haval,H6,2020.0,135000.0,Thermique,Automatique,9.0,1500.0,SUV,Sfax,0.0,6.0,22500.0,0,Haval H6
+Automobile.tn,Occasion,32000.0,Ford,Focus sedan,2016.0,196000.0,Thermique,Manuelle,6.0,999.0,Berline,Ariana,0.0,10.0,19600.0,0,Ford Focus sedan
+Baniola.tn,Occasion,42800.0,Hyundai,Grand i10,2024.0,39000.0,Thermique,Manuelle,4.0,1000.0,Citadine,Tunis,0.0,2.0,19500.0,0,Hyundai Grand i10
+Automobile.tn,Occasion,68000.0,Hyundai,i20,2023.0,49000.0,Thermique,Automatique,5.0,899.0,Citadine,Sfax,0.0,3.0,16333.333333333334,0,Hyundai i20
+Automobile.tn,Occasion,29000.0,Wallyscar,719,2023.0,67000.0,Thermique,Manuelle,7.0,1587.0,Berline,Ben Arous,0.0,3.0,22333.333333333332,0,Wallyscar 719
+Automobile.tn,Occasion,115000.0,Mercedes-Benz,CLA,2019.0,140000.0,Thermique,Automatique,7.0,1332.0,Berline,Ariana,0.0,,,0,Mercedes-Benz CLA
+Baniola.tn,Occasion,45000.0,Renault,Clio,2024.0,90000.0,Thermique,Manuelle,,,Compacte,Nabeul,0.0,2.0,45000.0,0,Renault Clio
+Baniola.tn,Occasion,18500.0,Renault,Megane,2007.0,345000.0,Thermique,Manuelle,6.0,1400.0,,Béja,0.0,19.0,18157.894736842107,0,Renault Megane
+Automobile.tn,Occasion,46500.0,Kia,Picanto,2024.0,72000.0,Thermique,Automatique,4.0,1197.0,Citadine,Sidi Bouzid,0.0,2.0,36000.0,0,Kia Picanto
+Automobile.tn,Occasion,37800.0,Peugeot,2008,2019.0,95000.0,Thermique,Manuelle,4.0,1999.0,SUV,Ben Arous,0.0,7.0,13571.42857142857,0,Peugeot 2008
+Baniola.tn,Occasion,55000.0,BMW,118,2017.0,160000.0,Thermique,Automatique,7.0,1500.0,Compacte,Sfax,0.0,9.0,17777.777777777777,0,BMW 118
+Baniola.tn,Occasion,69000.0,Hyundai,Kona,2019.0,135000.0,Thermique,Manuelle,,,,Jendouba,0.0,7.0,19285.714285714286,0,Hyundai Kona
+Automobile.tn,Occasion,117000.0,Hyundai,Tucson,2021.0,75000.0,Hybride léger,Automatique,8.0,,SUV,Ben Arous,1.0,5.0,15000.0,0,Hyundai Tucson
+Automobile.tn,Neuf,74950.0,JMEV,Elight,2026.0,0.0,Electrique,Automatique,3.0,0.0,Berline,Concessionnaire,0.0,0.0,0.0,0,JMEV Elight
+Automobile.tn,Occasion,45000.0,GWM,Haval H6,2017.0,215000.0,Thermique,Automatique,9.0,1497.0,SUV,Sousse,0.0,9.0,23888.88888888889,0,GWM Haval H6
+Baniola.tn,Occasion,45000.0,Haval,H6,2017.0,215000.0,Thermique,Automatique,9.0,1500.0,SUV,Sousse,0.0,9.0,23888.88888888889,0,Haval H6
+Baniola.tn,Occasion,45000.0,Suzuki,,2021.0,63000.0,Thermique,Manuelle,,,,Ben Arous,0.0,5.0,12600.0,0,Suzuki Inconnu
+Automobile.tn,Occasion,65000.0,Audi,A5 Sportback,2016.0,147000.0,Thermique,Automatique,10.0,2000.0,Berline,Ben Arous,0.0,10.0,14700.0,0,Audi A5 Sportback
+Baniola.tn,Occasion,26000.0,Nissan,X-trail,2003.0,405000.0,Thermique,Manuelle,,,SUV,Ariana,1.0,23.0,17608.695652173912,0,Nissan X-trail
+Automobile.tn,Occasion,58000.0,Volkswagen,Golf 7,2017.0,178000.0,Thermique,Manuelle,6.0,999.0,Compacte,Tunis,0.0,9.0,19777.777777777777,0,Volkswagen Golf 7
+Automobile.tn,Neuf,78898.0,Chevrolet,Groove,2026.0,0.0,Thermique,Automatique,5.0,1485.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Chevrolet Groove
+Baniola.tn,Occasion,29800.0,Mahindra,KUV 100,2019.0,80000.0,Thermique,Manuelle,5.0,1200.0,Citadine,Bizerte,0.0,7.0,11428.57142857143,0,Mahindra KUV 100
+Baniola.tn,Occasion,18000.0,Peugeot,206,2004.0,315000.0,Thermique,Manuelle,,,Berline,Ben Arous,0.0,22.0,14318.181818181818,0,Peugeot 206
+Automobile.tn,Occasion,89000.0,Land Rover,Range Rover Evoque,2015.0,80187.0,Thermique,Automatique,15.0,1999.0,SUV,Ariana,0.0,11.0,7289.727272727273,0,Land Rover Range Rover Evoque
+Automobile.tn,Occasion,66000.0,GWM,Haval H6,2019.0,98000.0,Thermique,Automatique,9.0,1499.0,SUV,Tunis,0.0,7.0,14000.0,0,GWM Haval H6
+Automobile.tn,Occasion,69500.0,Nissan,Qashqai,2018.0,127000.0,Thermique,Manuelle,5.0,,SUV,Tunis,1.0,8.0,15875.0,0,Nissan Qashqai
+Automobile.tn,Occasion,139000.0,Porsche,Cayenne,2016.0,302000.0,Thermique,Automatique,15.0,2967.0,SUV,Tunis,1.0,10.0,30200.0,0,Porsche Cayenne
+Automobile.tn,Neuf,304900.0,Mercedes-Benz,Classe E Plug-in Hybride,2026.0,0.0,Hybride rechargeable,Automatique,9.0,1999.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Mercedes-Benz Classe E Plug-in Hybride
+Baniola.tn,Occasion,25000.0,Citroen,C3,2012.0,220000.0,Thermique,Manuelle,,,Compacte,Ben Arous,0.0,14.0,15714.285714285714,0,Citroen C3
+Automobile.tn,Occasion,112000.0,Volkswagen,Tiguan,2023.0,25000.0,Hybride rechargeable,Automatique,6.0,,SUV,Ariana,0.0,3.0,8333.333333333334,0,Volkswagen Tiguan
+Automobile.tn,Occasion,28600.0,Ford,Mondeo,2012.0,220000.0,Thermique,Manuelle,7.0,1596.0,Berline,Tunis,0.0,14.0,15714.285714285714,0,Ford Mondeo
+Automobile.tn,Occasion,71000.0,Land Rover,Range Rover Evoque,2016.0,172000.0,Thermique,Automatique,8.0,1999.0,SUV,Tunis,1.0,10.0,17200.0,0,Land Rover Range Rover Evoque
+Baniola.tn,Occasion,11000.0,Toyota,Corolla,1994.0,440000.0,Thermique,Manuelle,,,Berline,Sfax,0.0,32.0,13750.0,0,Toyota Corolla
+Baniola.tn,Occasion,115000.0,Isuzu,D MAX,2026.0,,Thermique,Manuelle,,,Pick up,Sidi Bouzid,1.0,0.0,,0,Isuzu D MAX
+Automobile.tn,Occasion,72500.0,Citroen,C5 Aircross,2024.0,140000.0,Hybride rechargeable,Automatique,7.0,,SUV,Médenine,0.0,2.0,70000.0,0,Citroen C5 Aircross
+Baniola.tn,Occasion,30500.0,Seat,Exeo,2012.0,246000.0,Thermique,Manuelle,7.0,1600.0,Berline,Ben Arous,0.0,14.0,17571.428571428572,0,Seat Exeo
+Baniola.tn,Occasion,13000.0,Renault,Clio,2006.0,370000.0,Thermique,Manuelle,6.0,1900.0,Coupé,Siliana,1.0,20.0,18500.0,0,Renault Clio
+Automobile.tn,Occasion,165000.0,Volvo,XC40,2024.0,31000.0,Hybride léger,Automatique,9.0,1969.0,SUV,Tunis,0.0,2.0,15500.0,0,Volvo XC40
+Baniola.tn,Occasion,21000.0,Peugeot,206,2006.0,140000.0,Thermique,Manuelle,,,Berline,Gabès,0.0,20.0,7000.0,0,Peugeot 206
+Automobile.tn,Occasion,70000.0,Volkswagen,Golf 8,2022.0,143000.0,Thermique,Manuelle,6.0,1000.0,Compacte,Ben Arous,0.0,4.0,35750.0,0,Volkswagen Golf 8
+Baniola.tn,Occasion,61500.0,Kia,RIO,2022.0,62700.0,Thermique,Manuelle,5.0,,Citadine,Ben Arous,0.0,4.0,15675.0,0,Kia RIO
+Baniola.tn,Occasion,46000.0,Renault,Express,2024.0,75000.0,Thermique,Manuelle,,,Utilitaire,Tunis,1.0,2.0,37500.0,0,Renault Express
+Automobile.tn,Occasion,88000.0,BMW,Série 4 Gran Coupé,2017.0,117000.0,Thermique,Automatique,8.0,,Berline,Ben Arous,0.0,9.0,13000.0,0,BMW Série 4 Gran Coupé
+Baniola.tn,Occasion,65000.0,Honda,CR-V,2021.0,119000.0,Thermique,Automatique,,,,Tunis,0.0,5.0,23800.0,0,Honda CR-V
+Baniola.tn,Occasion,44000.0,Volkswagen,Golf,2013.0,300000.0,Thermique,Automatique,,,,Tunis,0.0,13.0,23076.923076923078,0,Volkswagen Golf
+Automobile.tn,Occasion,105000.0,Toyota,RAV 4,2019.0,136000.0,Hybride,Automatique,9.0,2487.0,SUV,Monastir,0.0,,,0,Toyota RAV 4
+Baniola.tn,Occasion,50000.0,Hyundai,i20,2024.0,175000.0,Thermique,Manuelle,5.0,1200.0,Compacte,Sousse,0.0,2.0,87500.0,0,Hyundai i20
+Automobile.tn,Neuf,98900.0,GAC,Emzoom,2026.0,0.0,Thermique,Automatique,9.0,1497.0,SUV,Concessionnaire,0.0,0.0,0.0,0,GAC Emzoom
+Automobile.tn,Neuf,32800.0,Cenntro,Logistar 100,2026.0,0.0,Electrique,Automatique,2.0,0.0,Utilitaire,Concessionnaire,0.0,0.0,0.0,0,Cenntro Logistar 100
+Automobile.tn,Neuf,32900.0,DFSK,K01S,2026.0,0.0,Thermique,Manuelle,5.0,1000.0,Pick up,Concessionnaire,0.0,0.0,0.0,0,DFSK K01S
+Baniola.tn,Occasion,34000.0,Citroen,C5,2008.0,300000.0,Thermique,Manuelle,,,Berline,Bizerte,1.0,18.0,16666.666666666668,0,Citroen C5
+Baniola.tn,Occasion,125000.0,Toyota,RAV 4,2020.0,129000.0,Hybride,Automatique,,,SUV,Ben Arous,0.0,6.0,21500.0,0,Toyota RAV 4
+Automobile.tn,Occasion,380000.0,Mercedes-Benz,GLC Coupé,2025.0,17000.0,Hybride rechargeable,Automatique,37.0,,SUV,Tunis,0.0,1.0,17000.0,0,Mercedes-Benz GLC Coupé
+Automobile.tn,Occasion,61000.0,Kia,Rio 5p,2021.0,80000.0,Thermique,Manuelle,5.0,1197.0,Citadine,Sidi Bouzid,0.0,5.0,16000.0,0,Kia Rio 5p
+Baniola.tn,Occasion,24000.0,Chery,QQ Ice Cream,2022.0,60000.0,Thermique,Manuelle,4.0,1000.0,,Le Kef,0.0,4.0,15000.0,0,Chery QQ Ice Cream
+Automobile.tn,Occasion,169000.0,Volkswagen,Tayron,2026.0,17000.0,Hybride rechargeable,Automatique,9.0,1500.0,SUV,Nabeul,0.0,0.0,17000.0,0,Volkswagen Tayron
+Automobile.tn,Occasion,429000.0,Mercedes-Benz,GLE Coupé,2025.0,11000.0,Hybride rechargeable,Automatique,34.0,2998.0,SUV,Monastir,0.0,1.0,11000.0,0,Mercedes-Benz GLE Coupé
+Automobile.tn,Occasion,46800.0,Mini,Cooper 3 portes,2016.0,113000.0,Thermique,Manuelle,5.0,,Citadine,Tunis,0.0,10.0,11300.0,0,Mini Cooper 3 portes
+Baniola.tn,Occasion,57000.0,Toyota,Hiace,2021.0,500000.0,Thermique,Manuelle,,,,Kasserine,1.0,5.0,100000.0,0,Toyota Hiace
+Automobile.tn,Occasion,66000.0,Nissan,Qashqai,2021.0,107000.0,Thermique,Automatique,6.0,1197.0,SUV,Ariana,0.0,5.0,21400.0,0,Nissan Qashqai
+Baniola.tn,Occasion,58000.0,Volkswagen,Passat,2017.0,155000.0,Thermique,Manuelle,,,Berline,Tunis,0.0,9.0,17222.222222222223,0,Volkswagen Passat
+Automobile.tn,Neuf,137000.0,Mitsubishi,L200 Double Cabine,2026.0,0.0,Thermique,Manuelle,8.0,2477.0,Pick up,Concessionnaire,1.0,0.0,0.0,0,Mitsubishi L200 Double Cabine
+Baniola.tn,Occasion,15000.0,Volkswagen,Polo,2000.0,300000.0,Thermique,Manuelle,,,Compacte,Ben Arous,0.0,26.0,11538.461538461539,0,Volkswagen Polo
+Baniola.tn,Occasion,65000.0,Land Rover,Range Rover,2013.0,,Thermique,Automatique,,,SUV,Ben Arous,1.0,13.0,,0,Land Rover Range Rover
+Baniola.tn,Occasion,17000.0,Renault,Clio,2005.0,200000.0,Thermique,Manuelle,5.0,1200.0,Berline,Médenine,0.0,21.0,9523.809523809523,0,Renault Clio
+Baniola.tn,Occasion,22500.0,Volkswagen,Polo,2008.0,200000.0,Thermique,Manuelle,,,,Zaghouan,0.0,18.0,11111.111111111111,0,Volkswagen Polo
+Automobile.tn,Occasion,60000.0,Chery,Tiggo 7 Pro,2021.0,106588.0,Thermique,Automatique,9.0,1498.0,SUV,Nabeul,0.0,5.0,21317.6,0,Chery Tiggo 7 Pro
+Baniola.tn,Occasion,21500.0,Peugeot,308,2009.0,344000.0,Thermique,Manuelle,,,Berline,Sousse,1.0,17.0,20235.29411764706,0,Peugeot 308
+Automobile.tn,Neuf,239900.0,Mercedes-Benz,Classe C Plug-in Hybride,2026.0,0.0,Hybride rechargeable,Automatique,12.0,1999.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Mercedes-Benz Classe C Plug-in Hybride
+Automobile.tn,Occasion,26500.0,Peugeot,301,2017.0,162000.0,Thermique,Manuelle,5.0,1199.0,Berline,Bizerte,0.0,9.0,18000.0,0,Peugeot 301
+Baniola.tn,Occasion,48000.0,Haval,H6,2019.0,240000.0,Thermique,Automatique,9.0,,SUV,Ben Arous,0.0,7.0,34285.71428571428,0,Haval H6
+Baniola.tn,Occasion,100000.0,Porsche,Cayenne,2012.0,140000.0,Thermique,Automatique,,,SUV,Sousse,1.0,14.0,10000.0,0,Porsche Cayenne
+Automobile.tn,Occasion,45000.0,Mercedes-Benz,Classe S,2008.0,169000.0,Thermique,Automatique,15.0,,Berline,Ben Arous,0.0,18.0,9388.888888888889,0,Mercedes-Benz Classe S
+Baniola.tn,Occasion,10500.0,Citroen,C15,2000.0,500000.0,Thermique,Manuelle,,,,Sousse,1.0,26.0,19230.76923076923,0,Citroen C15
+Automobile.tn,Occasion,48000.0,Fiat,500,2022.0,82000.0,Thermique,Manuelle,4.0,1242.0,Citadine,Tunis,0.0,4.0,20500.0,0,Fiat 500
+Baniola.tn,Occasion,35000.0,Audi,A4,2013.0,200000.0,Thermique,Manuelle,7.0,1600.0,Citadine,Tunis,0.0,13.0,15384.615384615385,0,Audi A4
+Baniola.tn,Occasion,120000.0,BMW,530,2022.0,170000.0,Thermique,Automatique,,,Berline,Bizerte,0.0,4.0,42500.0,0,BMW 530
+Baniola.tn,Occasion,81000.0,Volkswagen,Golf,2022.0,113000.0,Hybride,Automatique,8.0,,,Ben Arous,0.0,4.0,28250.0,0,Volkswagen Golf
+Baniola.tn,Occasion,55000.0,Nissan,Qashqai,2014.0,190000.0,Thermique,Manuelle,,,,Monastir,1.0,12.0,15833.333333333334,0,Nissan Qashqai
+Automobile.tn,Occasion,41900.0,Citroen,C3,2024.0,15000.0,Thermique,Manuelle,4.0,1999.0,SUV,Tunis,0.0,2.0,7500.0,0,Citroen C3
+Automobile.tn,Occasion,144000.0,Hyundai,Tucson,2025.0,27842.0,Hybride rechargeable,Automatique,8.0,1600.0,SUV,Ariana,0.0,1.0,27842.0,0,Hyundai Tucson
+Baniola.tn,Occasion,77000.0,Peugeot,3008,2021.0,100000.0,Thermique,Automatique,,,SUV,Ben Arous,0.0,5.0,20000.0,0,Peugeot 3008
+Baniola.tn,Occasion,45000.0,Mazda,MAZDA6,2015.0,220000.0,Thermique,Automatique,,,Berline,Sousse,0.0,11.0,20000.0,0,Mazda MAZDA6
+Baniola.tn,Occasion,32500.0,Citroen,C4,2013.0,180000.0,Thermique,Manuelle,6.0,1600.0,Compacte,Monastir,0.0,13.0,13846.153846153846,0,Citroen C4
+Automobile.tn,Occasion,38000.0,Peugeot,208,2023.0,34000.0,Thermique,Manuelle,4.0,1199.0,Citadine,Sfax,0.0,3.0,11333.333333333334,0,Peugeot 208
+Automobile.tn,Occasion,56000.0,BMW,Série 1,2016.0,104000.0,Thermique,Automatique,7.0,1499.0,Compacte,Tunis,0.0,10.0,10400.0,0,BMW Série 1
+Baniola.tn,Occasion,65000.0,MG,MG ZS,2022.0,80000.0,Thermique,Automatique,,,SUV,Tunis,0.0,4.0,20000.0,0,MG MG ZS
+Baniola.tn,Occasion,33000.0,Kia,RIO,2015.0,190000.0,Thermique,Manuelle,,,,Sfax,0.0,11.0,17272.727272727272,0,Kia RIO
+Automobile.tn,Occasion,75000.0,Ssangyong,Korando,2022.0,115000.0,Thermique,Automatique,9.0,1497.0,SUV,Sfax,0.0,4.0,28750.0,0,Ssangyong Korando
+Baniola.tn,Occasion,23000.0,Volkswagen,Sharan,2001.0,270000.0,Thermique,Manuelle,8.0,1900.0,Berline,Ben Arous,1.0,25.0,10800.0,0,Volkswagen Sharan
+Automobile.tn,Occasion,98000.0,Mercedes-Benz,Classe A,2022.0,98000.0,Hybride rechargeable,Automatique,8.0,1800.0,Compacte,Bizerte,0.0,4.0,24500.0,0,Mercedes-Benz Classe A
+Automobile.tn,Occasion,43000.0,Hyundai,Grand i10,2024.0,30800.0,Thermique,Manuelle,4.0,998.0,Citadine,Zaghouan,0.0,2.0,15400.0,0,Hyundai Grand i10
+Baniola.tn,Occasion,38000.0,Volkswagen,Tiguan,2009.0,280000.0,Thermique,Manuelle,,,SUV,Monastir,1.0,17.0,16470.58823529412,0,Volkswagen Tiguan
+Baniola.tn,Occasion,33000.0,Kia,Picanto,2016.0,168000.0,Thermique,Automatique,,,Compacte,Ben Arous,0.0,10.0,16800.0,0,Kia Picanto
+Baniola.tn,Occasion,29500.0,Hyundai,Grand i10,2015.0,195000.0,Thermique,Manuelle,,,Compacte,Ben Arous,0.0,11.0,17727.272727272728,0,Hyundai Grand i10
+Automobile.tn,Occasion,37000.0,Kia,Picanto,2019.0,78000.0,Thermique,Manuelle,4.0,998.0,Citadine,Ariana,0.0,,,0,Kia Picanto
+Baniola.tn,Occasion,130000.0,Isuzu,D MAX,2015.0,200000.0,Thermique,Automatique,,,,Sidi Bouzid,1.0,11.0,18181.81818181818,0,Isuzu D MAX
+Automobile.tn,Neuf,85980.0,Deepal,S05,2026.0,0.0,REEV,Automatique,5.0,1497.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Deepal S05
+Automobile.tn,Occasion,29500.0,Mahindra,Scorpio SUV,2013.0,353000.0,Thermique,Manuelle,8.0,2490.0,SUV,Ben Arous,1.0,13.0,27153.846153846152,0,Mahindra Scorpio SUV
+Baniola.tn,Occasion,120000.0,Land Rover,EVOQUE,2021.0,60000.0,Hybride,Automatique,,,SUV,Tunis,0.0,5.0,12000.0,0,Land Rover EVOQUE
+Automobile.tn,Neuf,260000.0,Voyah,Dream,2026.0,0.0,Hybride rechargeable,Automatique,7.0,1498.0,Monospace,Concessionnaire,0.0,0.0,0.0,0,Voyah Dream
+Baniola.tn,Occasion,26000.0,Citroen,Berlingo,2011.0,325000.0,Thermique,Manuelle,,,Utilitaire,Sfax,1.0,15.0,21666.666666666668,0,Citroen Berlingo
+Automobile.tn,Occasion,112000.0,Audi,A3 Berline,2023.0,39000.0,Thermique,Automatique,8.0,1395.0,Berline,Ariana,0.0,3.0,13000.0,0,Audi A3 Berline
+Automobile.tn,Neuf,145900.0,Peugeot,Expert Combi,2026.0,0.0,Thermique,Manuelle,8.0,1997.0,Monospace,Concessionnaire,1.0,0.0,0.0,0,Peugeot Expert Combi
+Baniola.tn,Occasion,150000.0,Isuzu,D MAX,2025.0,20000.0,Thermique,Manuelle,7.0,1900.0,Pick up,Tunis,1.0,1.0,20000.0,0,Isuzu D MAX
+Automobile.tn,Neuf,90980.0,Seat,Ibiza,2026.0,0.0,Thermique,Automatique,6.0,999.0,Citadine,Concessionnaire,0.0,0.0,0.0,0,Seat Ibiza
+Automobile.tn,Neuf,359900.0,BMW,Z4,2026.0,0.0,Thermique,Automatique,11.0,1998.0,Cabriolet,Concessionnaire,0.0,0.0,0.0,0,BMW Z4
+Baniola.tn,Occasion,28000.0,Peugeot,508,2011.0,350000.0,Thermique,Automatique,,,Berline,Ariana,0.0,15.0,23333.333333333332,0,Peugeot 508
+Baniola.tn,Occasion,23000.0,Volkswagen,Golf,2001.0,285000.0,Thermique,Manuelle,5.0,1400.0,Compacte,Médenine,0.0,25.0,11400.0,0,Volkswagen Golf
+Baniola.tn,Occasion,58000.0,BMW,316,2013.0,165000.0,Thermique,Automatique,,,Berline,Ben Arous,0.0,13.0,12692.307692307691,0,BMW 316
+Automobile.tn,Occasion,94500.0,Volkswagen,Amarok,2018.0,198000.0,Thermique,Automatique,7.0,1968.0,Pick up,Tunis,1.0,8.0,24750.0,0,Volkswagen Amarok
+Baniola.tn,Occasion,53000.0,Volkswagen,Golf,2017.0,150000.0,Thermique,Manuelle,,1200.0,,Ariana,0.0,9.0,16666.666666666668,0,Volkswagen Golf
+Automobile.tn,Occasion,240000.0,Mercedes-Benz,GLC,2026.0,15820.0,Hybride rechargeable,Automatique,11.0,2000.0,SUV,Ariana,0.0,0.0,15820.0,0,Mercedes-Benz GLC
+Automobile.tn,Occasion,95000.0,Chery,Tiggo 8 Pro,2023.0,30000.0,Thermique,Automatique,11.0,1598.0,SUV,Ben Arous,0.0,3.0,10000.0,0,Chery Tiggo 8 Pro
+Automobile.tn,Occasion,38000.0,Mazda,3 sedan,2017.0,283000.0,Thermique,Manuelle,6.0,1496.0,Berline,Sousse,0.0,9.0,31444.444444444445,0,Mazda 3 sedan
+Automobile.tn,Occasion,51000.0,Peugeot,208,2021.0,171000.0,Thermique,Manuelle,5.0,1500.0,Citadine,Ariana,1.0,5.0,34200.0,0,Peugeot 208
+Baniola.tn,Occasion,33000.0,Hyundai,Grand i10,2023.0,215000.0,Thermique,Manuelle,5.0,1200.0,,Tataouine,0.0,3.0,71666.66666666667,0,Hyundai Grand i10
+Baniola.tn,Occasion,17500.0,Peugeot,Partner,2009.0,,Thermique,Manuelle,,,,Ben Arous,1.0,17.0,,0,Peugeot Partner
+Automobile.tn,Occasion,78000.0,Ford,Transit,2024.0,21000.0,Thermique,Manuelle,7.0,2200.0,Utilitaire,Ben Arous,1.0,2.0,10500.0,0,Ford Transit
+Automobile.tn,Neuf,154900.0,BMW,Série 2 Gran Coupé,2026.0,0.0,Thermique,Automatique,8.0,1499.0,Berline,Concessionnaire,0.0,0.0,0.0,0,BMW Série 2 Gran Coupé
+Baniola.tn,Occasion,18000.0,Citroen,C3,2004.0,305000.0,Thermique,Manuelle,4.0,,Compacte,Tunis,0.0,22.0,13863.636363636364,0,Citroen C3
+Automobile.tn,Occasion,50000.0,Ssangyong,Tivoli,2019.0,132000.0,Thermique,Manuelle,7.0,1597.0,SUV,Monastir,0.0,7.0,18857.14285714286,0,Ssangyong Tivoli
+Baniola.tn,Occasion,42000.0,Mahindra,SCORPIO,2020.0,85000.0,Thermique,Manuelle,,,SUV,Tunis,1.0,6.0,14166.666666666666,0,Mahindra SCORPIO
+Baniola.tn,Occasion,19000.0,Citroen,C4,2009.0,420000.0,Thermique,Manuelle,5.0,1600.0,Coupé,Monastir,1.0,17.0,24705.882352941175,0,Citroen C4
+Automobile.tn,Occasion,76000.0,Opel,Mokka,2025.0,37150.0,Thermique,Automatique,7.0,1199.0,SUV,Tunis,0.0,1.0,37150.0,0,Opel Mokka
+Baniola.tn,Occasion,31000.0,Mahindra,KUV 100,2019.0,70000.0,Thermique,Manuelle,5.0,1200.0,Citadine,Tataouine,0.0,7.0,10000.0,0,Mahindra KUV 100
+Automobile.tn,Occasion,395000.0,Porsche,Taycan Cross Turismo,2024.0,11000.0,Electrique,Automatique,12.0,0.0,,Tunis,0.0,2.0,5500.0,0,Porsche Taycan Cross Turismo
+Baniola.tn,Occasion,67000.0,Hyundai,i20,2025.0,13600.0,Thermique,Manuelle,4.0,1200.0,Citadine,Tunis,0.0,1.0,13600.0,0,Hyundai i20
+Automobile.tn,Occasion,248000.0,Mercedes-Benz,Classe E,2024.0,5700.0,Hybride rechargeable,Automatique,11.0,1993.0,Berline,Nabeul,1.0,2.0,2850.0,0,Mercedes-Benz Classe E
+Automobile.tn,Occasion,79900.0,Volkswagen,Golf 7,2019.0,155000.0,Thermique,Automatique,6.0,1197.0,Compacte,Ben Arous,0.0,,,0,Volkswagen Golf 7
+Baniola.tn,Occasion,38900.0,Citroen,C5 TOURER,2010.0,215000.0,Thermique,Manuelle,,,,Sfax,1.0,16.0,13437.5,0,Citroen C5 TOURER
+Baniola.tn,Occasion,110000.0,Audi,A3 Sportback,2021.0,128000.0,Thermique,Automatique,8.0,1500.0,Berline,Médenine,0.0,5.0,25600.0,0,Audi A3 Sportback
+Automobile.tn,Neuf,72990.0,Dacia,Sandero Stepway,2026.0,0.0,Thermique,Automatique,5.0,999.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Dacia Sandero Stepway
+Baniola.tn,Occasion,23000.0,Volkswagen,Passat,2000.0,345000.0,Thermique,Manuelle,7.0,,,Sfax,0.0,26.0,13269.23076923077,0,Volkswagen Passat
+Automobile.tn,Occasion,79500.0,Volkswagen,Golf 8,2022.0,117000.0,Hybride rechargeable,Automatique,8.0,,Compacte,Béja,0.0,4.0,29250.0,0,Volkswagen Golf 8
+Baniola.tn,Occasion,58000.0,Kia,RIO,2022.0,80000.0,Thermique,Manuelle,5.0,1200.0,Compacte,Béja,0.0,4.0,20000.0,0,Kia RIO
+Automobile.tn,Neuf,169980.0,Kia,Sportage PHEV,2026.0,0.0,Hybride rechargeable,Automatique,10.0,1598.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Kia Sportage PHEV
+Automobile.tn,Occasion,41500.0,Hyundai,ix35,2019.0,220000.0,Thermique,Automatique,9.0,1975.0,SUV,Ben Arous,0.0,,,0,Hyundai ix35
+Automobile.tn,Neuf,104950.0,Hyundai,i30 Fastback,2026.0,0.0,Thermique,Automatique,6.0,998.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Hyundai i30 Fastback
+Baniola.tn,Occasion,57000.0,Chery,Tiggo 3x,2025.0,50000.0,Thermique,Automatique,,,,Ben Arous,0.0,1.0,50000.0,0,Chery Tiggo 3x
+Baniola.tn,Occasion,57000.0,Toyota,Yaris,2022.0,85000.0,Thermique,Manuelle,,,Compacte,La Manouba,0.0,4.0,21250.0,0,Toyota Yaris
+Automobile.tn,Occasion,78000.0,Land Rover,Range Rover Evoque,2018.0,257000.0,Thermique,Automatique,10.0,2000.0,SUV,Ben Arous,1.0,8.0,32125.0,0,Land Rover Range Rover Evoque
+Automobile.tn,Neuf,170000.0,Hyundai,Tucson,2026.0,0.0,Thermique,Automatique,10.0,1598.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Hyundai Tucson
+Automobile.tn,Occasion,23000.0,Citroen,C-Elysée,2014.0,139000.0,Thermique,Manuelle,5.0,1199.0,Berline,Sousse,0.0,12.0,11583.333333333334,0,Citroen C-Elysée
+Baniola.tn,Occasion,33000.0,Renault,Fluence,2014.0,396000.0,Thermique,Manuelle,6.0,1500.0,Berline,Tunis,1.0,12.0,33000.0,0,Renault Fluence
+Baniola.tn,Occasion,27500.0,Citroen,Berlingo,2010.0,245000.0,Thermique,Manuelle,7.0,1900.0,Utilitaire,Tunis,1.0,16.0,15312.5,0,Citroen Berlingo
+Baniola.tn,Occasion,10500.0,Fiat,600,1999.0,,Thermique,Manuelle,4.0,,,Nabeul,0.0,27.0,,0,Fiat 600
+Baniola.tn,Occasion,68000.0,Ford,Focus,2021.0,60000.0,Thermique,Manuelle,,1000.0,,Jendouba,0.0,5.0,12000.0,0,Ford Focus
+Automobile.tn,Occasion,57000.0,MG,MG5,2023.0,45000.0,Thermique,Automatique,7.0,1498.0,Berline,Sfax,0.0,3.0,15000.0,0,MG MG5
+Automobile.tn,Occasion,49000.0,BMW,Série 7,2008.0,240000.0,Thermique,Automatique,22.0,3999.0,Berline,Tunis,0.0,18.0,13333.333333333334,0,BMW Série 7
+Automobile.tn,Neuf,74900.0,Omoda & Jaecoo,J5,2026.0,0.0,Electrique,Automatique,5.0,0.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Omoda & Jaecoo J5
+Baniola.tn,Occasion,32000.0,Volkswagen,Golf,2010.0,300000.0,Thermique,Manuelle,,,,Sidi Bouzid,0.0,16.0,18750.0,0,Volkswagen Golf
+Baniola.tn,Occasion,27000.0,Peugeot,208,2019.0,100000.0,Thermique,Manuelle,,,Compacte,Nabeul,0.0,7.0,14285.714285714286,0,Peugeot 208
+Automobile.tn,Occasion,49000.0,Audi,Q5,2019.0,209000.0,Thermique,Automatique,13.0,1999.0,SUV,Tunis,0.0,,,0,Audi Q5
+Baniola.tn,Occasion,54000.0,BMW,320,2012.0,230000.0,Thermique,Manuelle,8.0,2000.0,Berline,Tunis,1.0,14.0,16428.571428571428,0,BMW 320
+Baniola.tn,Occasion,48000.0,Kia,RIO,2018.0,170000.0,Thermique,Manuelle,5.0,1200.0,Berline,Sfax,0.0,8.0,21250.0,0,Kia RIO
+Baniola.tn,Neuf,204800.0,Toyota,RAV 4 Hybride,2026.0,0.0,Hybride,Automatique,10.0,2487.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Toyota RAV 4 Hybride
+Baniola.tn,Occasion,53000.0,BMW,320,2012.0,191000.0,Thermique,Automatique,,,Berline,Monastir,0.0,14.0,13642.857142857143,0,BMW 320
+Automobile.tn,Occasion,175000.0,Mercedes-Benz,CLA,2025.0,13000.0,Hybride rechargeable,Automatique,8.0,1399.0,Berline,Tunis,0.0,1.0,13000.0,0,Mercedes-Benz CLA
+Baniola.tn,Occasion,41000.0,Peugeot,Partner,2016.0,190000.0,Thermique,Manuelle,5.0,1600.0,Utilitaire,Sidi Bouzid,1.0,10.0,19000.0,0,Peugeot Partner
+Baniola.tn,Occasion,120000.0,Dodge,,2014.0,133000.0,Thermique,Automatique,,,,Gabès,1.0,12.0,11083.333333333334,0,Dodge Inconnu
+Baniola.tn,Occasion,70000.0,Volkswagen,Golf 8,2022.0,110000.0,Thermique,Automatique,,,Compacte,Médenine,0.0,4.0,27500.0,0,Volkswagen Golf 8
+Baniola.tn,Occasion,83000.0,Toyota,C-HR,2023.0,75900.0,Thermique,Automatique,,,SUV,Tunis,0.0,3.0,25300.0,0,Toyota C-HR
+Baniola.tn,Occasion,45000.0,MG,MG ZS,2019.0,240000.0,Thermique,Manuelle,,,SUV,Jendouba,0.0,7.0,34285.71428571428,0,MG MG ZS
+Baniola.tn,Occasion,37000.0,Renault,Clio,2017.0,235000.0,Thermique,Manuelle,5.0,1200.0,,Nabeul,0.0,9.0,26111.11111111111,0,Renault Clio
+Automobile.tn,Neuf,139900.0,Mini,Aceman Electric,2026.0,0.0,Electrique,Automatique,5.0,0.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Mini Aceman Electric
+Baniola.tn,Occasion,20000.0,Citroen,Berlingo,2004.0,270000.0,Thermique,Manuelle,,1900.0,Utilitaire,La Manouba,1.0,22.0,12272.727272727272,0,Citroen Berlingo
+Baniola.tn,Occasion,34000.0,Renault,Megane,2010.0,370000.0,Thermique,Manuelle,,,,Monastir,1.0,16.0,23125.0,0,Renault Megane
+Baniola.tn,Occasion,80000.0,BMW,SERIE 4,2015.0,157000.0,Thermique,Automatique,10.0,2000.0,Coupé,Tunis,0.0,11.0,14272.727272727272,0,BMW SERIE 4
+Automobile.tn,Neuf,119900.0,Chery,Himla,2026.0,0.0,Thermique,Automatique,8.0,2298.0,Pick up,Concessionnaire,1.0,0.0,0.0,0,Chery Himla
+Baniola.tn,Occasion,72000.0,Suzuki,Fronx,2024.0,30000.0,Thermique,Manuelle,6.0,1500.0,SUV,Tunis,0.0,2.0,15000.0,0,Suzuki Fronx
+Automobile.tn,Neuf,194900.0,BMW,X1 Hybride,2026.0,0.0,Hybride rechargeable,Automatique,8.0,1499.0,SUV,Concessionnaire,0.0,0.0,0.0,0,BMW X1 Hybride
+Baniola.tn,Occasion,9500.0,Citroen,AX,1993.0,300000.0,Thermique,Manuelle,,,Compacte,Sfax,0.0,33.0,9090.90909090909,0,Citroen AX
+Automobile.tn,Occasion,62000.0,Skoda,Kamiq,2022.0,150000.0,Thermique,Automatique,6.0,999.0,SUV,Ben Arous,0.0,4.0,37500.0,0,Skoda Kamiq
+Baniola.tn,Occasion,20000.0,Mazda,MAZDA6,2009.0,90000.0,Thermique,Automatique,,2000.0,,Ben Arous,0.0,17.0,5294.117647058823,0,Mazda MAZDA6
+Baniola.tn,Occasion,41000.0,Peugeot,208,2024.0,15000.0,Thermique,Manuelle,,,Compacte,Ben Arous,0.0,2.0,7500.0,0,Peugeot 208
+Automobile.tn,Occasion,70000.0,Mercedes-Benz,Classe C,2016.0,222000.0,Thermique,Automatique,8.0,1600.0,Berline,Tunis,0.0,10.0,22200.0,0,Mercedes-Benz Classe C
+Baniola.tn,Neuf,84900.0,Toyota,Yaris Hybride,2026.0,0.0,Hybride,Automatique,4.0,1490.0,Citadine,Concessionnaire,0.0,0.0,0.0,0,Toyota Yaris Hybride
+Baniola.tn,Occasion,26000.0,Renault,Twingo,2014.0,190000.0,Thermique,Manuelle,,,,Ariana,0.0,12.0,15833.333333333334,0,Renault Twingo
+Automobile.tn,Occasion,60000.0,Peugeot,Pickup,2019.0,217000.0,Thermique,Manuelle,8.0,2498.0,Pick up,La Manouba,1.0,7.0,31000.0,0,Peugeot Pickup
+Automobile.tn,Occasion,62000.0,Dongfeng,Shine,2026.0,72.0,Thermique,Manuelle,6.0,,SUV,Sfax,0.0,0.0,72.0,0,Dongfeng Shine
+Automobile.tn,Neuf,141000.0,Ford,Territory,2026.0,0.0,Thermique,Automatique,8.0,1490.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Ford Territory
+Automobile.tn,Occasion,48500.0,Audi,A3,2014.0,194000.0,Thermique,Manuelle,5.0,1198.0,Compacte,Ben Arous,0.0,12.0,16166.666666666666,0,Audi A3
+Automobile.tn,Neuf,187900.0,IM Motors,IM6,2026.0,0.0,Electrique,Automatique,26.0,0.0,SUV,Concessionnaire,0.0,0.0,0.0,0,IM Motors IM6
+Automobile.tn,Occasion,92000.0,Seat,Ateca,2019.0,95000.0,Thermique,Automatique,8.0,1395.0,SUV,Sfax,0.0,,,0,Seat Ateca
+Baniola.tn,Occasion,35000.0,Peugeot,407,2009.0,105000.0,Thermique,Automatique,9.0,2000.0,Berline,Ariana,0.0,17.0,6176.470588235294,0,Peugeot 407
+Automobile.tn,Occasion,66000.0,Citroen,Berlingo Van,2026.0,8500.0,Thermique,Manuelle,5.0,1560.0,Utilitaire,Sousse,1.0,0.0,8500.0,0,Citroen Berlingo Van
+Automobile.tn,Occasion,105000.0,Dongfeng,Forthing T5 EVO,2024.0,13000.0,Thermique,Automatique,9.0,1500.0,SUV,Médenine,0.0,2.0,6500.0,0,Dongfeng Forthing T5 EVO
+Baniola.tn,Occasion,62000.0,Mercedes-Benz,Classe C,2015.0,215000.0,Thermique,Automatique,8.0,1800.0,Citadine,Ariana,0.0,11.0,19545.454545454544,0,Mercedes-Benz Classe C
+Baniola.tn,Occasion,42000.0,Kia,SORENTO,2011.0,285000.0,Thermique,Automatique,,,,Nabeul,1.0,15.0,19000.0,0,Kia SORENTO
+Baniola.tn,Occasion,162800.0,Toyota,Hilux Double Cabine,2026.0,,Thermique,Automatique,,2800.0,Pick up,Tunis,1.0,0.0,,0,Toyota Hilux Double Cabine
+Baniola.tn,Occasion,27000.0,Peugeot,208,2015.0,160000.0,Thermique,Manuelle,5.0,1200.0,Compacte,Kasserine,0.0,11.0,14545.454545454546,0,Peugeot 208
+Automobile.tn,Occasion,72000.0,Renault,Arkana,2023.0,144000.0,Hybride léger,Automatique,5.0,1598.0,Compacte,Tunis,0.0,3.0,48000.0,0,Renault Arkana
+Automobile.tn,Occasion,63000.0,Kia,Sportage,2019.0,160000.0,Thermique,Automatique,8.0,1591.0,SUV,Tunis,0.0,7.0,22857.14285714286,0,Kia Sportage
+Baniola.tn,Occasion,23500.0,Renault,Laguna,2009.0,265000.0,Thermique,Manuelle,,,,Ben Arous,1.0,17.0,15588.235294117647,0,Renault Laguna
+Automobile.tn,Occasion,188000.0,Mercedes-Benz,Classe C,2022.0,91000.0,Hybride léger,Automatique,9.0,1496.0,Berline,Ben Arous,0.0,4.0,22750.0,0,Mercedes-Benz Classe C
+Automobile.tn,Occasion,75000.0,Land Rover,Defender 110,1994.0,245000.0,Thermique,Manuelle,10.0,,,Tunis,1.0,32.0,7656.25,0,Land Rover Defender 110
+Baniola.tn,Occasion,58000.0,Kia,Sportage,2017.0,205000.0,Thermique,Automatique,8.0,1600.0,SUV,Ariana,0.0,9.0,22777.777777777777,0,Kia Sportage
+Automobile.tn,Occasion,48000.0,Seat,Ibiza,2019.0,115000.0,Thermique,Manuelle,4.0,999.0,Citadine,Ariana,0.0,7.0,16428.571428571428,0,Seat Ibiza
+Baniola.tn,Occasion,43000.0,Chery,Tiggo,2024.0,33000.0,Thermique,Manuelle,4.0,1000.0,,Médenine,0.0,2.0,16500.0,0,Chery Tiggo
+Baniola.tn,Occasion,73000.0,Volkswagen,Golf,2021.0,150000.0,Thermique,Manuelle,,,Compacte,Ben Arous,0.0,5.0,30000.0,0,Volkswagen Golf
+Automobile.tn,Occasion,32000.0,Chery,E3,2018.0,250000.0,Thermique,Manuelle,6.0,1499.0,Berline,La Manouba,0.0,8.0,31250.0,0,Chery E3
+Automobile.tn,Neuf,56450.0,Hyundai,Grand i10,2026.0,0.0,Thermique,Manuelle,5.0,1197.0,Citadine,Concessionnaire,0.0,0.0,0.0,0,Hyundai Grand i10
+Baniola.tn,Occasion,24000.0,Peugeot,Bipper Tepee,2017.0,80000.0,Thermique,Manuelle,5.0,,,Sfax,1.0,9.0,8888.888888888889,0,Peugeot Bipper Tepee
+Automobile.tn,Occasion,110000.0,BMW,Série 5,2019.0,196000.0,Thermique,Automatique,10.0,1597.0,Berline,Ariana,0.0,7.0,28000.0,0,BMW Série 5
+Automobile.tn,Neuf,232900.0,GWM,Tank 500 HEV,2026.0,0.0,Hybride,Automatique,14.0,1998.0,SUV,Concessionnaire,0.0,0.0,0.0,0,GWM Tank 500 HEV
+Baniola.tn,Occasion,28000.0,Renault,Kangoo,2008.0,300000.0,Thermique,Manuelle,,,Utilitaire,Tunis,0.0,18.0,16666.666666666668,0,Renault Kangoo
+Baniola.tn,Occasion,94000.0,Haval,H6,2023.0,85000.0,Thermique,Automatique,,,SUV,Sousse,0.0,3.0,28333.333333333332,0,Haval H6
+Baniola.tn,Occasion,38000.0,Ford,Focus,2018.0,155000.0,Thermique,Manuelle,6.0,3000.0,,Ben Arous,0.0,8.0,19375.0,0,Ford Focus
+Baniola.tn,Occasion,47000.0,Peugeot,208,2024.0,25000.0,Thermique,Manuelle,4.0,1200.0,Compacte,Ben Arous,0.0,2.0,12500.0,0,Peugeot 208
+Baniola.tn,Occasion,18000.0,Renault,Scenic,2005.0,150000.0,Thermique,Manuelle,,,,Gabès,0.0,21.0,7142.857142857143,0,Renault Scenic
+Automobile.tn,Neuf,279900.0,BMW,Série 5,2026.0,0.0,Hybride léger,Automatique,10.0,1597.0,Berline,Concessionnaire,0.0,0.0,0.0,0,BMW Série 5
+Automobile.tn,Occasion,173000.0,Toyota,Hilux Double Cabine,2023.0,55000.0,Thermique,Automatique,8.0,2393.0,Pick up,Ben Arous,1.0,3.0,18333.333333333332,0,Toyota Hilux Double Cabine
+Automobile.tn,Occasion,28000.0,Lada,4x4,2018.0,90000.0,Thermique,Manuelle,7.0,1690.0,SUV,Tunis,0.0,8.0,11250.0,0,Lada 4x4
+Automobile.tn,Occasion,75000.0,Jeep,Renegade,2022.0,100000.0,Hybride rechargeable,Automatique,7.0,1332.0,SUV,Nabeul,0.0,4.0,25000.0,0,Jeep Renegade
+Baniola.tn,Occasion,42000.0,MG,MG ZS,2017.0,172000.0,Thermique,Automatique,9.0,1500.0,SUV,Tunis,0.0,9.0,19111.11111111111,0,MG MG ZS
+Automobile.tn,Neuf,90000.0,Hyundai,Venue,2026.0,0.0,Thermique,Automatique,7.0,998.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Hyundai Venue
+Baniola.tn,Occasion,45000.0,Isuzu,D MAX,2017.0,355000.0,Thermique,Manuelle,8.0,,,Tunis,1.0,9.0,39444.444444444445,0,Isuzu D MAX
+Automobile.tn,Occasion,162000.0,Mercedes-Benz,CLA,2025.0,24000.0,Hybride rechargeable,Automatique,9.0,1740.0,Berline,Sfax,0.0,1.0,24000.0,0,Mercedes-Benz CLA
+Automobile.tn,Occasion,44000.0,Volkswagen,Golf 7,2012.0,235000.0,Thermique,Manuelle,5.0,1197.0,Compacte,Tunis,0.0,14.0,16785.714285714286,0,Volkswagen Golf 7
+Automobile.tn,Occasion,176000.0,Jeep,Wrangler Unlimited,2022.0,30000.0,Hybride rechargeable,Automatique,17.0,2000.0,SUV,Sousse,0.0,4.0,7500.0,0,Jeep Wrangler Unlimited
+Automobile.tn,Occasion,75000.0,Mercedes-Benz,CLA,2016.0,100000.0,Thermique,Automatique,5.0,,Berline,Ariana,1.0,10.0,10000.0,0,Mercedes-Benz CLA
+Baniola.tn,Occasion,46000.0,Audi,A4,2012.0,130000.0,Thermique,Manuelle,7.0,1800.0,Berline,Ben Arous,0.0,14.0,9285.714285714286,0,Audi A4
+Baniola.tn,Occasion,46000.0,Volkswagen,Passat,2011.0,300000.0,Thermique,Manuelle,5.0,1600.0,Berline,Nabeul,1.0,15.0,20000.0,0,Volkswagen Passat
+Baniola.tn,Occasion,95000.0,Kia,K5,2021.0,40000.0,Thermique,Automatique,,,,Ben Arous,0.0,5.0,8000.0,0,Kia K5
+Baniola.tn,Occasion,53000.0,Mercedes-Benz,Classe E,2011.0,235000.0,Thermique,Automatique,,,Berline,Ariana,0.0,15.0,15666.666666666666,0,Mercedes-Benz Classe E
+Automobile.tn,Occasion,118000.0,Seat,Ateca,2024.0,40000.0,Thermique,Automatique,8.0,1395.0,SUV,Tunis,0.0,2.0,20000.0,0,Seat Ateca
+Baniola.tn,Occasion,41500.0,Nissan,Juke,2015.0,108000.0,Thermique,Manuelle,,,SUV,Tunis,0.0,11.0,9818.181818181818,0,Nissan Juke
+Automobile.tn,Occasion,62000.0,Skoda,Kamiq,2021.0,93000.0,Thermique,Manuelle,5.0,999.0,SUV,Bizerte,0.0,5.0,18600.0,0,Skoda Kamiq
+Baniola.tn,Occasion,105000.0,Toyota,RAV 4 Hybride,2020.0,135000.0,Hybride,Automatique,,,SUV,Monastir,0.0,6.0,22500.0,0,Toyota RAV 4 Hybride
+Baniola.tn,Occasion,89000.0,Land Rover,EVOQUE,2015.0,81000.0,Thermique,Automatique,,2000.0,SUV,Ariana,0.0,11.0,7363.636363636364,0,Land Rover EVOQUE
+Automobile.tn,Occasion,60000.0,Mercedes-Benz,Classe C,2013.0,241000.0,Thermique,Automatique,9.0,,Berline,Sfax,0.0,13.0,18538.46153846154,0,Mercedes-Benz Classe C
+Automobile.tn,Neuf,179980.0,Honda,Accord,2026.0,0.0,Thermique,Automatique,10.0,1498.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Honda Accord
+Baniola.tn,Occasion,45000.0,Peugeot,208,2021.0,150000.0,Thermique,Manuelle,,,,Ben Arous,1.0,5.0,30000.0,0,Peugeot 208
+Baniola.tn,Occasion,30000.0,Kia,RIO,2014.0,300000.0,Thermique,Manuelle,5.0,1200.0,Berline,Monastir,0.0,12.0,25000.0,0,Kia RIO
+Automobile.tn,Occasion,84000.0,GWM,Haval H6,2022.0,84000.0,Thermique,Automatique,8.0,1499.0,SUV,Sousse,0.0,4.0,21000.0,0,GWM Haval H6
+Automobile.tn,Occasion,109900.0,Hyundai,Tucson,2022.0,117213.0,Hybride rechargeable,Automatique,10.0,1598.0,SUV,Bizerte,0.0,4.0,29303.25,0,Hyundai Tucson
+Baniola.tn,Occasion,58500.0,Kia,Picanto,2025.0,20000.0,Thermique,Automatique,,,Compacte,Tunis,0.0,1.0,20000.0,0,Kia Picanto
+Baniola.tn,Occasion,36500.0,Ford,Focus,2016.0,280000.0,Thermique,Manuelle,6.0,1000.0,Berline,Tunis,0.0,10.0,28000.0,0,Ford Focus
+Automobile.tn,Occasion,160000.0,Land Rover,Range Rover Velar,2019.0,150000.0,Thermique,Automatique,19.0,2999.0,SUV,Tunis,1.0,7.0,21428.571428571428,0,Land Rover Range Rover Velar
+Baniola.tn,Occasion,97000.0,Wallyscar,Wolf,2026.0,15000.0,Thermique,Manuelle,,,,Tunis,1.0,0.0,15000.0,0,Wallyscar Wolf
+Baniola.tn,Occasion,45000.0,Geely,GK-GL,2021.0,85000.0,Thermique,Manuelle,6.0,1500.0,SUV,Tozeur,0.0,5.0,17000.0,0,Geely GK-GL
+Automobile.tn,Occasion,26500.0,Smart,ForFour,2016.0,89000.0,Thermique,Manuelle,4.0,,,Tunis,0.0,10.0,8900.0,0,Smart ForFour
+Baniola.tn,Occasion,18700.0,Ford,Fiesta,2006.0,305000.0,Thermique,Manuelle,5.0,,Compacte,Ben Arous,0.0,20.0,15250.0,0,Ford Fiesta
+Automobile.tn,Neuf,79900.0,DFSK,Glory 500,2026.0,0.0,Thermique,Automatique,7.0,1498.0,SUV,Concessionnaire,0.0,0.0,0.0,0,DFSK Glory 500
+Baniola.tn,Occasion,11000.0,Citroen,SAXO,1999.0,90000.0,Thermique,Manuelle,5.0,1100.0,,Bizerte,0.0,27.0,3333.3333333333335,0,Citroen SAXO
+Automobile.tn,Occasion,70001.0,Kia,Seltos,2025.0,6300.0,Thermique,Automatique,6.0,1497.0,SUV,Ariana,0.0,1.0,6300.0,0,Kia Seltos
+Automobile.tn,Occasion,39000.0,Fiat,Fiorino,2022.0,114852.0,Thermique,Manuelle,5.0,1248.0,Utilitaire,Ben Arous,1.0,4.0,28713.0,0,Fiat Fiorino
+Automobile.tn,Occasion,56000.0,Volkswagen,Virtus,2023.0,94000.0,Thermique,Automatique,7.0,999.0,Berline,Ben Arous,0.0,3.0,31333.333333333332,0,Volkswagen Virtus
+Baniola.tn,Occasion,22000.0,Toyota,Iq,2016.0,180000.0,Thermique,Manuelle,,,Compacte,Kairouan,0.0,10.0,18000.0,0,Toyota Iq
+Baniola.tn,Occasion,15000.0,Peugeot,206,2013.0,400000.0,Thermique,Manuelle,,1400.0,Berline,Ariana,1.0,13.0,30769.23076923077,0,Peugeot 206
+Baniola.tn,Occasion,28000.0,Citroen,C3,2021.0,200000.0,Thermique,Manuelle,4.0,1000.0,Citadine,Tunis,0.0,5.0,40000.0,0,Citroen C3
+Automobile.tn,Occasion,125000.0,Jaguar,XF,2022.0,110000.0,Hybride léger,Automatique,10.0,1998.0,Berline,Tunis,1.0,4.0,27500.0,0,Jaguar XF
+Baniola.tn,Occasion,39000.0,Audi,A1,2015.0,300000.0,Thermique,Automatique,,,,Tunis,0.0,11.0,27272.727272727272,0,Audi A1
+Baniola.tn,Occasion,15500.0,Peugeot,307,2003.0,250000.0,Thermique,Manuelle,,,Berline,Nabeul,1.0,23.0,10869.565217391304,0,Peugeot 307
+Automobile.tn,Neuf,63950.0,MG,MG5,2026.0,0.0,Thermique,Manuelle,6.0,1498.0,Berline,Concessionnaire,0.0,0.0,0.0,0,MG MG5
+Automobile.tn,Occasion,74000.0,MG,MG GT,2024.0,52000.0,Thermique,Automatique,7.0,1498.0,Berline,Ben Arous,0.0,2.0,26000.0,0,MG MG GT
+Automobile.tn,Neuf,95777.0,Faw,Bestune T77 Pro,2026.0,0.0,Thermique,Automatique,8.0,1498.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Faw Bestune T77 Pro
+Baniola.tn,Occasion,16000.0,Peugeot,307,2005.0,270000.0,Thermique,Manuelle,7.0,,,Nabeul,0.0,21.0,12857.142857142857,0,Peugeot 307
+Baniola.tn,Occasion,35000.0,Renault,Megane,2014.0,250000.0,Thermique,Manuelle,7.0,1600.0,Compacte,Ben Arous,0.0,12.0,20833.333333333332,0,Renault Megane
+Automobile.tn,Occasion,65000.0,Mercedes-Benz,Classe E,2012.0,248000.0,Thermique,Automatique,8.0,,Berline,Tunis,1.0,14.0,17714.285714285714,0,Mercedes-Benz Classe E
+Baniola.tn,Occasion,22000.0,Geely,GK-GL,2019.0,195000.0,Thermique,Manuelle,,,,Ben Arous,0.0,7.0,27857.14285714286,0,Geely GK-GL
+Baniola.tn,Occasion,40000.0,Mahindra,XUV 300,2022.0,155000.0,Thermique,Manuelle,,,SUV,Ben Arous,0.0,4.0,38750.0,0,Mahindra XUV 300
+Automobile.tn,Occasion,21800.0,Fiat,Punto Classic,2011.0,227841.0,Thermique,Manuelle,5.0,,Compacte,Nabeul,0.0,15.0,15189.4,0,Fiat Punto Classic
+Baniola.tn,Occasion,26000.0,Mini,Cooper,2013.0,155000.0,Thermique,Manuelle,,,Compacte,Sousse,0.0,13.0,11923.076923076924,0,Mini Cooper
+Automobile.tn,Occasion,99000.0,Kia,Sportage,2022.0,165000.0,Thermique,Automatique,10.0,1598.0,SUV,Tunis,0.0,4.0,41250.0,0,Kia Sportage
+Automobile.tn,Occasion,186000.0,BMW,Série 3,2025.0,23000.0,Hybride rechargeable,Automatique,10.0,1998.0,Berline,Sousse,0.0,1.0,23000.0,0,BMW Série 3
+Automobile.tn,Occasion,156000.0,BMW,X3,2021.0,98000.0,Hybride rechargeable,Automatique,10.0,1998.0,SUV,Tunis,0.0,5.0,19600.0,0,BMW X3
+Baniola.tn,Occasion,18500.0,Mazda,MINIBUS,2012.0,500000.0,Thermique,Manuelle,,,,Sidi Bouzid,1.0,14.0,35714.28571428572,0,Mazda MINIBUS
+Automobile.tn,Occasion,185000.0,Audi,A5,2026.0,3000.0,Hybride rechargeable,Automatique,15.0,2000.0,,Ben Arous,0.0,0.0,3000.0,0,Audi A5
+Baniola.tn,Occasion,25500.0,Chevrolet,Malibu,2011.0,140000.0,Thermique,Automatique,12.0,2400.0,,Ben Arous,0.0,15.0,9333.333333333334,0,Chevrolet Malibu
+Baniola.tn,Occasion,10500.0,Fiat,PALIO WEEKEND,2004.0,200000.0,Thermique,Manuelle,,,,Mahdia,0.0,22.0,9090.90909090909,0,Fiat PALIO WEEKEND
+Automobile.tn,Occasion,39000.0,Mazda,3,2014.0,196000.0,Thermique,Manuelle,6.0,1598.0,Compacte,Gabès,0.0,12.0,16333.333333333334,0,Mazda 3
+Baniola.tn,Occasion,82000.0,Audi,Q5,2015.0,180000.0,Thermique,Automatique,,,SUV,Kasserine,1.0,11.0,16363.636363636364,0,Audi Q5
+Automobile.tn,Occasion,210000.0,Land Rover,Discovery,2019.0,3000.0,Thermique,Automatique,16.0,2999.0,SUV,Tunis,1.0,7.0,428.57142857142856,0,Land Rover Discovery
+Automobile.tn,Occasion,76000.0,Volkswagen,Passat,2022.0,260000.0,Thermique,Automatique,8.0,1395.0,Berline,Tunis,0.0,4.0,65000.0,0,Volkswagen Passat
+Automobile.tn,Occasion,150000.0,Mercedes-Benz,Classe C,2023.0,67000.0,Hybride rechargeable,Automatique,11.0,1998.0,Berline,Monastir,0.0,3.0,22333.333333333332,0,Mercedes-Benz Classe C
+Automobile.tn,Occasion,56000.0,Volkswagen,Polo,2021.0,100000.0,Thermique,Manuelle,4.0,999.0,Citadine,Tunis,0.0,5.0,20000.0,0,Volkswagen Polo
+Baniola.tn,Occasion,55000.0,Ford,Ecosport,2021.0,42000.0,Thermique,Automatique,6.0,1200.0,,Ariana,0.0,5.0,8400.0,0,Ford Ecosport
+Baniola.tn,Occasion,35400.0,Renault,Clio,2019.0,235000.0,Thermique,Manuelle,4.0,1200.0,Citadine,Tunis,0.0,7.0,33571.42857142857,0,Renault Clio
+Automobile.tn,Neuf,182900.0,IM Motors,IM5,2026.0,0.0,Electrique,Automatique,26.0,0.0,Berline,Concessionnaire,0.0,0.0,0.0,0,IM Motors IM5
+Baniola.tn,Occasion,19800.0,Volkswagen,Transporter,2003.0,500000.0,Thermique,Manuelle,10.0,2500.0,,Mahdia,1.0,23.0,21739.130434782608,0,Volkswagen Transporter
+Baniola.tn,Occasion,27500.0,Citroen,C3,2017.0,160000.0,Thermique,Manuelle,4.0,1000.0,Citadine,Bizerte,0.0,9.0,17777.777777777777,0,Citroen C3
+Automobile.tn,Occasion,97500.0,Cupra,Leon,2024.0,116000.0,Hybride rechargeable,Automatique,9.0,1500.0,Compacte,Ben Arous,0.0,2.0,58000.0,0,Cupra Leon
+Baniola.tn,Occasion,40000.0,Kia,Picanto,2022.0,85000.0,Thermique,Automatique,4.0,1200.0,,Kairouan,0.0,4.0,21250.0,0,Kia Picanto
+Automobile.tn,Occasion,169000.0,Volkswagen,Tiguan,2024.0,30000.0,Hybride léger,Automatique,8.0,1499.0,SUV,Tunis,0.0,2.0,15000.0,0,Volkswagen Tiguan
+Baniola.tn,Occasion,16500.0,Volkswagen,Polo,2004.0,235000.0,Thermique,Manuelle,5.0,1200.0,,Tunis,0.0,22.0,10681.818181818182,0,Volkswagen Polo
+Baniola.tn,Occasion,30000.0,Citroen,C3,2020.0,100000.0,Thermique,Manuelle,4.0,1200.0,Citadine,Ariana,0.0,6.0,16666.666666666668,0,Citroen C3
+Automobile.tn,Occasion,89000.0,Volkswagen,Caddy Combi,2024.0,54000.0,Thermique,Manuelle,6.0,1598.0,Monospace,Ben Arous,0.0,2.0,27000.0,0,Volkswagen Caddy Combi
+Automobile.tn,Occasion,114000.0,Volkswagen,Tiguan,2023.0,100000.0,Hybride rechargeable,Automatique,8.0,1400.0,SUV,Nabeul,0.0,3.0,33333.333333333336,0,Volkswagen Tiguan
+Baniola.tn,Occasion,44000.0,Volkswagen,Golf,2012.0,140000.0,Thermique,Manuelle,12.0,2500.0,Compacte,Tunis,0.0,14.0,10000.0,0,Volkswagen Golf
+Baniola.tn,Occasion,90000.0,Seat,Ateca,2022.0,152000.0,Thermique,Automatique,,,SUV,Ben Arous,0.0,4.0,38000.0,0,Seat Ateca
+Automobile.tn,Occasion,92000.0,MG,MG HS,2021.0,52000.0,Thermique,Automatique,15.0,1995.0,SUV,Tunis,0.0,5.0,10400.0,0,MG MG HS
+Automobile.tn,Occasion,33500.0,Citroen,C3,2017.0,114000.0,Thermique,Manuelle,4.0,1199.0,Citadine,Tunis,0.0,9.0,12666.666666666666,0,Citroen C3
+Baniola.tn,Occasion,21000.0,Jeep,Grand Cherokee,2001.0,140000.0,Thermique,Automatique,10.0,3100.0,SUV,La Manouba,1.0,25.0,5600.0,0,Jeep Grand Cherokee
+Automobile.tn,Occasion,118000.0,Land Rover,Range Rover Sport,2014.0,140000.0,Thermique,Automatique,19.0,3000.0,SUV,Ben Arous,1.0,12.0,11666.666666666666,0,Land Rover Range Rover Sport
+Automobile.tn,Occasion,58000.0,Dacia,Duster,2019.0,150000.0,Thermique,Manuelle,5.0,1461.0,SUV,Tunis,0.0,,,0,Dacia Duster
+Automobile.tn,Occasion,58000.0,Volkswagen,Tiguan,2015.0,55000.0,Thermique,Automatique,9.0,,SUV,Ben Arous,0.0,11.0,5000.0,0,Volkswagen Tiguan
+Baniola.tn,Occasion,167000.0,Mercedes-Benz,Classe Gla,2024.0,20000.0,Thermique,Automatique,,,SUV,Ariana,0.0,2.0,10000.0,0,Mercedes-Benz Classe Gla
+Automobile.tn,Neuf,90990.0,Chery,Arrizo 8 PHEV,2026.0,0.0,Hybride rechargeable,Automatique,7.0,1499.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Chery Arrizo 8 PHEV
+Baniola.tn,Occasion,20000.0,Ford,Fiesta,2005.0,255000.0,Thermique,Manuelle,5.0,1200.0,Citadine,Tunis,0.0,21.0,12142.857142857143,0,Ford Fiesta
+Baniola.tn,Occasion,42000.0,Volkswagen,Golf,2016.0,330000.0,Thermique,Automatique,,,Compacte,La Manouba,1.0,10.0,33000.0,0,Volkswagen Golf
+Automobile.tn,Occasion,38000.0,Mercedes-Benz,Classe C,2008.0,410000.0,Thermique,Manuelle,10.0,,Berline,Tunis,1.0,18.0,22777.777777777777,0,Mercedes-Benz Classe C
+Baniola.tn,Occasion,40000.0,Volkswagen,Polo,2015.0,135000.0,Thermique,Manuelle,5.0,1400.0,Citadine,Béja,0.0,11.0,12272.727272727272,0,Volkswagen Polo
+Baniola.tn,Occasion,36000.0,BMW,316,2011.0,220000.0,Thermique,Manuelle,,,Berline,Bizerte,0.0,15.0,14666.666666666666,0,BMW 316
+Automobile.tn,Occasion,11111.0,Mercedes-Benz,Classe A,2022.0,20500.0,Hybride rechargeable,Automatique,9.0,1332.0,,Mahdia,0.0,4.0,5125.0,0,Mercedes-Benz Classe A
+Baniola.tn,Occasion,26300.0,Citroen,C4,2014.0,180000.0,Thermique,Manuelle,,,Berline,Tunis,0.0,12.0,15000.0,0,Citroen C4
+Automobile.tn,Occasion,21500.0,Peugeot,307,2003.0,45000.0,Thermique,Manuelle,7.0,899.0,Citadine,La Manouba,0.0,23.0,1956.5217391304348,0,Peugeot 307
+Baniola.tn,Occasion,41500.0,Chevrolet,TRAX,2013.0,165000.0,Thermique,Manuelle,7.0,1700.0,SUV,Ben Arous,1.0,13.0,12692.307692307691,0,Chevrolet TRAX
+Automobile.tn,Neuf,279000.0,Audi,Q6 Sportback e-tron,2026.0,0.0,Electrique,Automatique,9.0,0.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Audi Q6 Sportback e-tron
+Baniola.tn,Occasion,21000.0,Peugeot,301,2015.0,155000.0,Thermique,Manuelle,4.0,,,Monastir,0.0,11.0,14090.90909090909,0,Peugeot 301
+Baniola.tn,Occasion,8500.0,Dongfeng,,1999.0,500000.0,Thermique,Manuelle,,,,La Manouba,1.0,27.0,18518.51851851852,0,Dongfeng Inconnu
+Automobile.tn,Neuf,139900.0,Volvo,EX30,2026.0,0.0,Electrique,Automatique,8.0,0.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Volvo EX30
+Automobile.tn,Occasion,35000.0,Mitsubishi,Attrage,2021.0,71000.0,Thermique,Manuelle,4.0,1193.0,Berline,Ariana,0.0,5.0,14200.0,0,Mitsubishi Attrage
+Baniola.tn,Occasion,59000.0,Citroen,C3 Aircross,2019.0,130000.0,Thermique,Automatique,,,,Monastir,0.0,7.0,18571.428571428572,0,Citroen C3 Aircross
+Baniola.tn,Occasion,28000.0,Renault,Clio,2017.0,200000.0,Thermique,Manuelle,,,Compacte,Ariana,0.0,9.0,22222.222222222223,0,Renault Clio
+Automobile.tn,Neuf,82980.0,Volkswagen,Caddy Cargo,2026.0,0.0,Thermique,Manuelle,5.0,1968.0,Utilitaire,Concessionnaire,1.0,0.0,0.0,0,Volkswagen Caddy Cargo
+Baniola.tn,Occasion,20000.0,Chery,A3,2017.0,210000.0,Thermique,Manuelle,,,,Gafsa,0.0,9.0,23333.333333333332,0,Chery A3
+Automobile.tn,Neuf,62400.0,Suzuki,Dzire,2026.0,0.0,Thermique,Automatique,4.0,1197.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Suzuki Dzire
+Automobile.tn,Neuf,66950.0,Renault,Clio,2026.0,0.0,Thermique,Manuelle,6.0,1000.0,Citadine,Concessionnaire,0.0,0.0,0.0,0,Renault Clio
+Automobile.tn,Occasion,139000.0,Mercedes-Benz,Classe C,2019.0,55000.0,Thermique,Automatique,8.0,1497.0,Berline,Ben Arous,0.0,,,0,Mercedes-Benz Classe C
+Automobile.tn,Occasion,87000.0,Volkswagen,Golf 8,2021.0,139502.0,Hybride rechargeable,Automatique,8.0,1395.0,Compacte,Ariana,0.0,5.0,27900.4,0,Volkswagen Golf 8
+Automobile.tn,Occasion,34000.0,Renault,Megane,2014.0,248000.0,Thermique,Automatique,7.0,899.0,Compacte,Ben Arous,0.0,12.0,20666.666666666668,0,Renault Megane
+Baniola.tn,Occasion,22500.0,Peugeot,,2016.0,255000.0,Thermique,Manuelle,5.0,1300.0,,Bizerte,1.0,10.0,25500.0,0,Peugeot Inconnu
+Automobile.tn,Occasion,185000.0,Porsche,Macan,2017.0,56300.0,Thermique,Automatique,15.0,2000.0,SUV,Ariana,0.0,9.0,6255.555555555556,0,Porsche Macan
+Automobile.tn,Occasion,94000.0,Honda,Accord,2021.0,52301.0,Thermique,Automatique,10.0,1498.0,Berline,Ben Arous,0.0,5.0,10460.2,0,Honda Accord
+Automobile.tn,Neuf,224900.0,Mercedes-Benz,GLB,2026.0,0.0,Thermique,Automatique,9.0,1332.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Mercedes-Benz GLB
+Baniola.tn,Occasion,32000.0,Volkswagen,Polo,2014.0,259000.0,Thermique,Manuelle,5.0,1400.0,Compacte,Gafsa,0.0,12.0,21583.333333333332,0,Volkswagen Polo
+Automobile.tn,Occasion,82500.0,Nissan,Juke,2024.0,24500.0,Thermique,Automatique,6.0,999.0,SUV,Nabeul,0.0,2.0,12250.0,0,Nissan Juke
+Automobile.tn,Occasion,32000.0,Volkswagen,Polo,2019.0,205000.0,Thermique,Manuelle,5.0,1198.0,Berline,Sfax,0.0,,,0,Volkswagen Polo
+Baniola.tn,Occasion,16000.0,Fiat,Doblo,2001.0,,Thermique,Manuelle,,,,Sousse,1.0,25.0,,0,Fiat Doblo
+Baniola.tn,Occasion,33500.0,Mitsubishi,,2020.0,149000.0,Thermique,Manuelle,,,,Nabeul,0.0,6.0,24833.333333333332,0,Mitsubishi Inconnu
+Baniola.tn,Occasion,18000.0,Renault,Clio,2002.0,385000.0,Thermique,Manuelle,,,Compacte,Jendouba,0.0,24.0,16041.666666666666,0,Renault Clio
+Automobile.tn,Occasion,89000.0,Toyota,Prado,2009.0,400000.0,Thermique,Manuelle,12.0,3000.0,SUV,Ben Arous,1.0,17.0,23529.41176470588,0,Toyota Prado
+Baniola.tn,Occasion,87000.0,Cupra,Cupra Formentor,2022.0,50000.0,Hybride,Automatique,8.0,1400.0,SUV,Ben Arous,0.0,4.0,12500.0,0,Cupra Cupra Formentor
+Automobile.tn,Occasion,120000.0,Volkswagen,Tiguan,2023.0,62965.0,Hybride rechargeable,Automatique,8.0,1400.0,SUV,Ariana,0.0,3.0,20988.333333333332,0,Volkswagen Tiguan
+Baniola.tn,Occasion,45600.0,Kia,RIO,2022.0,135000.0,Thermique,Manuelle,5.0,1400.0,Berline,Kasserine,0.0,4.0,33750.0,0,Kia RIO
+Automobile.tn,Occasion,87000.0,Land Rover,Range Rover Evoque,2017.0,165000.0,Thermique,Automatique,10.0,1998.0,SUV,Tunis,1.0,9.0,18333.333333333332,0,Land Rover Range Rover Evoque
+Automobile.tn,Neuf,92980.0,Volkswagen,T-Cross,2026.0,0.0,Thermique,Automatique,,999.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Volkswagen T-Cross
+Baniola.tn,Occasion,60000.0,Nissan,Patrol,2006.0,500000.0,Thermique,Manuelle,,,SUV,Tunis,1.0,20.0,25000.0,0,Nissan Patrol
+Automobile.tn,Neuf,154980.0,Volkswagen,Tiguan,2026.0,0.0,Thermique,Automatique,8.0,1395.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Volkswagen Tiguan
+Automobile.tn,Occasion,59000.0,Peugeot,3008,2019.0,149000.0,Thermique,Automatique,7.0,1199.0,SUV,Tunis,0.0,7.0,21285.714285714286,0,Peugeot 3008
+Baniola.tn,Occasion,28000.0,Volkswagen,Polo,2010.0,255000.0,Thermique,Manuelle,,,Compacte,Ariana,0.0,16.0,15937.5,0,Volkswagen Polo
+Automobile.tn,Occasion,58900.0,Volkswagen,Caddy,2024.0,113504.0,Thermique,Manuelle,7.0,1968.0,Utilitaire,Tunis,1.0,2.0,56752.0,0,Volkswagen Caddy
+Automobile.tn,Occasion,58000.0,Mercedes-Benz,Classe E,2012.0,148000.0,Thermique,Automatique,11.0,1796.0,Berline,Monastir,0.0,14.0,10571.42857142857,0,Mercedes-Benz Classe E
+Baniola.tn,Occasion,26000.0,Chevrolet,Aveo,2013.0,165000.0,Thermique,Manuelle,,,,Gabès,0.0,13.0,12692.307692307691,0,Chevrolet Aveo
+Automobile.tn,Occasion,270000.0,Volkswagen,Touareg,2024.0,6000.0,Hybride rechargeable,Automatique,22.0,1498.0,SUV,Sfax,0.0,2.0,3000.0,0,Volkswagen Touareg
+Automobile.tn,Occasion,59000.0,Hyundai,i20,2024.0,111900.0,Thermique,Automatique,5.0,998.0,Citadine,Tunis,0.0,2.0,55950.0,0,Hyundai i20
+Automobile.tn,Neuf,179900.0,BMW,X1 Hybride,2026.0,0.0,Hybride rechargeable,Automatique,8.0,1499.0,SUV,Concessionnaire,0.0,0.0,0.0,0,BMW X1 Hybride
+Baniola.tn,Occasion,17000.0,Citroen,C-Elysée,2014.0,,Thermique,Manuelle,,,Berline,Nabeul,0.0,12.0,,0,Citroen C-Elysée
+Baniola.tn,Occasion,21000.0,Citroen,C3,2009.0,182000.0,Thermique,Manuelle,,,Compacte,Tunis,0.0,17.0,10705.882352941177,0,Citroen C3
+Automobile.tn,Occasion,124000.0,Mercedes-Benz,CLS,2016.0,66000.0,Thermique,Automatique,11.0,2000.0,Berline,Tunis,1.0,10.0,6600.0,0,Mercedes-Benz CLS
+Automobile.tn,Occasion,40000.0,Mazda,2,2018.0,130000.0,Thermique,Manuelle,6.0,1498.0,Citadine,Bizerte,0.0,8.0,16250.0,0,Mazda 2
+Automobile.tn,Neuf,237980.0,Volkswagen,Amarok,2026.0,0.0,Thermique,Automatique,5.0,1996.0,Pick up,Concessionnaire,1.0,0.0,0.0,0,Volkswagen Amarok
+Baniola.tn,Occasion,31000.0,Renault,Megane,2010.0,210000.0,Thermique,Manuelle,,,Compacte,Tunis,0.0,16.0,13125.0,0,Renault Megane
+Automobile.tn,Occasion,135000.0,Toyota,C-HR,2025.0,59070.0,Hybride rechargeable,Automatique,8.0,2000.0,SUV,Ariana,0.0,1.0,59070.0,0,Toyota C-HR
+Baniola.tn,Occasion,9000.0,Peugeot,205,1997.0,300000.0,Thermique,Manuelle,5.0,,Citadine,Tunis,1.0,29.0,10344.827586206897,0,Peugeot 205
+Automobile.tn,Occasion,41500.0,Skoda,Fabia,2022.0,100000.0,Thermique,Manuelle,4.0,999.0,Citadine,Sousse,0.0,4.0,25000.0,0,Skoda Fabia
+Baniola.tn,Occasion,63000.0,Volkswagen,Amarok,2016.0,300000.0,Thermique,Manuelle,,2000.0,Pick up,Sfax,1.0,10.0,30000.0,0,Volkswagen Amarok
+Baniola.tn,Occasion,16000.0,Fiat,,2004.0,460000.0,Thermique,Manuelle,5.0,1200.0,,Nabeul,0.0,22.0,20909.090909090908,0,Fiat Inconnu
+Baniola.tn,Occasion,15000.0,Renault,Kangoo,2005.0,30000.0,Thermique,Manuelle,,,,Tunis,1.0,21.0,1428.5714285714287,0,Renault Kangoo
+Baniola.tn,Occasion,30000.0,Citroen,C4,2012.0,200000.0,Thermique,Manuelle,6.0,1400.0,Citadine,Sousse,0.0,14.0,14285.714285714286,0,Citroen C4
+Baniola.tn,Occasion,48000.0,Nissan,Qashqai,2016.0,205000.0,Thermique,Manuelle,6.0,1200.0,SUV,Tunis,0.0,10.0,20500.0,0,Nissan Qashqai
+Automobile.tn,Occasion,64500.0,Hyundai,i20,2025.0,41000.0,Thermique,Manuelle,4.0,1197.0,Citadine,Tunis,0.0,1.0,41000.0,0,Hyundai i20
+Automobile.tn,Occasion,75000.0,Ford,Transit,2024.0,20000.0,Thermique,Manuelle,7.0,2198.0,Utilitaire,Nabeul,1.0,2.0,10000.0,0,Ford Transit
+Automobile.tn,Occasion,200000.0,Toyota,Land Cruiser 76,2021.0,40000.0,Thermique,Manuelle,11.0,4164.0,SUV,Ben Arous,1.0,5.0,8000.0,0,Toyota Land Cruiser 76
+Baniola.tn,Occasion,36000.0,Fiat,Fiorino,2023.0,106000.0,Thermique,Manuelle,,,,Sidi Bouzid,1.0,3.0,35333.333333333336,0,Fiat Fiorino
+Automobile.tn,Occasion,139000.0,Mercedes-Benz,Classe C,2021.0,20000.0,Thermique,Automatique,9.0,1497.0,Berline,Tunis,0.0,5.0,4000.0,0,Mercedes-Benz Classe C
+Automobile.tn,Occasion,225000.0,Mercedes-Benz,CLE Coupé,2024.0,20000.0,Hybride rechargeable,Automatique,12.0,1999.0,Coupé,Ariana,0.0,2.0,10000.0,0,Mercedes-Benz CLE Coupé
+Baniola.tn,Occasion,34000.0,Volkswagen,Passat,2012.0,200000.0,Thermique,Manuelle,,,,Ariana,0.0,14.0,14285.714285714286,0,Volkswagen Passat
+Baniola.tn,Occasion,45000.0,Audi,A4,2014.0,200000.0,Thermique,Manuelle,,,Berline,Nabeul,0.0,12.0,16666.666666666668,0,Audi A4
+Baniola.tn,Occasion,41000.0,Renault,Clio,2022.0,100000.0,Thermique,Manuelle,5.0,1200.0,Citadine,Tunis,0.0,4.0,25000.0,0,Renault Clio
+Baniola.tn,Occasion,45000.0,MG,MG ZS,2019.0,300000.0,Thermique,Automatique,,,,Tunis,0.0,7.0,42857.142857142855,0,MG MG ZS
+Automobile.tn,Occasion,39900.0,Volkswagen,Tiguan,2012.0,217000.0,Thermique,Manuelle,11.0,1984.0,SUV,Ariana,0.0,14.0,15500.0,0,Volkswagen Tiguan
+Baniola.tn,Occasion,65000.0,Kia,Stonic,2021.0,95000.0,Hybride,Automatique,,,SUV,Médenine,0.0,5.0,19000.0,0,Kia Stonic
+Baniola.tn,Occasion,51500.0,Volkswagen,Golf 7,2014.0,170000.0,Thermique,Manuelle,7.0,1200.0,Compacte,Ariana,0.0,12.0,14166.666666666666,0,Volkswagen Golf 7
+Baniola.tn,Occasion,17500.0,Chevrolet,OPTRA,2005.0,270000.0,Thermique,Manuelle,,,,Gabès,0.0,21.0,12857.142857142857,0,Chevrolet OPTRA
+Baniola.tn,Occasion,44000.0,Renault,Clio,2020.0,70000.0,Thermique,Manuelle,5.0,1000.0,,Ariana,0.0,6.0,11666.666666666666,0,Renault Clio
+Automobile.tn,Occasion,65000.0,Volkswagen,Golf 7,2019.0,171000.0,Thermique,Automatique,6.0,1197.0,Compacte,Ben Arous,0.0,,,0,Volkswagen Golf 7
+Baniola.tn,Occasion,71000.0,Kia,Sportage,2016.0,135000.0,Thermique,Manuelle,6.0,1700.0,SUV,Ariana,1.0,10.0,13500.0,0,Kia Sportage
+Automobile.tn,Neuf,149990.0,Audi,A3 Berline,2026.0,0.0,Thermique,Automatique,8.0,1395.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Audi A3 Berline
+Baniola.tn,Occasion,38700.0,Seat,Leon,2015.0,225000.0,Thermique,Manuelle,6.0,1200.0,Compacte,Tunis,0.0,11.0,20454.545454545456,0,Seat Leon
+Automobile.tn,Occasion,38000.0,BAIC,Kenbo S3,2016.0,165000.0,Thermique,Manuelle,7.0,1498.0,SUV,Médenine,0.0,10.0,16500.0,0,BAIC Kenbo S3
+Automobile.tn,Occasion,49500.0,Dongfeng,S50,2021.0,93000.0,Thermique,Automatique,7.0,1590.0,Berline,Tunis,0.0,5.0,18600.0,0,Dongfeng S50
+Automobile.tn,Occasion,270000.0,Mercedes-Benz,GLC,2024.0,31385.0,Hybride léger,Automatique,15.0,1950.0,SUV,Sfax,0.0,2.0,15692.5,0,Mercedes-Benz GLC
+Automobile.tn,Occasion,73000.0,Mercedes-Benz,Classe A,2019.0,178747.0,Thermique,Automatique,7.0,1300.0,Compacte,Ariana,0.0,7.0,25535.285714285714,0,Mercedes-Benz Classe A
+Baniola.tn,Occasion,30500.0,Citroen,C3,2020.0,130000.0,Thermique,Manuelle,,,Compacte,Monastir,0.0,6.0,21666.666666666668,0,Citroen C3
+Automobile.tn,Occasion,40000.0,Hyundai,Grand i10,2023.0,88240.0,Thermique,Manuelle,5.0,1197.0,Citadine,Gabès,0.0,3.0,29413.333333333332,0,Hyundai Grand i10
+Baniola.tn,Occasion,39000.0,Renault,Clio,2017.0,115000.0,Thermique,Manuelle,4.0,1200.0,,Tunis,0.0,9.0,12777.777777777777,0,Renault Clio
+Baniola.tn,Occasion,23500.0,Toyota,Yaris,2012.0,200000.0,Thermique,Manuelle,,,Compacte,Tunis,0.0,14.0,14285.714285714286,0,Toyota Yaris
+Automobile.tn,Occasion,69900.0,Citroen,Jumper,2022.0,158000.0,Thermique,Manuelle,7.0,1052.0,Utilitaire,Ben Arous,1.0,4.0,39500.0,0,Citroen Jumper
+Baniola.tn,Occasion,38500.0,Ford,Fiesta,2020.0,145000.0,Thermique,Manuelle,,,Compacte,Ben Arous,0.0,6.0,24166.666666666668,0,Ford Fiesta
+Automobile.tn,Occasion,155000.0,Audi,Q5,2021.0,57974.0,Hybride rechargeable,Automatique,16.0,1984.0,SUV,Sfax,0.0,5.0,11594.8,0,Audi Q5
+Baniola.tn,Occasion,85000.0,Volkswagen,Golf,2023.0,30000.0,Thermique,Automatique,,,Compacte,Ben Arous,0.0,3.0,10000.0,0,Volkswagen Golf
+Automobile.tn,Occasion,49900.0,Volkswagen,Virtus,2024.0,113000.0,Thermique,Manuelle,6.0,999.0,Berline,Ben Arous,0.0,2.0,56500.0,0,Volkswagen Virtus
+Automobile.tn,Occasion,135000.0,Audi,E-tron,2019.0,72000.0,Electrique,Automatique,12.0,0.0,SUV,Tunis,0.0,,,0,Audi E-tron
+Automobile.tn,Neuf,259900.0,Mercedes-Benz,Classe C,2026.0,0.0,Hybride léger,Automatique,9.0,1496.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Mercedes-Benz Classe C
+Baniola.tn,Occasion,70000.0,Skoda,Kushaq,2025.0,17000.0,Thermique,Manuelle,6.0,1000.0,SUV,Tunis,0.0,1.0,17000.0,0,Skoda Kushaq
+Baniola.tn,Occasion,88000.0,Land Rover,Discovery Sport,2017.0,120000.0,Thermique,Automatique,,2000.0,SUV,Jendouba,1.0,9.0,13333.333333333334,0,Land Rover Discovery Sport
+Automobile.tn,Occasion,59000.0,Mercedes-Benz,Classe A,2018.0,166000.0,Thermique,Automatique,6.0,1600.0,Compacte,Sfax,0.0,8.0,20750.0,0,Mercedes-Benz Classe A
+Baniola.tn,Occasion,56000.0,Mercedes-Benz,Classe C,2011.0,95000.0,Thermique,Automatique,,,,Ariana,0.0,15.0,6333.333333333333,0,Mercedes-Benz Classe C
+Baniola.tn,Occasion,62000.0,Honda,CR-V,2021.0,200000.0,Thermique,Automatique,11.0,1500.0,SUV,Bizerte,0.0,5.0,40000.0,0,Honda CR-V
+Automobile.tn,Occasion,53000.0,Nissan,Juke,2017.0,185000.0,Thermique,Manuelle,5.0,1499.0,SUV,Tunis,0.0,9.0,20555.555555555555,0,Nissan Juke
+Baniola.tn,Occasion,96000.0,BMW,X1,2020.0,150000.0,Hybride,Automatique,,,SUV,Tunis,0.0,6.0,25000.0,0,BMW X1
+Automobile.tn,Occasion,29800.0,Kia,Picanto,2014.0,143000.0,Thermique,Manuelle,4.0,1248.0,Citadine,Sfax,0.0,12.0,11916.666666666666,0,Kia Picanto
+Automobile.tn,Neuf,134950.0,Xpeng,G6,2026.0,0.0,Electrique,Automatique,8.0,0.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Xpeng G6
+Baniola.tn,Occasion,29000.0,Volkswagen,Golf 5,2005.0,225000.0,Thermique,Automatique,,,Compacte,Sfax,0.0,21.0,10714.285714285714,0,Volkswagen Golf 5
+Baniola.tn,Occasion,13000.0,Volkswagen,Vento,1994.0,395000.0,Thermique,Manuelle,7.0,,,Ariana,1.0,32.0,12343.75,0,Volkswagen Vento
+Automobile.tn,Neuf,96980.0,Skoda,Kushaq,2026.0,0.0,Thermique,Automatique,7.0,999.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Skoda Kushaq
+Baniola.tn,Occasion,34000.0,Kia,RIO,2015.0,200000.0,Thermique,Manuelle,5.0,1200.0,Berline,Ben Arous,0.0,11.0,18181.81818181818,0,Kia RIO
+Baniola.tn,Occasion,41000.0,Volkswagen,Passat,2012.0,280000.0,Thermique,Manuelle,7.0,1400.0,Berline,Sfax,0.0,14.0,20000.0,0,Volkswagen Passat
+Baniola.tn,Occasion,35000.0,Audi,A4,2010.0,235000.0,Thermique,Manuelle,7.0,,,Tunis,0.0,16.0,14687.5,0,Audi A4
+Automobile.tn,Occasion,32000.0,Seat,Ibiza,2013.0,135000.0,Thermique,Manuelle,5.0,999.0,Citadine,Ariana,0.0,13.0,10384.615384615385,0,Seat Ibiza
+Automobile.tn,Occasion,297000.0,Mercedes-Benz,GLE,2025.0,19000.0,Hybride rechargeable,Automatique,15.0,2000.0,SUV,Kairouan,0.0,1.0,19000.0,0,Mercedes-Benz GLE
+Baniola.tn,Occasion,68000.0,Volkswagen,Touran,2017.0,160000.0,Thermique,Automatique,,,Monospace,Médenine,1.0,9.0,17777.777777777777,0,Volkswagen Touran
+Automobile.tn,Occasion,41500.0,Ford,Focus sedan,2016.0,109000.0,Thermique,Manuelle,6.0,999.0,Berline,Ariana,0.0,10.0,10900.0,0,Ford Focus sedan
+Baniola.tn,Occasion,80000.0,Isuzu,D MAX,2013.0,164000.0,Thermique,Manuelle,,,,Kairouan,1.0,13.0,12615.384615384615,0,Isuzu D MAX
+Automobile.tn,Occasion,43500.0,Suzuki,Swift,2023.0,103000.0,Thermique,Automatique,5.0,1197.0,Citadine,Tunis,0.0,3.0,34333.333333333336,0,Suzuki Swift
+Baniola.tn,Occasion,51000.0,Seat,Ibiza,2020.0,30000.0,Thermique,Manuelle,4.0,1100.0,Citadine,Tunis,0.0,6.0,5000.0,0,Seat Ibiza
+Baniola.tn,Occasion,72000.0,BMW,SERIE 4,2017.0,180000.0,Thermique,Automatique,7.0,1500.0,Coupé,Sousse,0.0,9.0,20000.0,0,BMW SERIE 4
+Baniola.tn,Occasion,28000.0,Mahindra,KUV 100,2020.0,148000.0,Thermique,Manuelle,,,,Siliana,0.0,6.0,24666.666666666668,0,Mahindra KUV 100
+Automobile.tn,Occasion,49500.0,BMW,Série 3,2013.0,149000.0,Thermique,Automatique,7.0,1598.0,Berline,Ben Arous,0.0,13.0,11461.538461538461,0,BMW Série 3
+Baniola.tn,Occasion,50000.0,Hyundai,Grand i10,2024.0,40000.0,Thermique,Automatique,,,,Tunis,0.0,2.0,20000.0,0,Hyundai Grand i10
+Baniola.tn,Occasion,27500.0,Renault,Megane,2010.0,360000.0,Thermique,Manuelle,5.0,3000.0,Berline,La Manouba,1.0,16.0,22500.0,0,Renault Megane
+Baniola.tn,Occasion,23000.0,Mercedes-Benz,Classe A,2006.0,265416.0,Thermique,Manuelle,6.0,,Compacte,Ben Arous,0.0,20.0,13270.8,0,Mercedes-Benz Classe A
+Automobile.tn,Occasion,153000.0,Land Rover,Range Rover Sport,2014.0,104000.0,Thermique,Automatique,24.0,3400.0,SUV,Sfax,0.0,12.0,8666.666666666666,0,Land Rover Range Rover Sport
+Automobile.tn,Occasion,430000.0,Land Rover,Range Rover Sport,2024.0,34000.0,Hybride rechargeable,Automatique,28.0,,SUV,Tunis,0.0,2.0,17000.0,0,Land Rover Range Rover Sport
+Automobile.tn,Occasion,30000.0,Volkswagen,Jetta,2019.0,303500.0,Thermique,Manuelle,6.0,1900.0,Berline,Tunis,1.0,,,0,Volkswagen Jetta
+Automobile.tn,Occasion,40500.0,Kia,Picanto,2018.0,129000.0,Thermique,Automatique,5.0,1248.0,Citadine,Ben Arous,0.0,8.0,16125.0,0,Kia Picanto
+Baniola.tn,Occasion,24000.0,Renault,Megane,2006.0,270000.0,Thermique,Manuelle,,,,Sfax,0.0,20.0,13500.0,0,Renault Megane
+Baniola.tn,Occasion,27000.0,Hyundai,Grand i10,2014.0,180000.0,Thermique,Manuelle,,,,Bizerte,0.0,12.0,15000.0,0,Hyundai Grand i10
+Automobile.tn,Neuf,149000.0,Maxus,Terron 9,2026.0,0.0,Thermique,Automatique,12.0,2498.0,Pick up,Concessionnaire,1.0,0.0,0.0,0,Maxus Terron 9
+Automobile.tn,Occasion,38700.0,Seat,Leon SC,2015.0,227000.0,Thermique,Manuelle,6.0,1197.0,Compacte,Tunis,0.0,11.0,20636.363636363636,0,Seat Leon SC
+Automobile.tn,Neuf,66480.0,Kia,Picanto,2026.0,0.0,Thermique,Automatique,4.0,1197.0,Citadine,Concessionnaire,0.0,0.0,0.0,0,Kia Picanto
+Baniola.tn,Occasion,7000.0,Citroen,C15,2000.0,90000.0,Thermique,Manuelle,,,,Ariana,1.0,26.0,3461.5384615384614,0,Citroen C15
+Automobile.tn,Occasion,150000.0,Land Rover,Range Rover Velar,2021.0,77000.0,Hybride rechargeable,Automatique,19.0,,SUV,Tunis,0.0,5.0,15400.0,0,Land Rover Range Rover Velar
+Automobile.tn,Neuf,176500.0,Ford,Transit Minibus,2026.0,0.0,Thermique,Manuelle,5.0,1996.0,Minibus,Concessionnaire,1.0,0.0,0.0,0,Ford Transit Minibus
+Automobile.tn,Neuf,279900.0,Mercedes-Benz,Classe E Plug-in Hybride,2026.0,0.0,Hybride rechargeable,Automatique,9.0,1999.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Mercedes-Benz Classe E Plug-in Hybride
+Baniola.tn,Occasion,67500.0,Mercedes-Benz,Classe C,2013.0,185000.0,Thermique,Automatique,8.0,1600.0,Berline,Tunis,0.0,13.0,14230.76923076923,0,Mercedes-Benz Classe C
+Baniola.tn,Occasion,37000.0,Peugeot,208,2021.0,100000.0,Thermique,Manuelle,,,,Mahdia,0.0,5.0,20000.0,0,Peugeot 208
+Baniola.tn,Occasion,54000.0,Kia,RIO,2021.0,150000.0,Thermique,Manuelle,5.0,,Citadine,La Manouba,0.0,5.0,30000.0,0,Kia RIO
+Automobile.tn,Occasion,129000.0,Porsche,Panamera,2019.0,78000.0,Thermique,Automatique,21.0,3598.0,Berline,Tunis,0.0,,,0,Porsche Panamera
+Automobile.tn,Occasion,31500.0,Kia,Rio Berline,2012.0,269000.0,Thermique,Manuelle,5.0,1248.0,Berline,Ben Arous,0.0,14.0,19214.285714285714,0,Kia Rio Berline
+Automobile.tn,Occasion,49000.0,Mazda,BT 50,2017.0,435000.0,Thermique,Manuelle,9.0,2198.0,Pick up,Kasserine,1.0,9.0,48333.333333333336,0,Mazda BT 50
+Baniola.tn,Occasion,16200.0,Opel,Meriva,2004.0,345000.0,Thermique,Manuelle,,,Monospace,Sousse,1.0,22.0,15681.818181818182,0,Opel Meriva
+Baniola.tn,Occasion,27500.0,Peugeot,301,2017.0,160000.0,Thermique,Manuelle,5.0,,,Bizerte,0.0,9.0,17777.777777777777,0,Peugeot 301
+Baniola.tn,Occasion,74850.0,Nissan,Qashqai,2020.0,185000.0,Thermique,Automatique,,,SUV,Sousse,1.0,6.0,30833.333333333332,0,Nissan Qashqai
+Automobile.tn,Neuf,69800.0,Maxus,eDeliver 3,2026.0,0.0,Electrique,Automatique,4.0,0.0,Utilitaire,Concessionnaire,0.0,0.0,0.0,0,Maxus eDeliver 3
+Baniola.tn,Occasion,130000.0,Toyota,4Runner,2017.0,140000.0,Thermique,Automatique,,,,Tunis,1.0,9.0,15555.555555555555,0,Toyota 4Runner
+Baniola.tn,Occasion,48000.0,Volkswagen,Golf 7,2015.0,195000.0,Thermique,Manuelle,5.0,1200.0,Compacte,Nabeul,0.0,11.0,17727.272727272728,0,Volkswagen Golf 7
+Baniola.tn,Occasion,31000.0,Mitsubishi,L200,2010.0,250000.0,Thermique,Manuelle,10.0,2500.0,Pick up,La Manouba,1.0,16.0,15625.0,0,Mitsubishi L200
+Baniola.tn,Occasion,33000.0,Dacia,Duster,2012.0,380000.0,Thermique,Manuelle,,,,Tunis,1.0,14.0,27142.85714285714,0,Dacia Duster
+Automobile.tn,Neuf,299900.0,Mercedes-Benz,Classe E,2026.0,0.0,Hybride léger,Automatique,12.0,1999.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Mercedes-Benz Classe E
+Baniola.tn,Occasion,17000.0,Citroen,C2,2006.0,300000.0,Thermique,Manuelle,,,,Zaghouan,0.0,20.0,15000.0,0,Citroen C2
+Automobile.tn,Occasion,140000.0,Jeep,Wrangler,2015.0,126000.0,Thermique,Automatique,20.0,3604.0,SUV,Tunis,0.0,11.0,11454.545454545454,0,Jeep Wrangler
+Automobile.tn,Occasion,179000.0,Mercedes-Benz,GLC Coupé,2021.0,47000.0,Hybride rechargeable,Automatique,11.0,1999.0,SUV,Tunis,0.0,5.0,9400.0,0,Mercedes-Benz GLC Coupé
+Baniola.tn,Occasion,85000.0,Volkswagen,Golf,2022.0,98000.0,Hybride,Automatique,8.0,1400.0,Compacte,Gafsa,0.0,4.0,24500.0,0,Volkswagen Golf
+Baniola.tn,Occasion,43000.0,MG,MG5,2023.0,50000.0,Thermique,Manuelle,,,,Monastir,0.0,3.0,16666.666666666668,0,MG MG5
+Automobile.tn,Neuf,94400.0,Peugeot,2008,2026.0,0.0,Thermique,Automatique,7.0,1199.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Peugeot 2008
+Baniola.tn,Occasion,23000.0,Mercedes-Benz,190-series,1999.0,,Thermique,Manuelle,,,Berline,Ariana,1.0,27.0,,0,Mercedes-Benz 190-series
+Automobile.tn,Occasion,159000.0,Volkswagen,Tiguan,2024.0,63000.0,Hybride rechargeable,Automatique,8.0,1498.0,SUV,Tunis,0.0,2.0,31500.0,0,Volkswagen Tiguan
+Automobile.tn,Occasion,41000.0,Kia,Picanto,2019.0,86000.0,Thermique,Manuelle,4.0,998.0,Citadine,Nabeul,0.0,,,0,Kia Picanto
+Automobile.tn,Occasion,43000.0,Geely,GX3,2021.0,120000.0,Thermique,Manuelle,6.0,1498.0,SUV,Ariana,0.0,5.0,24000.0,0,Geely GX3
+Baniola.tn,Occasion,69000.0,Kia,Sportage,2020.0,100000.0,Thermique,Automatique,,,SUV,Tunis,0.0,6.0,16666.666666666668,0,Kia Sportage
+Baniola.tn,Occasion,75000.0,Ford,PUMA,2022.0,120000.0,Hybride,Manuelle,,,,Jendouba,0.0,4.0,30000.0,0,Ford PUMA
+Automobile.tn,Occasion,138000.0,Volkswagen,Golf 8,2025.0,38000.0,Hybride rechargeable,Automatique,9.0,1500.0,Compacte,Nabeul,0.0,1.0,38000.0,0,Volkswagen Golf 8
+Baniola.tn,Occasion,20000.0,Renault,Kangoo,2003.0,300000.0,Thermique,Manuelle,,,Utilitaire,Gafsa,0.0,23.0,13043.478260869566,0,Renault Kangoo
+Baniola.tn,Occasion,35000.0,Mazda,MAZDA2,2016.0,170000.0,Thermique,Manuelle,,,Compacte,Ariana,0.0,10.0,17000.0,0,Mazda MAZDA2
+Baniola.tn,Occasion,38000.0,Peugeot,308,2019.0,90000.0,Thermique,Manuelle,5.0,1200.0,Berline,La Manouba,0.0,7.0,12857.142857142857,0,Peugeot 308
+Automobile.tn,Occasion,33500.0,Audi,A1,2011.0,238000.0,Thermique,Manuelle,5.0,899.0,Citadine,Ben Arous,0.0,15.0,15866.666666666666,0,Audi A1
+Automobile.tn,Neuf,44900.0,DFSK,C31,2026.0,0.0,Thermique,Manuelle,7.0,1493.0,Pick up,Concessionnaire,0.0,0.0,0.0,0,DFSK C31
+Automobile.tn,Occasion,65000.0,Audi,A4,2017.0,193500.0,Thermique,Automatique,8.0,1395.0,Berline,Tunis,0.0,9.0,21500.0,0,Audi A4
+Baniola.tn,Occasion,25000.0,Volkswagen,Polo,2014.0,275000.0,Thermique,Manuelle,,,Compacte,Tunis,0.0,12.0,22916.666666666668,0,Volkswagen Polo
+Baniola.tn,Occasion,44000.0,Mazda,MAZDA3,2017.0,275000.0,Thermique,Manuelle,5.0,1500.0,Compacte,Sousse,0.0,9.0,30555.555555555555,0,Mazda MAZDA3
+Automobile.tn,Occasion,62000.0,Honda,CR-V,2021.0,292000.0,Thermique,Automatique,11.0,1498.0,SUV,Bizerte,0.0,5.0,58400.0,0,Honda CR-V
+Automobile.tn,Occasion,90000.0,GWM,Haval H6,2023.0,56000.0,Thermique,Automatique,8.0,1499.0,SUV,Ariana,0.0,3.0,18666.666666666668,0,GWM Haval H6
+Automobile.tn,Occasion,97000.0,GWM,Haval H6,2022.0,34000.0,Thermique,Automatique,8.0,1499.0,SUV,Tunis,0.0,4.0,8500.0,0,GWM Haval H6
+Baniola.tn,Occasion,168000.0,Land Rover,Discovery Sport,2021.0,60000.0,Thermique,Automatique,,,SUV,Tunis,1.0,5.0,12000.0,0,Land Rover Discovery Sport
+Automobile.tn,Occasion,70000.0,Hyundai,Tucson,2019.0,143000.0,Hybride léger,Automatique,7.0,1598.0,SUV,Nabeul,1.0,,,0,Hyundai Tucson
+Automobile.tn,Occasion,47000.0,Renault,Kadjar,2016.0,215000.0,Thermique,Manuelle,7.0,1197.0,SUV,Tunis,0.0,10.0,21500.0,0,Renault Kadjar
+Automobile.tn,Occasion,105000.0,Hyundai,Santa Fe,2016.0,148000.0,Thermique,Automatique,12.0,,SUV,Monastir,1.0,10.0,14800.0,0,Hyundai Santa Fe
+Automobile.tn,Occasion,76000.0,Audi,A5 Sportback,2017.0,230000.0,Thermique,Automatique,8.0,,Berline,Tunis,0.0,9.0,25555.555555555555,0,Audi A5 Sportback
+Baniola.tn,Occasion,29000.0,Volkswagen,Jetta,2011.0,300000.0,Thermique,Manuelle,,,Berline,Sfax,0.0,15.0,20000.0,0,Volkswagen Jetta
+Automobile.tn,Neuf,100900.0,Peugeot,Boxer,2026.0,0.0,Thermique,Manuelle,7.0,2179.0,Utilitaire,Concessionnaire,1.0,0.0,0.0,0,Peugeot Boxer
+Automobile.tn,Occasion,87000.0,Kia,Sonet,2024.0,11000.0,Thermique,Automatique,6.0,1497.0,SUV,Tunis,0.0,2.0,5500.0,0,Kia Sonet
+Automobile.tn,Neuf,99400.0,Maxus,Deliver 9,2026.0,0.0,Thermique,Manuelle,8.0,1996.0,Utilitaire,Concessionnaire,1.0,0.0,0.0,0,Maxus Deliver 9
+Baniola.tn,Occasion,30000.0,Volkswagen,Golf,2010.0,,Thermique,Manuelle,,,Compacte,Ben Arous,0.0,16.0,,0,Volkswagen Golf
+Automobile.tn,Occasion,58000.0,Audi,A6,2014.0,192000.0,Thermique,Automatique,10.0,2000.0,Berline,Tunis,0.0,12.0,16000.0,0,Audi A6
+Baniola.tn,Occasion,30000.0,Nissan,X-trail,2007.0,360000.0,Thermique,Manuelle,9.0,2200.0,SUV,Ariana,1.0,19.0,18947.36842105263,0,Nissan X-trail
+Baniola.tn,Occasion,24900.0,Citroen,DS3,2012.0,200000.0,Thermique,Manuelle,5.0,1400.0,Compacte,Ariana,0.0,14.0,14285.714285714286,0,Citroen DS3
+Automobile.tn,Occasion,119000.0,Volkswagen,Tiguan,2018.0,103000.0,Thermique,Automatique,14.0,1395.0,SUV,Tunis,0.0,8.0,12875.0,0,Volkswagen Tiguan
+Baniola.tn,Occasion,35000.0,Peugeot,508,2015.0,183000.0,Thermique,Automatique,,,,Tunis,0.0,11.0,16636.363636363636,0,Peugeot 508
+Baniola.tn,Occasion,42000.0,BMW,116,2011.0,170000.0,Thermique,Manuelle,7.0,,,Ben Arous,0.0,15.0,11333.333333333334,0,BMW 116
+Baniola.tn,Occasion,39000.0,Citroen,Berlingo,2020.0,250000.0,Thermique,Manuelle,,,,Monastir,1.0,6.0,41666.666666666664,0,Citroen Berlingo
+Automobile.tn,Occasion,25000.0,Mazda,CX-9,2019.0,290000.0,Thermique,Automatique,20.0,3726.0,SUV,Nabeul,0.0,,,0,Mazda CX-9
+Baniola.tn,Occasion,28000.0,BMW,316,2007.0,295000.0,Thermique,Manuelle,,,,Sfax,0.0,19.0,15526.315789473685,0,BMW 316
+Automobile.tn,Occasion,26000.0,Mini,Cooper 3 portes,2013.0,159000.0,Thermique,Manuelle,6.0,,Coupé,Sousse,0.0,13.0,12230.76923076923,0,Mini Cooper 3 portes
+Automobile.tn,Occasion,74000.0,Chery,Tiggo 8,2024.0,59000.0,Thermique,Automatique,9.0,1498.0,SUV,Tunis,0.0,2.0,29500.0,0,Chery Tiggo 8
+Automobile.tn,Neuf,167000.0,Mercedes-Benz,Classe A,2026.0,0.0,Thermique,Automatique,9.0,1332.0,Compacte,Concessionnaire,0.0,0.0,0.0,0,Mercedes-Benz Classe A
+Automobile.tn,Occasion,90000.0,Volkswagen,Golf 8,2021.0,85000.0,Hybride rechargeable,Automatique,8.0,1400.0,Compacte,Tunis,0.0,5.0,17000.0,0,Volkswagen Golf 8
+Automobile.tn,Neuf,183000.0,M-Hero,817,2026.0,0.0,Hybride rechargeable,Automatique,10.0,1498.0,SUV,Concessionnaire,0.0,0.0,0.0,0,M-Hero 817
+Automobile.tn,Occasion,42000.0,Renault,Kwid Populaire,2024.0,14000.0,Thermique,Manuelle,4.0,999.0,SUV,Ariana,0.0,2.0,7000.0,1,Renault Kwid Populaire
+Baniola.tn,Occasion,46000.0,Hyundai,Grand i10,2023.0,50000.0,Thermique,Manuelle,,,Compacte,Médenine,0.0,3.0,16666.666666666668,0,Hyundai Grand i10
+Automobile.tn,Occasion,77000.0,Land Rover,Range Rover Evoque,2015.0,124000.0,Thermique,Automatique,11.0,,SUV,Ben Arous,1.0,11.0,11272.727272727272,0,Land Rover Range Rover Evoque
+Baniola.tn,Occasion,68000.0,Chery,A5,2024.0,11000.0,Thermique,Automatique,,1500.0,Berline,Sousse,0.0,2.0,5500.0,0,Chery A5
+Automobile.tn,Occasion,23800.0,Volkswagen,Polo,2007.0,161000.0,Thermique,Manuelle,4.0,1200.0,Citadine,Tunis,0.0,19.0,8473.684210526315,0,Volkswagen Polo
+Automobile.tn,Occasion,70000.0,Peugeot,3008,2022.0,129000.0,Thermique,Manuelle,7.0,1499.0,SUV,Ben Arous,1.0,4.0,32250.0,0,Peugeot 3008
+Baniola.tn,Occasion,30000.0,Suzuki,Every,2010.0,195000.0,Thermique,Manuelle,7.0,1600.0,Compacte,Ben Arous,1.0,16.0,12187.5,0,Suzuki Every
+Baniola.tn,Occasion,30000.0,Alfa Romeo,Mito,2012.0,105000.0,Thermique,Manuelle,,,,Ariana,0.0,14.0,7500.0,0,Alfa Romeo Mito
+Baniola.tn,Occasion,125000.0,Isuzu,D MAX,2022.0,80000.0,Thermique,Manuelle,,,Pick up,Gabès,1.0,4.0,20000.0,0,Isuzu D MAX
+Automobile.tn,Occasion,100000.0,Kia,Sportage,2022.0,66000.0,Hybride rechargeable,Automatique,10.0,1600.0,SUV,Tunis,0.0,4.0,16500.0,0,Kia Sportage
+Baniola.tn,Occasion,24000.0,Citroen,C4,2014.0,200000.0,Thermique,Manuelle,,,,La Manouba,0.0,12.0,16666.666666666668,0,Citroen C4
+Automobile.tn,Occasion,52000.0,Isuzu,D-Max Double Cabine,2016.0,376000.0,Thermique,Manuelle,8.0,2500.0,Pick up,Sfax,1.0,10.0,37600.0,0,Isuzu D-Max Double Cabine
+Automobile.tn,Occasion,37900.0,GWM,M4,2021.0,79000.0,Thermique,Manuelle,6.0,1497.0,SUV,Ariana,0.0,5.0,15800.0,0,GWM M4
+Baniola.tn,Occasion,32000.0,Suzuki,Swift,2017.0,230000.0,Thermique,Manuelle,5.0,1200.0,Compacte,Monastir,0.0,9.0,25555.555555555555,0,Suzuki Swift
+Baniola.tn,Occasion,38000.0,Audi,Q5,2011.0,255000.0,Thermique,Automatique,,,SUV,Sfax,0.0,15.0,17000.0,0,Audi Q5
+Automobile.tn,Occasion,69000.0,Kia,Stonic,2021.0,91000.0,Hybride léger,Manuelle,6.0,999.0,SUV,Ben Arous,0.0,5.0,18200.0,0,Kia Stonic
+Automobile.tn,Neuf,179980.0,Skoda,Superb,2026.0,0.0,Hybride léger,Automatique,8.0,1495.0,Berline,Concessionnaire,0.0,0.0,0.0,0,Skoda Superb
+Baniola.tn,Occasion,20500.0,Fiat,Grande Punto,2010.0,320000.0,Thermique,Manuelle,5.0,1400.0,Citadine,Zaghouan,0.0,16.0,20000.0,0,Fiat Grande Punto
+Automobile.tn,Neuf,83900.0,Omoda & Jaecoo,E5,2026.0,0.0,Electrique,Automatique,5.0,0.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Omoda & Jaecoo E5
+Automobile.tn,Neuf,62400.0,Nissan,Magnite,2026.0,0.0,Thermique,Manuelle,5.0,999.0,SUV,Concessionnaire,0.0,0.0,0.0,0,Nissan Magnite
+Automobile.tn,Occasion,55000.0,Ssangyong,Actyon Sports,2019.0,154000.0,Thermique,Manuelle,7.0,1998.0,Pick up,Tunis,1.0,7.0,22000.0,0,Ssangyong Actyon Sports
+Automobile.tn,Occasion,120000.0,Mercedes-Benz,EQA,2021.0,40693.0,Electrique,Automatique,6.0,0.0,SUV,Ariana,0.0,5.0,8138.6,0,Mercedes-Benz EQA
+Baniola.tn,Occasion,21500.0,Citroen,C3,2007.0,215000.0,Thermique,Manuelle,,,Compacte,Monastir,0.0,19.0,11315.78947368421,0,Citroen C3
+Automobile.tn,Occasion,35000.0,Seat,Leon,2014.0,204388.0,Thermique,Manuelle,5.0,1197.0,Compacte,Tunis,0.0,12.0,17032.333333333332,0,Seat Leon
+Automobile.tn,Occasion,98000.0,Kia,Sportage,2019.0,69000.0,Hybride léger,Automatique,11.0,2000.0,SUV,Tunis,1.0,,,0,Kia Sportage
+Baniola.tn,Occasion,38000.0,Peugeot,3008,2010.0,240000.0,Thermique,Manuelle,,,,Monastir,1.0,16.0,15000.0,0,Peugeot 3008
+Baniola.tn,Occasion,13000.0,Fiat,PALIO WEEKEND,2002.0,150000.0,Thermique,Manuelle,,,,Nabeul,0.0,24.0,6250.0,0,Fiat PALIO WEEKEND
+Automobile.tn,Occasion,102000.0,Land Rover,Discovery Sport,2018.0,141425.0,Thermique,Automatique,15.0,2000.0,SUV,Ariana,1.0,8.0,17678.125,0,Land Rover Discovery Sport
+Baniola.tn,Occasion,40000.0,Renault,Kangoo,2022.0,115000.0,Thermique,Manuelle,,,Utilitaire,Sousse,1.0,4.0,28750.0,0,Renault Kangoo
+Baniola.tn,Occasion,45000.0,Dacia,Sandero Stepway,2018.0,150000.0,Thermique,Manuelle,,,SUV,Tunis,0.0,8.0,18750.0,0,Dacia Sandero Stepway
+Baniola.tn,Occasion,35000.0,Citroen,C3,2020.0,150000.0,Thermique,Manuelle,4.0,1200.0,,Tunis,0.0,6.0,25000.0,0,Citroen C3
+Baniola.tn,Occasion,45000.0,Suzuki,Swift,2024.0,106000.0,Thermique,Manuelle,5.0,1200.0,Compacte,Nabeul,0.0,2.0,53000.0,0,Suzuki Swift
+Automobile.tn,Neuf,88000.0,JAC,T8 4x2,2026.0,0.0,Thermique,Manuelle,7.0,1999.0,Pick up,Concessionnaire,1.0,0.0,0.0,0,JAC T8 4x2
+Baniola.tn,Occasion,23000.0,Renault,Megane,2007.0,260000.0,Thermique,Manuelle,5.0,1500.0,Compacte,Sfax,1.0,19.0,13684.21052631579,0,Renault Megane
+Automobile.tn,Occasion,42500.0,Citroen,Berlingo,2019.0,150000.0,Thermique,Manuelle,5.0,1560.0,Monospace,Ben Arous,1.0,7.0,21428.571428571428,0,Citroen Berlingo
+Baniola.tn,Occasion,107000.0,Hyundai,Tucson,2022.0,95000.0,Thermique,Automatique,10.0,1600.0,SUV,Tunis,0.0,4.0,23750.0,0,Hyundai Tucson
+Baniola.tn,Occasion,35000.0,Mazda,MAZDA2,2017.0,90000.0,Thermique,Manuelle,,,Compacte,Tunis,0.0,9.0,10000.0,0,Mazda MAZDA2
+Baniola.tn,Occasion,19500.0,Ford,Fiesta,2006.0,189000.0,Thermique,Manuelle,5.0,1200.0,Citadine,Tunis,0.0,20.0,9450.0,0,Ford Fiesta
+Automobile.tn,Occasion,125000.0,Mercedes-Benz,GLA,2021.0,140000.0,Thermique,Automatique,7.0,1332.0,SUV,Ben Arous,0.0,5.0,28000.0,0,Mercedes-Benz GLA
+Baniola.tn,Occasion,21000.0,Peugeot,308,2009.0,230000.0,Thermique,Manuelle,,,Berline,Sousse,1.0,17.0,13529.411764705883,0,Peugeot 308
+Automobile.tn,Occasion,73000.0,MG,MG 3 Hybrid+,2025.0,20000.0,Hybride,Automatique,5.0,1498.0,Citadine,Ariana,0.0,1.0,20000.0,0,MG MG 3 Hybrid+
+Baniola.tn,Occasion,23000.0,Renault,Mascott,2010.0,215000.0,Thermique,Manuelle,,,,Ben Arous,1.0,16.0,13437.5,0,Renault Mascott
+Automobile.tn,Occasion,76000.0,Skoda,Kamiq,2023.0,22000.0,Thermique,Manuelle,4.0,,SUV,Ariana,0.0,3.0,7333.333333333333,0,Skoda Kamiq
+Baniola.tn,Occasion,69900.0,Ford,Focus,2023.0,70000.0,Thermique,Automatique,7.0,1500.0,Berline,Ariana,0.0,3.0,23333.333333333332,0,Ford Focus

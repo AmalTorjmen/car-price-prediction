@@ -1,0 +1,15 @@
+# Notebooks (analyse, préparation, modélisation)
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+joblib
+jupyter
+# Scraping
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+# Application
+streamlit>=1.30
