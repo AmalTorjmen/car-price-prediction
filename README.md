@@ -1,8 +1,8 @@
-# 🚗 Car Price Prediction — Marché tunisien
+# Car Price Prediction — Marché tunisien
 
 Prédiction du prix des voitures d'occasion à partir d'annonces tunisiennes (Automobile.tn, Baniola.tn), selon la méthodologie **CRISP-DM**, avec une application **Streamlit** de démonstration.
 
-## 📁 Structure du projet
+## Structure du projet
 
 ```
 car-price-prediction/
@@ -25,7 +25,7 @@ car-price-prediction/
 └── requirements.txt
 ```
 
-## ⚙️ Installation
+## Installation
 
 ```bash
 git clone <url-du-repo>
@@ -35,7 +35,7 @@ source .venv/bin/activate      # Windows : .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## ▶️ Utilisation
+## Utilisation
 
 **Notebooks** — à exécuter dans l'ordre depuis le dossier `notebooks/` :
 1. `01_data_understanding.ipynb`
@@ -55,7 +55,7 @@ cd scraping
 python scrape_cars.py --output ../data/raw/raw_cars.csv
 ```
 
-## 🔄 Démarche CRISP-DM
+## Démarche CRISP-DM
 
 | Phase | Contenu |
 |---|---|
@@ -66,5 +66,5 @@ python scrape_cars.py --output ../data/raw/raw_cars.csv
 | Evaluation | Métriques (R², MAE, RMSE) sur le jeu de test |
 | Deployment | Application Streamlit (`app/`) |
 
-## 🛠️ Technologies
+## Technologies
 Python · pandas · scikit-learn · XGBoost · Matplotlib · Streamlit · BeautifulSoup
